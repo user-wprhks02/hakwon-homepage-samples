@@ -39,7 +39,7 @@
   button,input,select{font:inherit;color:inherit}
   :focus-visible{outline:3px solid var(--mustard);outline-offset:3px;border-radius:2px}
   .serif{font-family:"Gowun Batang",serif}
-  h1,h2,h3{font-family:"Gowun Batang",serif;font-weight:700;letter-spacing:-0.02em;line-height:1.3}
+  h1,h2,h3{font-family:"Gowun Batang",serif;font-weight:700;letter-spacing:-0.02em;line-height:1.3;text-wrap:balance}
   .skip{position:absolute;left:12px;top:-60px;background:var(--green);color:#fff;padding:10px 14px;z-index:50;border-radius:4px}
   .skip:focus{top:12px}
 
@@ -115,11 +115,11 @@
 
   /* ===== 2장: 하루 일과 (시간 순서) ===== */
   .day{margin-top:44px;max-width:760px;list-style:none;position:relative}
-  .day::before{content:"";position:absolute;left:84px;top:8px;bottom:8px;width:2px;background:var(--rule)}
-  .day li{display:grid;grid-template-columns:72px 1fr;gap:32px;padding:0 0 34px;position:relative}
+  .day::before{content:"";position:absolute;left:91px;top:8px;bottom:8px;width:2px;background:var(--rule)}
+  .day li{display:grid;grid-template-columns:72px 1fr;gap:44px;padding:0 0 34px;position:relative}
   .day li:last-child{padding-bottom:0}
   .day time{font-family:"Gowun Batang",serif;font-size:20px;color:var(--green);text-align:right;line-height:1.4}
-  .day li::after{content:"";position:absolute;left:79px;top:8px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--green)}
+  .day li::after{content:"";position:absolute;left:83px;top:8px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--green)}
   .day h3{font-family:"Noto Sans KR",sans-serif;font-size:18px}
   .day p{color:var(--muted);margin-top:4px;max-width:34em}
   .day .tagline{display:inline-block;margin-top:8px;font-size:13px;background:var(--sage);padding:2px 10px;border-radius:999px;color:var(--green)}
@@ -143,8 +143,9 @@
 
   /* ===== 4장: 주간 시간표 ===== */
   .week{margin-top:44px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;max-width:960px}
-  .week .d{font-weight:700;text-align:center;padding:8px 0;border-bottom:2px solid var(--green)}
-  .week .col{display:grid;gap:10px;align-content:start;padding-top:10px}
+  .week .d{font-family:"Noto Sans KR",sans-serif;font-size:16px;font-weight:700;text-align:center;padding:8px 0;border-bottom:2px solid var(--green)}
+  .week .col{display:grid;gap:10px;align-content:start}
+  .week .slots{display:grid;gap:10px}
   .slot{border-radius:6px;padding:12px;font-size:14px;line-height:1.5;color:#fff;background:var(--c)}
   .slot b{display:block;font-size:15px}
   .slot.dark{color:var(--text)}
@@ -221,7 +222,11 @@
     .winter-m{padding-top:0;padding-bottom:0}
     .finder,.cards,.apply{grid-template-columns:1fr}
     .result{position:static}
-    .week{grid-template-columns:repeat(5,minmax(120px,1fr));overflow-x:auto;padding-bottom:6px}
+    .week{grid-template-columns:1fr;gap:0}
+    .week .col{grid-template-columns:56px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:start}
+    .week .d{border-bottom:none;text-align:left;padding:10px 0 0;font-size:17px}
+    .week .slots{grid-template-columns:1fr 1fr;gap:8px}
+    .slot.none{grid-column:1/-1}
     .fees{grid-template-columns:1fr 1fr}
     .fees div:nth-child(3){border-left:none}
     .fees div:nth-child(n+3){border-top:1px solid var(--rule)}
@@ -234,11 +239,17 @@
     body{font-size:16px}
     .flap{grid-template-columns:1fr;box-shadow:0 -8px 0 var(--green)}
     .flap .photo{min-height:180px}
-    .day::before{left:62px}
-    .day li{grid-template-columns:52px 1fr;gap:26px}
-    .day li::after{left:57px}
+    .day::before{left:68px}
+    .day li{grid-template-columns:52px 1fr;gap:34px}
+    .day li::after{left:60px}
     .day time{font-size:17px}
     .row2{grid-template-columns:1fr}
+    .libcard{padding:18px 14px;font-size:14px}
+    .libcard td,.libcard th{padding-left:2px;padding-right:2px}
+    .libcard td:last-child{white-space:nowrap}
+    .flap .photo{min-height:140px}
+    footer{padding-bottom:40px}
+    .week .slots{grid-template-columns:1fr}
   }
 </style>
 </head>
@@ -378,29 +389,26 @@
         <h2>일주일 시간표</h2>
         <p>모든 반은 8명 정원이고, 일주일에 두 번 90분씩 수업합니다.</p>
       </div>
-      <div class="week" role="table" aria-label="주간 시간표">
-        <div role="rowgroup" style="display:contents">
-          <div class="d" role="columnheader">월</div><div class="d" role="columnheader">화</div><div class="d" role="columnheader">수</div><div class="d" role="columnheader">목</div><div class="d" role="columnheader">금</div>
-        </div>
-        <div class="col" role="cell">
+      <div class="week" role="list" aria-label="주간 시간표">
+        <div class="col" role="listitem"><h3 class="d">월요일</h3><div class="slots">
           <div class="slot" style="--c:#2F6A99"><b>시작반</b>15:00 ~ 16:30</div>
           <div class="slot" style="--c:#6B3A5B"><b>성장반</b>16:40 ~ 18:10</div>
-        </div>
-        <div class="col" role="cell">
+          </div></div>
+        <div class="col" role="listitem"><h3 class="d">화요일</h3><div class="slots">
           <div class="slot dark" style="--c:#E3A72F"><b>도약반</b>16:40 ~ 18:10</div>
           <div class="slot" style="--c:#2B2F3A"><b>심화반</b>18:30 ~ 20:00</div>
-        </div>
-        <div class="col" role="cell">
+          </div></div>
+        <div class="col" role="listitem"><h3 class="d">수요일</h3><div class="slots">
           <div class="slot" style="--c:#2F6A99"><b>시작반</b>15:00 ~ 16:30</div>
           <div class="slot" style="--c:#6B3A5B"><b>성장반</b>16:40 ~ 18:10</div>
-        </div>
-        <div class="col" role="cell">
+          </div></div>
+        <div class="col" role="listitem"><h3 class="d">목요일</h3><div class="slots">
           <div class="slot dark" style="--c:#E3A72F"><b>도약반</b>16:40 ~ 18:10</div>
           <div class="slot" style="--c:#2B2F3A"><b>심화반</b>18:30 ~ 20:00</div>
-        </div>
-        <div class="col" role="cell">
+          </div></div>
+        <div class="col" role="listitem"><h3 class="d">금요일</h3><div class="slots">
           <div class="slot none">자유 독서<br>15:00 ~ 19:00<br>누구나 와서 읽기</div>
-        </div>
+          </div></div>
       </div>
       <div class="fees" aria-label="반별 교습비">
         <div><span>시작반 (초3~4)</span><strong>220,000원</strong></div>
@@ -530,6 +538,10 @@
     $('r-go').dataset.grade = g.value;
     $('r-go').dataset.klass = c.name;
     books.forEach(function(b,i){ b.classList.toggle('on', c.shelf.indexOf(i+1) !== -1); });
+    var rb = result.getBoundingClientRect();
+    if(window.innerWidth <= 980 && rb.bottom > window.innerHeight){
+      result.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'});
+    }
   }
   document.querySelectorAll('#grade input, #reading input').forEach(function(i){ i.addEventListener('change', update); });
 

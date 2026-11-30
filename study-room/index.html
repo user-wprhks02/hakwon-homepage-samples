@@ -47,6 +47,7 @@
   button{font:inherit;color:inherit;cursor:pointer}
   :focus-visible{outline:3px solid var(--tangerine);outline-offset:3px;border-radius:4px}
   .round{font-family:"Jua",sans-serif;font-weight:400}
+  h1,h2,h3{text-wrap:balance}
   .skip{position:absolute;left:12px;top:-60px;background:var(--blue);color:#fff;padding:10px 14px;z-index:50;border-radius:8px}
   .skip:focus{top:12px}
 
@@ -177,6 +178,10 @@
   }
   @media (max-width:420px){
     .price{grid-template-columns:1fr}
+    .sched li{grid-template-columns:78px 1fr}
+  }
+  @media (max-width:900px){
+    .chips{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
   }
 </style>
 </head>
