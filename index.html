@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>학원 홈페이지 제작 샘플</title>
+<meta name="description" content="학원·교습소·공부방 홈페이지 제작 샘플입니다. 휴대폰으로 보고 바로 상담 신청까지 이어지도록 만듭니다.">
+<meta property="og:title" content="학원 홈페이지 제작 샘플">
+<meta property="og:description" content="수학 교습소, 영어 학원, 초등 공부방 샘플을 직접 눌러보세요.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23202A36'/%3E%3Crect x='14' y='16' width='36' height='32' rx='4' fill='none' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#F4F6F8;--ink:#202A36;--muted:#5B6672;--line:#D9DFE6}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"IBM Plex Sans KR",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;word-break:keep-all}
+  a{color:inherit}
+  :focus-visible{outline:3px solid #2F6FDE;outline-offset:3px}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header{padding:72px 0 40px}
+  h1{font-size:clamp(28px,4vw,44px);line-height:1.3;letter-spacing:-0.03em;max-width:18em}
+  header p{margin-top:14px;color:var(--muted);max-width:36em;font-size:17px}
+  .list{display:grid;gap:20px;padding-bottom:40px}
+  .item{display:grid;grid-template-columns:1fr 1.3fr;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none}
+  .item:hover{border-color:var(--ink)}
+  .thumb{min-height:240px;background:#E9EDF1 center top/cover no-repeat;border-right:1px solid var(--line)}
+  .t1{background-image:url(thumbs/math.jpg)}
+  .t2{background-image:url(thumbs/english.jpg)}
+  .t3{background-image:url(thumbs/study.jpg)}
+  .info{padding:24px 26px}
+  .info h2{font-size:21px}
+  .info .kind{font-size:14px;color:var(--muted)}
+  .info ul{margin-top:12px;list-style:none;font-size:15px;color:var(--muted)}
+  .info li{padding:3px 0}
+  .info li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--ink);margin-right:10px;vertical-align:middle}
+  .info .open{display:inline-block;margin-top:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+  .offer{margin:8px 0 60px;background:var(--ink);color:#fff;border-radius:14px;padding:30px 28px;display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:center}
+  .offer h2{font-size:24px}
+  .offer p{color:#C9D2DC;margin-top:6px}
+  .offer dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px}
+  .offer dt{color:#C9D2DC}
+  footer{padding:0 0 40px;font-size:13px;color:var(--muted)}
+  @media (max-width:760px){
+    .item{grid-template-columns:1fr}
+    .thumb{min-height:0;aspect-ratio:16/10;border-right:none;border-bottom:1px solid var(--line)}
+    .offer{grid-template-columns:1fr}
+    header{padding:48px 0 28px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>학부모님이 휴대폰으로 보고, 바로 상담을 신청하는 학원 홈페이지</h1>
+    <p>학원·교습소·공부방 전문으로 홈페이지를 만듭니다. 아래 샘플은 모두 실제로 눌러보실 수 있어요. 학원마다 구성부터 다르게 만듭니다.</p>
+  </header>
+
+  <div class="list">
+    <a class="item" href="academy-math/">
+      <div class="thumb t1" role="img" aria-label="수학 교습소 샘플 첫 화면"></div>
+      <div class="info">
+        <p class="kind">샘플 1 · 중고등 수학 교습소</p>
+        <h2>다온수학 교습소</h2>
+        <ul><li>채점된 시험지로 수업 방식을 보여주는 첫 화면</li><li>반별 시간표와 남은 자리, 신고 교습비</li><li>주간 리포트 예시와 포스트잇 후기</li></ul>
+        <span class="open">샘플 열어보기</span>
+      </div>
+    </a>
+    <a class="item" href="academy-english/">
+      <div class="thumb t2" role="img" aria-label="영어 학원 샘플 첫 화면"></div>
+      <div class="info">
+        <p class="kind">샘플 2 · 초등·중등 원서 영어학원</p>
+        <h2>북스텝 영어</h2>
+        <ul><li>질문 두 개로 맞는 반을 찾아주는 레벨 찾기</li><li>책처럼 넘겨보는 목차 구성과 주간 시간표</li><li>신청서를 쓰면 문자로 바로 보내지는 상담 신청</li></ul>
+        <span class="open">샘플 열어보기</span>
+      </div>
+    </a>
+    <a class="item" href="study-room/">
+      <div class="thumb t3" role="img" aria-label="초등 공부방 샘플 첫 화면"></div>
+      <div class="info">
+        <p class="kind">샘플 3 · 아파트 단지 초등 공부방</p>
+        <h2>해솔 공부방</h2>
+        <ul><li>원장님과 나누는 대화 형식으로 읽는 소개</li><li>질문 버튼을 누르면 해당 답변으로 이동</li><li>하원 알림 예시와 남은 자리 표시</li></ul>
+        <span class="open">샘플 열어보기</span>
+      </div>
+    </a>
+  </div>
+
+  <section class="offer" aria-label="제작 안내">
+    <div>
+      <h2>제작 안내</h2>
+      <p>자료를 받은 날부터 3일 안에 완성합니다. 휴대폰, 태블릿, PC 모두에서 보기 좋게 만들어요.</p>
+    </div>
+    <dl>
+      <dt>기본</dt><dd>한 페이지 홈페이지, 시간표·교습비, 상담 버튼</dd>
+      <dt>표준</dt><dd>기본 + 지도, 검색 등록, 원장 소개, 후기</dd>
+      <dt>문의</dt><dd>이 링크를 받으신 메시지에 답장 주세요</dd>
+    </dl>
+  </section>
+
+  <footer>샘플 속 학원 이름, 인물, 후기는 모두 가상입니다.</footer>
+</div>
+</body>
+</html>
