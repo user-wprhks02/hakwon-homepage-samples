@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>결 헤어 | 1인 1디자이너 예약제 미용실</title>
+<meta name="description" content="상담부터 마무리까지 한 디자이너가 맡는 예약제 미용실. 머리 길이별 가격을 미리 확인하고 예약하세요.">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="결 헤어 | 1인 1디자이너 예약제">
+<meta property="og:description" content="머리 길이별 가격을 미리 확인하고 예약하세요.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1774660810725-fb04e002003d?w=1200&q=75&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Cpath d='M22 18 C38 26 26 38 42 46' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{--ink:#111111;--gray:#646464;--line:#E3E1DD;--blush:#EFE6E1;--bg:#FAFAF8;--white:#FFFFFF}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.7;letter-spacing:-0.01em;word-break:keep-all;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+  img{display:block;max-width:100%}
+  a{color:inherit} button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;z-index:60}
+  .skip:focus{top:12px}
+
+  /* ===== 첫 화면 ===== */
+  .hero{display:grid;grid-template-columns:1fr 1fr;min-height:100svh}
+  .hero figure{position:relative;background:#222}
+  .hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero .txt{display:flex;flex-direction:column;padding:0 max(24px,calc((100vw - 1200px)/2 + 24px)) 72px 72px}
+  .top{display:flex;justify-content:space-between;align-items:center;height:84px}
+  .logo{display:inline-flex;align-items:center;min-height:44px;font-weight:800;font-size:22px;letter-spacing:-0.04em;text-decoration:none}
+  .top nav ul{list-style:none;display:flex;gap:28px;font-size:15px}
+  .top nav a{text-decoration:none;color:var(--gray)}
+  .top nav a:hover{color:var(--ink)}
+  .hero .body{margin-top:auto}
+  .hero .kicker{font-size:15px;font-weight:600;color:var(--gray)}
+  .hero h1{font-size:clamp(44px,5.4vw,84px);font-weight:800;line-height:1.1;letter-spacing:-0.06em;margin-top:16px}
+  .hero p{color:var(--gray);font-size:19px;margin-top:24px;max-width:24em}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:4px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;transition:background .15s}
+  .btn.dark{background:var(--ink);color:#fff}
+  .btn.dark:hover{background:#333}
+  .btn.line{border-color:var(--ink)}
+  .btn.line:hover{background:var(--white)}
+  .hero .btns{display:flex;gap:10px;margin-top:36px;flex-wrap:wrap}
+  .hero .open{display:flex;gap:32px;flex-wrap:wrap;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:15px;color:var(--gray)}
+  .hero .open b{color:var(--ink);font-weight:700;margin-right:6px}
+  .hero .open span{white-space:nowrap}
+
+  section{padding:128px 0}
+  .label{font-size:15px;font-weight:600;color:var(--gray)}
+  h2{font-size:clamp(32px,4.4vw,56px);font-weight:800;line-height:1.2;letter-spacing:-0.055em;margin-top:12px}
+  .lead{color:var(--gray);font-size:19px;margin-top:18px;max-width:32em}
+
+  /* ===== 가격 ===== */
+  .price-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+  .seg{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--ink);border-radius:4px;overflow:hidden;min-width:360px}
+  .seg button{min-height:48px;border:0;background:transparent;font-size:15px;font-weight:700;display:grid;line-height:1.3;padding:6px 12px}
+  .seg button + button{border-left:1px solid var(--ink)}
+  .seg button small{font-size:12px;font-weight:500;color:var(--gray)}
+  .seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+  .seg button[aria-pressed="true"] small{color:#BDBDBD}
+  .menu{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;margin-top:48px}
+  .menu h3{font-size:15px;font-weight:700;color:var(--gray);padding-bottom:12px;border-bottom:2px solid var(--ink);margin-top:40px}
+  .menu > div > h3:first-child{margin-top:0}
+  .menu ul{list-style:none}
+  .menu li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .menu li b{font-size:18px;font-weight:700;letter-spacing:-0.03em;line-height:1.4}
+  .menu li .p{font-size:18px;font-weight:700;text-align:right}
+  .menu li small{grid-column:1/-1;color:var(--gray);font-size:15px}
+  .menu-note{margin-top:24px;color:var(--gray);font-size:15px}
+
+  /* ===== 디자이너 ===== */
+  .designers{background:var(--blush)}
+  .d-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+  .d-grid article{background:var(--bg);border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
+  .d-grid img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .d-grid .body{padding:28px;display:flex;flex-direction:column;flex:1}
+  .d-grid .role{font-size:14px;font-weight:600;color:var(--gray)}
+  .d-grid h3{font-size:24px;font-weight:800;letter-spacing:-0.04em;line-height:1.3;margin-top:2px}
+  .d-grid p{color:var(--gray);font-size:16px;margin-top:10px}
+  .d-grid .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+  .d-grid .tags span{font-size:13px;font-weight:600;padding:4px 10px;border:1px solid #CFC7C1;border-radius:999px}
+  .d-grid .btn{margin-top:auto;min-height:48px;width:100%}
+  .d-grid .tags{margin-bottom:24px}
+
+  /* ===== 공간 ===== */
+  .space{display:grid;grid-template-columns:7fr 5fr;gap:24px;margin-top:56px}
+  .space img{width:100%;height:100%;object-fit:cover;border-radius:4px;filter:grayscale(1) contrast(1.05)}
+  .space .tall{grid-row:span 2;min-height:640px}
+  .space .s{aspect-ratio:4/3}
+  .notes{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:56px}
+  .notes div{border-top:2px solid var(--ink);padding-top:20px}
+  .notes b{display:block;font-size:19px;font-weight:700;letter-spacing:-0.03em;line-height:1.4}
+  .notes p{color:var(--gray);font-size:16px;margin-top:6px}
+
+  /* ===== 예약 ===== */
+  .book{background:var(--ink);color:#fff}
+  .book .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
+  .book .label{color:#A9A9A9}
+  .book .lead{color:#C9C9C9}
+  .book .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:36px}
+  .book .btn.white{background:#fff;color:var(--ink)}
+  .book .btn.white:hover{background:#E9E9E9}
+  .book .btn.ghost{border-color:#666;color:#fff}
+  .book .btn.ghost:hover{background:#222}
+  .book dl{display:grid;grid-template-columns:88px 1fr;gap:12px 16px;font-size:16px;border-top:1px solid #333;padding-top:24px}
+  .book dt{color:#9A9A9A}
+
+  footer{background:#000;color:#8E8E8E;font-size:15px;padding:48px 0 110px}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer .logo{color:#fff}
+
+  .callbar{display:none}
+  @media (max-width:980px){
+    .hero{grid-template-columns:1fr;min-height:0}
+    .hero figure{order:2;aspect-ratio:4/5}
+    .hero .txt{padding:0 24px 56px}
+    .hero .body{margin-top:48px}
+    .top nav{display:none}
+    .menu{grid-template-columns:1fr}
+    .menu > div + div > h3:first-child{margin-top:40px}
+    .d-grid{grid-template-columns:1fr 1fr}
+    .space{grid-template-columns:1fr}
+    .space .tall{grid-row:auto;min-height:0;aspect-ratio:4/3}
+    .book .grid{grid-template-columns:1fr;gap:48px}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    section{padding:88px 0}
+    .hero .txt{padding:0 20px 48px}
+    .hero .btns{display:none}
+    .hero .open{flex-direction:column;gap:4px;margin-top:32px}
+    .hero figure{aspect-ratio:1/1}
+    .seg{min-width:0;width:100%}
+    .d-grid{grid-template-columns:1fr}
+    .notes{grid-template-columns:1fr;gap:24px}
+    .callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--bg);border-top:1px solid var(--line);padding:10px 20px calc(10px + env(safe-area-inset-bottom))}
+    .callbar a{display:flex;height:52px;align-items:center;justify-content:center;border-radius:4px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<main id="main">
+  <div class="hero">
+    <figure><img src="https://images.unsplash.com/photo-1774660810725-fb04e002003d?w=1600&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1774660810725-fb04e002003d?w=800&q=70&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1774660810725-fb04e002003d?w=1600&q=75&auto=format&fit=crop 1600w" sizes="(max-width:980px) 100vw, 50vw" alt="디자이너가 손님의 머리를 올림머리로 다듬는 모습" fetchpriority="high"></figure>
+    <div class="txt">
+      <header class="top">
+        <a class="logo" href="#">결 헤어</a>
+        <nav aria-label="주요 메뉴"><ul><li><a href="#price">가격</a></li><li><a href="#designers">디자이너</a></li><li><a href="#space">공간</a></li><li><a href="#book">예약</a></li></ul></nav>
+      </header>
+      <div class="body">
+        <p class="kicker">1인 1디자이너 예약제</p>
+        <h1>상담한 사람이<br>끝까지 잘라요</h1>
+        <p>중간에 디자이너가 바뀌지 않아요. 상담에서 말한 길이와 느낌을 처음부터 마지막까지 한 사람이 책임져요.</p>
+        <div class="btns"><a class="btn dark" href="#book">예약하기</a><a class="btn line" href="#price">가격 보기</a></div>
+        <p class="open"><span><b>평일</b>10:30 – 20:30</span><span><b>주말</b>10:00 – 19:00</span><span><b>휴무</b>매주 화요일</span></p>
+      </div>
+    </div>
+  </div>
+
+  <section id="price" aria-labelledby="p-h">
+    <div class="wrap">
+      <div class="price-head">
+        <div><p class="label">가격</p><h2 id="p-h">머리 길이를 고르면<br>가격이 바로 보여요</h2></div>
+        <div class="seg" role="group" aria-label="머리 길이">
+          <button type="button" aria-pressed="true" data-i="0">숏<small>귀 아래까지</small></button>
+          <button type="button" aria-pressed="false" data-i="1">미디엄<small>어깨까지</small></button>
+          <button type="button" aria-pressed="false" data-i="2">롱<small>어깨 아래</small></button>
+        </div>
+      </div>
+      <div class="menu" id="menu" aria-live="polite"></div>
+      <p class="menu-note">숱이 많거나 손상이 심하면 상담 후 금액이 달라질 수 있어요. 시술 전에 꼭 먼저 말씀드려요.</p>
+    </div>
+  </section>
+
+  <section class="designers" id="designers" aria-labelledby="d-h">
+    <div class="wrap">
+      <p class="label">디자이너</p>
+      <h2 id="d-h">잘하는 게 다른<br>세 명의 디자이너</h2>
+      <div class="d-grid">
+        <article><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=900&q=72&auto=format&fit=crop" alt="드라이기로 웨이브 머리를 말리는 모습" loading="lazy"><div class="body"><p class="role">원장 · 경력 14년</p><h3>윤OO</h3><p>얼굴형에 맞춘 단발과 레이어드 컷을 가장 많이 해요.</p><p class="tags"><span>단발</span><span>레이어드</span><span>남자 컷</span></p><a class="btn dark" href="#book">윤OO 원장 예약</a></div></article>
+        <article><img src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=900&q=72&auto=format&fit=crop" alt="샴푸대에서 머리를 감겨 주는 모습" loading="lazy"><div class="body"><p class="role">실장 · 경력 9년</p><h3>정OO</h3><p>손상모 클리닉과 매직 셋팅으로 찾는 분이 많아요.</p><p class="tags"><span>매직</span><span>클리닉</span><span>셋팅펌</span></p><a class="btn dark" href="#book">정OO 실장 예약</a></div></article>
+        <article><img src="https://images.unsplash.com/photo-1761839256791-6a93f89fb8b0?w=900&q=72&auto=format&fit=crop" alt="디자이너가 손님에게 커트 가운을 둘러 주는 모습" loading="lazy"><div class="body"><p class="role">디자이너 · 경력 6년</p><h3>한OO</h3><p>탈색 없이 할 수 있는 톤 다운 염색을 잘해요.</p><p class="tags"><span>염색</span><span>뿌리 염색</span><span>헤드스파</span></p><a class="btn dark" href="#book">한OO 디자이너 예약</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="space" aria-labelledby="s-h">
+    <div class="wrap">
+      <p class="label">공간</p>
+      <h2 id="s-h">의자 네 개,<br>예약한 사람만</h2>
+      <div class="space">
+        <img class="tall" src="https://images.unsplash.com/photo-1781450090585-1a511b7066d9?w=1400&q=72&auto=format&fit=crop" alt="아치형 거울과 의자가 놓인 밝은 매장" loading="lazy">
+        <img class="s" src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=900&q=72&auto=format&fit=crop" alt="원형 거울이 달린 검은 벽 앞 커트 의자" loading="lazy">
+        <img class="s" src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=900&q=72&auto=format&fit=crop" alt="긴 거울이 이어진 넓은 매장 안쪽" loading="lazy">
+      </div>
+      <div class="notes">
+        <div><b>대기 없이</b><p>예약 시간에 맞춰 바로 시작해요. 다음 손님과 겹치지 않게 넉넉히 잡아요.</p></div>
+        <div><b>무리한 권유 없이</b><p>클리닉이나 추가 시술은 먼저 묻기 전에 권하지 않아요.</p></div>
+        <div><b>일주일 안 수정 무료</b><p>집에서 감고 나서 마음에 안 드는 부분은 다시 다듬어 드려요.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="book" aria-labelledby="b-h">
+    <div class="wrap grid">
+      <div>
+        <p class="label">예약</p>
+        <h2 id="b-h">원하는 디자이너와<br>시간을 골라 주세요</h2>
+        <p class="lead">네이버 예약에서 디자이너별 빈 시간을 볼 수 있어요. 전화와 문자도 받아요.</p>
+        <div class="btns"><a class="btn white" href="#" aria-disabled="true">네이버 예약 열기</a><a class="btn ghost" href="sms:010-0000-0000">문자로 예약</a></div>
+      </div>
+      <dl>
+        <dt>주소</dt><dd>OO시 OO동 OO로 00, 2층</dd>
+        <dt>주차</dt><dd>건물 지하 2시간 무료</dd>
+        <dt>전화</dt><dd><a href="tel:010-0000-0000" style="display:inline-block;padding:10px 0;margin:-10px 0">010-0000-0000</a></dd>
+        <dt>휴무</dt><dd>매주 화요일</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span class="logo">결 헤어</span><span>홈페이지 제작 샘플입니다. 상호, 인물, 가격은 가상이며 사진은 Unsplash 무료 이미지입니다.</span></div></footer>
+<div class="callbar"><a href="#book">예약하기</a></div>
+
+<script>
+// [이름, [숏, 미디엄, 롱], 설명]
+const M=[
+ ["커트",[["여자 커트",[25000,28000,32000],"샴푸와 드라이 포함"],["남자 커트",[22000,22000,22000],"다운펌 함께하면 15,000원 할인"],["앞머리",[8000,8000,8000],"예약 없이도 가능해요"]]],
+ ["펌",[["셋팅펌",[120000,150000,180000],"커트 포함, 손상 케어 포함"],["매직 스트레이트",[110000,140000,170000],"뿌리 볼륨 매직은 +20,000원"],["남자 다운펌",[30000,30000,30000],"옆머리만"]]],
+ ["염색",[["전체 염색",[70000,90000,120000],"톤 다운, 새치 염색 포함"],["뿌리 염색",[50000,50000,50000],"3cm 이내"],["탈색 1회",[80000,100000,130000],"탈색 후 케어 포함"]]],
+ ["케어",[["손상모 클리닉",[50000,60000,80000],"3단계 케어"],["헤드스파",[40000,40000,40000],"30분, 두피 진단 포함"]]]
+];
+const won=n=>n.toLocaleString('ko-KR')+'원';
+const menu=document.getElementById('menu');
+function draw(i){
+  const col=(arr)=>arr.map(([c,items])=>`<h3>${c}</h3><ul>${items.map(([n,p,d])=>`<li><b>${n}</b><span class="p">${won(p[i])}</span><small>${d}</small></li>`).join('')}</ul>`).join('');
+  menu.innerHTML=`<div>${col(M.slice(0,2))}</div><div>${col(M.slice(2))}</div>`;
+}
+const seg=[...document.querySelectorAll('.seg button')];
+seg.forEach(b=>b.addEventListener('click',()=>{seg.forEach(x=>x.setAttribute('aria-pressed',x===b));draw(+b.dataset.i)}));
+draw(0);
+document.querySelector('[aria-disabled="true"]').addEventListener('click',e=>e.preventDefault());
+</script>
+</body>
+</html>

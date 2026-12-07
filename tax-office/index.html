@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>바른 세무회계 | 개인사업자·법인 기장, 신고 대리</title>
+<meta name="description" content="다가오는 세금 신고 마감일과 준비 서류를 한눈에. 매출 규모별 기장료를 미리 확인하고 무료 상담을 신청하세요.">
+<meta name="theme-color" content="#13294B">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="바른 세무회계 | 신고 마감일과 기장료 한눈에">
+<meta property="og:description" content="다가오는 신고 마감일과 매출 규모별 기장료를 확인하세요.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1713947503588-8ff8196dc4a3?w=1200&q=75&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2313294B'/%3E%3Cpath d='M18 40h28M18 30h28M18 20h18' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{--navy:#13294B;--navy-2:#1F3B66;--ink:#15181D;--gray:#5D6470;--line:#E1E4E9;--mist:#F2F4F7;--white:#FFFFFF;--warn:#C2410C}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;background:var(--white);color:var(--ink);font-size:17px;line-height:1.7;letter-spacing:-0.01em;word-break:keep-all;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+  img{display:block;max-width:100%}
+  a{color:inherit} button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--navy-2);outline-offset:3px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;z-index:60}
+  .skip:focus{top:12px}
+
+  header{border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .logo{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:800;font-size:19px;letter-spacing:-0.03em;text-decoration:none;color:var(--navy)}
+  .logo i{display:grid;place-items:center;width:28px;height:28px;border-radius:4px;background:var(--navy);color:#fff;font-style:normal;font-size:14px}
+  header ul{list-style:none;display:flex;gap:32px;font-size:15px;font-weight:600}
+  header ul a{text-decoration:none;color:var(--gray)}
+  header ul a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:6px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;transition:background .15s}
+  .btn.navy{background:var(--navy);color:#fff}
+  .btn.navy:hover{background:var(--navy-2)}
+  .btn.line{border-color:#C5CAD3;background:#fff}
+  .btn.line:hover{border-color:var(--navy)}
+  .btn.white{background:#fff;color:var(--navy)}
+  .btn.white:hover{background:var(--mist)}
+  header .btn{min-height:44px;padding:0 18px;font-size:15px}
+
+  /* ===== 첫 화면 ===== */
+  .hero{padding:80px 0 96px}
+  .hero-grid{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:stretch}
+  .hero .kicker{font-size:15px;font-weight:700;color:var(--navy-2)}
+  .hero h1{font-size:clamp(40px,5.2vw,72px);font-weight:800;line-height:1.15;letter-spacing:-0.055em;margin-top:16px}
+  .hero-lead{color:var(--gray);font-size:19px;margin-top:24px;max-width:28em}
+  .hero .btns{display:flex;gap:10px;margin-top:36px;flex-wrap:wrap}
+  .creds{display:flex;gap:32px;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);flex-wrap:wrap}
+  .creds b{display:block;font-size:22px;font-weight:800;letter-spacing:-0.03em;line-height:1.3}
+  .creds span{font-size:14px;color:var(--gray)}
+
+  /* 다가오는 마감 */
+  .due{background:var(--navy);color:#fff;border-radius:8px;padding:36px;display:flex;flex-direction:column}
+  .due .k{font-size:15px;font-weight:600;color:#A9BAD6}
+  .due .dday{display:flex;align-items:baseline;gap:12px;margin-top:8px}
+  .due .dday b{font-size:72px;font-weight:800;letter-spacing:-0.05em;line-height:1}
+  .due h2{font-size:24px;font-weight:800;letter-spacing:-0.035em;line-height:1.35;margin-top:16px}
+  .due .date{color:#C9D4E6;font-size:16px}
+  .due .who{display:inline-block;align-self:flex-start;margin-top:14px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.12);font-size:14px;font-weight:600}
+  .due ol{list-style:none;margin-top:28px;border-top:1px solid rgba(255,255,255,.18)}
+  .due li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:15px}
+  .due li span:last-child{color:#C9D4E6}
+  .due .btn{margin-top:auto;width:100%}
+  .due ol{margin-bottom:28px}
+
+  section{padding:128px 0}
+  .label{font-size:15px;font-weight:700;color:var(--navy-2)}
+  h2.t{font-size:clamp(32px,4.2vw,52px);font-weight:800;line-height:1.22;letter-spacing:-0.05em;margin-top:12px}
+  .lead{color:var(--gray);font-size:19px;margin-top:18px;max-width:32em}
+
+  /* ===== 서비스 ===== */
+  .svc{background:var(--mist)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+  .svc-grid article{background:#fff;border-radius:8px;padding:32px;display:flex;flex-direction:column}
+  .svc-grid .for{font-size:14px;font-weight:700;color:var(--navy-2)}
+  .svc-grid h3{font-size:23px;font-weight:800;letter-spacing:-0.04em;line-height:1.35;margin-top:4px}
+  .svc-grid p{color:var(--gray);font-size:16px;margin-top:10px}
+  .svc-grid ul{list-style:none;margin-top:20px;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:6px;font-size:15px}
+  .svc-grid li{padding-left:22px;position:relative}
+  .svc-grid li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:6px;border-left:2px solid var(--navy-2);border-bottom:2px solid var(--navy-2);transform:rotate(-45deg)}
+
+  /* ===== 기장료 ===== */
+  .fee .grid{display:grid;grid-template-columns:5fr 7fr;gap:80px;align-items:start}
+  .fee-card{border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  .fee-in{padding:36px;display:grid;gap:28px}
+  fieldset{border:0;display:grid;gap:10px}
+  legend{font-size:15px;font-weight:700;margin-bottom:10px}
+  .opts{display:grid;gap:8px}
+  .opts.c2{grid-template-columns:1fr 1fr}
+  .opts.c4{grid-template-columns:repeat(4,1fr)}
+  .opts label{position:relative}
+  .opts input{position:absolute;inset:0;opacity:0;cursor:pointer}
+  .opts span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:6px 10px;border:1px solid #C9CED6;border-radius:6px;font-size:15px;font-weight:700;line-height:1.35}
+  .opts input:checked + span{background:var(--navy);border-color:var(--navy);color:#fff}
+  .opts input:focus-visible + span{outline:2px solid var(--navy-2);outline-offset:2px}
+  .fee-out{background:var(--mist);padding:28px 36px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;border-top:1px solid var(--line)}
+  .fee-out .k{font-size:15px;color:var(--gray)}
+  .fee-out b{display:block;font-size:36px;font-weight:800;letter-spacing:-0.045em;line-height:1.2}
+  .fee-out b small{font-size:17px;font-weight:600}
+  .fee-out .sub{font-size:14px;color:var(--gray)}
+
+  /* ===== 준비 서류 ===== */
+  .docs{background:var(--mist)}
+  .tabs{display:flex;gap:4px;padding:4px;background:#fff;border-radius:8px;width:fit-content;max-width:100%;margin-top:48px;border:1px solid var(--line)}
+  .tabs button{min-height:44px;padding:0 20px;border:0;border-radius:6px;background:transparent;font-size:15px;font-weight:700;color:var(--gray)}
+  .tabs button:hover{color:var(--ink)}
+  .tabs button[aria-selected="true"]{background:var(--navy);color:#fff}
+  .doc-panel{display:grid;grid-template-columns:5fr 7fr;gap:48px;margin-top:32px;background:#fff;border-radius:8px;padding:40px}
+  .doc-panel h3{font-size:26px;font-weight:800;letter-spacing:-0.04em;line-height:1.35}
+  .doc-panel .when{color:var(--gray);margin-top:6px}
+  .doc-panel .tip{margin-top:24px;padding:16px 18px;border-radius:6px;background:#FFF4ED;color:#7C2D12;font-size:15px}
+  .checks{list-style:none;display:grid;gap:0}
+  .checks li{border-bottom:1px solid var(--line)}
+  .checks li:first-child{border-top:1px solid var(--line)}
+  .checks label{display:flex;gap:14px;align-items:flex-start;padding:16px 0;cursor:pointer;font-size:16px;min-height:44px}
+  .checks input{width:20px;height:20px;margin-top:3px;accent-color:var(--navy);flex:none}
+  .checks input:checked + span{color:var(--gray);text-decoration:line-through}
+  .progress{font-size:15px;color:var(--gray);margin-top:16px}
+
+  /* ===== 상담 ===== */
+  .contact{background:var(--navy);color:#fff}
+  .contact .grid{display:grid;grid-template-columns:7fr 5fr;gap:80px;align-items:center}
+  .contact .label{color:#A9BAD6}
+  .contact .lead{color:#C9D4E6}
+  .contact .btns{display:flex;gap:10px;margin-top:32px;flex-wrap:wrap}
+  .contact .btn.ghost{border-color:rgba(255,255,255,.45);color:#fff}
+  .contact .btn.ghost:hover{background:rgba(255,255,255,.08)}
+  .contact img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+  .contact dl{display:grid;grid-template-columns:72px 1fr;gap:10px 16px;margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.18);font-size:16px}
+  .contact dt{color:#A9BAD6}
+
+  footer{background:#0C1A31;color:#8C9AB3;font-size:15px;padding:56px 0 110px}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer .logo{color:#fff}
+  footer .logo i{background:#fff;color:var(--navy)}
+
+  .callbar{display:none}
+  @media (max-width:980px){
+    header ul{display:none}
+    .hero-grid,.fee .grid,.contact .grid{grid-template-columns:1fr;gap:48px}
+    .svc-grid{grid-template-columns:1fr}
+    .doc-panel{grid-template-columns:1fr;gap:28px}
+    .contact img{aspect-ratio:16/9}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    section{padding:88px 0}
+    header .btn{display:none}
+    .hero{padding:48px 0 72px}
+    .hero .btns{display:none}
+    .creds{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .creds b{font-size:18px}
+    .creds span{display:block;line-height:1.45;margin-top:2px}
+    .fee-out .btn{width:100%}
+    .due{padding:28px 24px}
+    .due .dday b{font-size:60px}
+    .fee-in{padding:24px}
+    .fee-out{padding:24px}
+    .opts.c4{grid-template-columns:1fr 1fr}
+    .tabs{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}
+    .tabs button{padding:0 6px}
+    .doc-panel{padding:24px}
+    .callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--white);border-top:1px solid var(--line);padding:10px 20px calc(10px + env(safe-area-inset-bottom))}
+    .callbar a{display:flex;height:52px;align-items:center;justify-content:center;border-radius:6px;background:var(--navy);color:#fff;font-weight:700;text-decoration:none}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#"><i aria-hidden="true">바</i>바른 세무회계</a>
+    <nav aria-label="주요 메뉴"><ul><li><a href="#services">하는 일</a></li><li><a href="#fee">기장료</a></li><li><a href="#docs">준비 서류</a></li><li><a href="#contact">상담</a></li></ul></nav>
+    <a class="btn navy" href="#contact">무료 상담</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">개인사업자 · 법인 · 프리랜서</p>
+        <h1>세금 신고,<br>마감 일주일 전에<br>먼저 연락드려요</h1>
+        <p class="hero-lead">신고 기간마다 필요한 서류를 미리 알려 드리고, 빠진 것이 있으면 저희가 먼저 챙겨요. 사장님은 장사에만 신경 쓰세요.</p>
+        <div class="btns"><a class="btn navy" href="#contact">무료 상담 신청</a><a class="btn line" href="#fee">기장료 확인</a></div>
+        <div class="creds">
+          <div><b>세무사 2명</b><span>직원 6명</span></div>
+          <div><b>320곳</b><span>지금 맡고 있는 사업자</span></div>
+          <div><b>평일 9시까지</b><span>신고 기간엔 주말에도</span></div>
+        </div>
+      </div>
+      <aside class="due" aria-labelledby="due-h">
+        <p class="k">다가오는 신고 마감</p>
+        <p class="dday"><b id="dday">D-0</b></p>
+        <h2 id="due-h">부가세 확정신고</h2>
+        <p class="date" id="due-date"></p>
+        <p class="who" id="due-who"></p>
+        <ol id="due-list" aria-label="그다음 마감"></ol>
+        <a class="btn white" href="#docs">준비 서류 보기</a>
+      </aside>
+    </div>
+  </div>
+
+  <section class="svc" id="services" aria-labelledby="s-h">
+    <div class="wrap">
+      <p class="label">하는 일</p>
+      <h2 class="t" id="s-h">사업 규모에 맞춰<br>필요한 만큼만</h2>
+      <div class="svc-grid">
+        <article><p class="for">가게를 처음 연 사장님</p><h3>사업자 등록부터 첫 신고까지</h3><p>간이과세와 일반과세 중 무엇이 나은지부터 같이 정해요.</p><ul><li>사업자 등록 대행</li><li>카드 단말기, 홈택스 연결</li><li>첫 부가세 신고</li></ul></article>
+        <article><p class="for">매달 장부가 필요한 사업자</p><h3>기장 대리</h3><p>매달 영수증과 카드 내역을 정리해 장부를 대신 써 드려요.</p><ul><li>부가세, 종합소득세 신고</li><li>직원 급여와 4대 보험</li><li>매달 손익 요약 보고</li></ul></article>
+        <article><p class="for">한 번만 맡기고 싶을 때</p><h3>신고 대리</h3><p>프리랜서 종합소득세, 양도세처럼 한 번의 신고만 맡길 수 있어요.</p><ul><li>프리랜서 3.3% 환급</li><li>부동산 양도세</li><li>상속·증여세 상담</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="fee" id="fee" aria-labelledby="f-h">
+    <div class="wrap grid">
+      <div>
+        <p class="label">기장료</p>
+        <h2 class="t" id="f-h">매출과 직원 수로<br>기장료 확인하기</h2>
+        <p class="lead">처음 3개월은 기장료의 절반만 받아요. 조정료는 신고할 때 따로 안내드려요.</p>
+      </div>
+      <form class="fee-card" id="fee-form">
+        <div class="fee-in">
+          <fieldset><legend>사업자 종류</legend><div class="opts c2">
+            <label><input type="radio" name="kind" value="0" checked><span>개인사업자</span></label>
+            <label><input type="radio" name="kind" value="1"><span>법인</span></label>
+          </div></fieldset>
+          <fieldset><legend>1년 매출</legend><div class="opts c4">
+            <label><input type="radio" name="rev" value="0"><span>1억 미만</span></label>
+            <label><input type="radio" name="rev" value="1" checked><span>1억 ~ 3억</span></label>
+            <label><input type="radio" name="rev" value="2"><span>3억 ~ 10억</span></label>
+            <label><input type="radio" name="rev" value="3"><span>10억 이상</span></label>
+          </div></fieldset>
+          <fieldset><legend>직원 수 (사장님 제외)</legend><div class="opts c4">
+            <label><input type="radio" name="emp" value="0" checked><span>없음</span></label>
+            <label><input type="radio" name="emp" value="1"><span>1~2명</span></label>
+            <label><input type="radio" name="emp" value="2"><span>3~5명</span></label>
+            <label><input type="radio" name="emp" value="3"><span>6명 이상</span></label>
+          </div></fieldset>
+        </div>
+        <div class="fee-out" aria-live="polite">
+          <div><p class="k">한 달 기장료</p><b id="fee-val">150,000<small>원</small></b><p class="sub" id="fee-sub">처음 3개월은 75,000원</p></div>
+          <button class="btn navy" type="submit">이 조건으로 상담</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="docs" id="docs" aria-labelledby="d-h">
+    <div class="wrap">
+      <p class="label">준비 서류</p>
+      <h2 class="t" id="d-h">신고마다 챙길 것,<br>체크하면서 준비하세요</h2>
+      <div class="tabs" role="tablist" aria-label="신고 종류">
+        <button type="button" role="tab" id="dt0" aria-selected="true" aria-controls="doc">부가세</button>
+        <button type="button" role="tab" id="dt1" aria-selected="false" aria-controls="doc" tabindex="-1">종합소득세</button>
+        <button type="button" role="tab" id="dt2" aria-selected="false" aria-controls="doc" tabindex="-1">연말정산</button>
+      </div>
+      <div class="doc-panel" role="tabpanel" id="doc" aria-labelledby="dt0">
+        <div><h3 id="doc-name"></h3><p class="when" id="doc-when"></p><p class="tip" id="doc-tip"></p></div>
+        <div><ul class="checks" id="doc-list"></ul><p class="progress" id="doc-prog" aria-live="polite"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="c-h">
+    <div class="wrap grid">
+      <div>
+        <p class="label">무료 상담</p>
+        <h2 class="t" id="c-h">첫 상담은 30분,<br>비용 받지 않아요</h2>
+        <p class="lead">업종과 1년 매출, 궁금한 점을 문자로 보내 주시면 담당 세무사가 직접 전화드려요.</p>
+        <div class="btns"><a class="btn white" href="sms:010-0000-0000">문자로 상담 신청</a><a class="btn ghost" href="tel:02-000-0000">전화 상담</a></div>
+        <dl><dt>주소</dt><dd>OO시 OO로 00, OO빌딩 5층</dd><dt>시간</dt><dd>평일 09:00 – 21:00</dd><dt>등록</dt><dd>한국세무사회 등록 세무사</dd></dl>
+      </div>
+      <img src="https://images.unsplash.com/photo-1713947503588-8ff8196dc4a3?w=1000&q=72&auto=format&fit=crop" alt="창가 책상에서 노트북으로 장부를 정리하는 세무사" loading="lazy">
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span class="logo"><i aria-hidden="true">바</i>바른 세무회계</span><span>홈페이지 제작 샘플입니다. 상호, 인물, 금액은 가상이며 사진은 Unsplash 무료 이미지입니다. 신고 기한은 일반적인 기준이에요.</span></div></footer>
+<div class="callbar"><a href="#contact">무료 상담 신청</a></div>
+
+<script>
+const $=id=>document.getElementById(id),won=n=>n.toLocaleString('ko-KR');
+// ===== 신고 마감 (월, 일, 이름, 대상) =====
+const DUE=[[1,25,"부가세 확정신고","개인·법인 일반과세자"],[2,10,"면세사업자 사업장현황신고","면세 개인사업자"],[3,10,"연말정산 지급명세서 제출","직원이 있는 사업자"],[3,31,"법인세 신고","12월 결산 법인"],[4,25,"부가세 예정신고","법인사업자"],[5,31,"종합소득세 신고","개인사업자·프리랜서"],[7,25,"부가세 확정신고","개인·법인 일반과세자"],[10,25,"부가세 예정신고","법인사업자"]];
+const today=new Date();today.setHours(0,0,0,0);
+const up=[];for(const y of [today.getFullYear(),today.getFullYear()+1])for(const [m,d,n,w] of DUE){const t=new Date(y,m-1,d);if(t>=today)up.push({t,n,w})}
+const fmt=t=>`${t.getFullYear()}년 ${t.getMonth()+1}월 ${t.getDate()}일 (${'일월화수목금토'[t.getDay()]})`;
+const dd=t=>Math.round((t-today)/864e5);
+const [first,...rest]=up;
+$('dday').textContent=dd(first.t)===0?'D-DAY':`D-${dd(first.t)}`;
+$('due-h').textContent=first.n;$('due-date').textContent=fmt(first.t)+'까지';$('due-who').textContent=first.w;
+$('due-list').innerHTML=rest.slice(0,3).map(x=>`<li><span>${x.n}</span><span>${x.t.getMonth()+1}월 ${x.t.getDate()}일</span></li>`).join('');
+// ===== 기장료 =====
+const BASE=[[100000,150000,220000,300000],[180000,250000,350000,500000]],EMP=[0,20000,50000,90000];
+const ff=$('fee-form');
+function fee(){const v=BASE[+ff.kind.value][+ff.rev.value]+EMP[+ff.emp.value];$('fee-val').innerHTML=`${won(v)}<small>원</small>`;$('fee-sub').textContent=`처음 3개월은 ${won(v/2)}원`;return v}
+ff.addEventListener('input',fee);fee();
+ff.addEventListener('submit',e=>{e.preventDefault();const v=fee(),k=['개인사업자','법인'][+ff.kind.value],r=ff.querySelector('[name=rev]:checked + span').textContent,m=ff.querySelector('[name=emp]:checked + span').textContent;
+  location.href='sms:010-0000-0000?body='+encodeURIComponent(`[기장 상담] ${k} / 매출 ${r} / 직원 ${m} / 예상 월 ${won(v)}원 / 업종: `)});
+// ===== 준비 서류 =====
+const DOCS=[
+ ["부가세 신고","1월·7월 25일까지 (법인은 4월·10월 예정신고 포함)",["사업용 카드 사용 내역","세금계산서 매출·매입 내역","현금영수증 매출 내역","배달앱·오픈마켓 정산 내역","임대료 세금계산서"],"카드 내역은 홈택스에 등록한 카드만 자동으로 잡혀요. 등록 안 한 카드는 따로 보내 주세요."],
+ ["종합소득세 신고","5월 31일까지 (성실신고 대상은 6월 30일)",["작년 사업 매출 자료","인건비 지급 내역","차량 유지비, 보험료 영수증","노란우산공제 납입 증명서","가족 기본공제 정보"],"노란우산공제는 최대 500만 원까지 소득공제돼요. 가입 여부를 꼭 알려 주세요."],
+ ["연말정산","다음 해 3월 10일까지 지급명세서 제출",["직원별 근로소득원천징수부","직원 공제 신고서","간소화 자료 (직원 제출)","중도 입사자 전 근무지 원천징수영수증"],"직원 자료는 2월 말까지 모아 주시면 3월 초에 마무리해 드려요."]
+];
+const dtabs=[...document.querySelectorAll('.tabs [role=tab]')];
+function doc(i,focus){
+  dtabs.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});if(focus)dtabs[i].focus();
+  const [n,w,l,tip]=DOCS[i];$('doc').setAttribute('aria-labelledby','dt'+i);
+  $('doc-name').textContent=n;$('doc-when').textContent=w;$('doc-tip').textContent=tip;
+  $('doc-list').innerHTML=l.map(x=>`<li><label><input type="checkbox"><span>${x}</span></label></li>`).join('');
+  prog();
+}
+function prog(){const c=document.querySelectorAll('#doc-list input'),k=[...c].filter(x=>x.checked).length;$('doc-prog').textContent=`${c.length}개 중 ${k}개 준비했어요`}
+$('doc-list').addEventListener('change',prog);
+dtabs.forEach((t,i)=>{t.addEventListener('click',()=>doc(i));t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();doc((i+k+3)%3,true)}})});
+doc(0);
+</script>
+</body>
+</html>

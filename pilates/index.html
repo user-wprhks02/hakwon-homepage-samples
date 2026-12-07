@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>숨 필라테스 | 리포머 그룹·1:1 개인 레슨</title>
+<meta name="description" content="정원 6명 리포머 그룹 레슨과 1:1 개인 레슨. 요일별 시간표와 회원권 가격을 확인하고 첫 체험을 예약하세요.">
+<meta name="theme-color" content="#3B2F27">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="숨 필라테스 | 정원 6명 리포머 레슨">
+<meta property="og:description" content="요일별 시간표와 회원권 가격을 확인하고 첫 체험을 예약하세요.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1747238415033-b74eec07eb59?w=1200&q=75&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%233B2F27'/%3E%3Cpath d='M20 44 A12 12 0 0 1 44 44' stroke='%23E9E0D4' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{--ink:#2B231D;--brown:#3B2F27;--gray:#6E645B;--line:#E6DFD6;--sand:#EFE8DF;--bg:#FAF8F5;--white:#FFFFFF;--sage:#5F7262}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.7;letter-spacing:-0.01em;word-break:keep-all;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+  img{display:block;max-width:100%}
+  a{color:inherit} button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;z-index:60}
+  .skip:focus{top:12px}
+
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+  .logo{display:inline-flex;align-items:center;min-height:44px;font-weight:300;font-size:22px;letter-spacing:.02em;text-decoration:none}
+  .logo b{font-weight:700;margin-right:6px}
+  header ul{list-style:none;display:flex;gap:32px;font-size:15px}
+  header ul a{text-decoration:none;color:var(--gray)}
+  header ul a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1px solid transparent;transition:background .15s}
+  .btn.dark{background:var(--brown);color:#fff}
+  .btn.dark:hover{background:#000}
+  .btn.line{border-color:var(--brown)}
+  .btn.line:hover{background:var(--sand)}
+  header .btn{min-height:44px;padding:0 20px;font-size:15px}
+
+  /* ===== 첫 화면 ===== */
+  .hero{padding:40px 0 0}
+  .hero-grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(42px,5.6vw,80px);font-weight:300;line-height:1.15;letter-spacing:-0.045em}
+  .hero h1 b{font-weight:700}
+  .hero p{color:var(--gray);font-size:19px;margin-top:28px;max-width:24em}
+  .hero .btns{display:flex;gap:10px;margin-top:36px;flex-wrap:wrap}
+  .hero img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 8px 8px}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:1px solid var(--line)}
+  .facts div{padding:20px 0 0}
+  .facts dt{font-size:14px;color:var(--gray)}
+  .facts dd{font-size:24px;font-weight:600;letter-spacing:-0.03em;margin-top:2px}
+
+  section{padding:128px 0}
+  .label{font-size:15px;font-weight:600;color:var(--sage)}
+  h2{font-size:clamp(32px,4.2vw,54px);font-weight:300;line-height:1.25;letter-spacing:-0.045em;margin-top:12px}
+  h2 b{font-weight:700}
+  .lead{color:var(--gray);font-size:19px;margin-top:18px;max-width:32em}
+
+  /* ===== 수업 ===== */
+  .class-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px}
+  .class-grid article{display:flex;flex-direction:column}
+  .class-grid img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:8px}
+  .class-grid h3{font-size:21px;font-weight:700;letter-spacing:-0.035em;line-height:1.35;margin-top:20px}
+  .class-grid .cap{font-size:14px;color:var(--sage);font-weight:600;margin-top:2px}
+  .class-grid p:last-child{color:var(--gray);font-size:16px;margin-top:8px}
+
+  /* ===== 시간표 ===== */
+  .tt{background:var(--white)}
+  .tt-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+  .filters{display:flex;gap:6px;flex-wrap:wrap}
+  .filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--white);font-size:15px;font-weight:600;color:var(--gray)}
+  .filters button:hover{border-color:var(--brown);color:var(--ink)}
+  .filters button[aria-pressed="true"]{background:var(--brown);border-color:var(--brown);color:#fff}
+  .days{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:40px}
+  .day h3{font-size:15px;font-weight:700;padding-bottom:12px;border-bottom:2px solid var(--brown);margin-bottom:12px}
+  .day h3.today{color:var(--sage);border-color:var(--sage)}
+  .slot{list-style:none;display:grid;gap:8px}
+  .slot li{background:var(--bg);border-radius:6px;padding:12px 14px;display:grid;gap:2px;min-height:76px;transition:opacity .15s}
+  .slot li[hidden]{display:none}
+  .slot time{font-size:16px;font-weight:700}
+  .slot span{font-size:14px;color:var(--gray);line-height:1.4}
+  .slot .lv{display:inline-block;width:fit-content;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;margin-top:4px}
+  .lv.b{background:#E7EEE6;color:#3E5543}.lv.i{background:#EFE6DA;color:#6A4F33}.lv.p{background:#ECE4EC;color:#5E4560}
+  .slot .full{opacity:.45}
+  .tt-note{color:var(--gray);font-size:15px;margin-top:20px}
+
+  /* ===== 회원권 ===== */
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+  .plan{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:36px 32px;display:flex;flex-direction:column}
+  .plan.pick{border-color:var(--brown);box-shadow:inset 0 0 0 1px var(--brown)}
+  .plan .name{font-size:15px;font-weight:700;color:var(--sage)}
+  .plan h3{font-size:24px;font-weight:700;letter-spacing:-0.035em;line-height:1.35;margin-top:4px}
+  .plan .price{font-size:36px;font-weight:300;letter-spacing:-0.04em;margin-top:24px;line-height:1.2}
+  .plan .price small{font-size:16px;font-weight:500;margin-left:2px}
+  .plan .per{font-size:15px;color:var(--gray);margin-top:4px}
+  .plan ul{list-style:none;margin-top:24px;padding-top:20px;border-top:1px solid var(--line);display:grid;gap:8px;font-size:16px}
+  .plan li{padding-left:18px;position:relative}
+  .plan li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--sage)}
+  .plan .tag{position:absolute;top:-13px;left:32px;background:var(--brown);color:#fff;font-size:13px;font-weight:700;padding:3px 12px;border-radius:999px}
+  .plan{position:relative}
+
+  /* ===== 강사 ===== */
+  .coach{display:grid;grid-template-columns:5fr 7fr;gap:80px;align-items:center}
+  .coach img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+  .coach blockquote{font-size:26px;font-weight:300;letter-spacing:-0.035em;line-height:1.55;margin-top:24px}
+  .coach dl{display:grid;grid-template-columns:72px 1fr;gap:10px 16px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line);font-size:16px}
+  .coach dt{color:var(--gray)}
+
+  /* ===== 예약 ===== */
+  .book{background:var(--brown);color:#fff}
+  .book .grid{display:grid;grid-template-columns:5fr 6fr;gap:80px;align-items:start}
+  .book .label{color:#C9D4C9}
+  .book .lead{color:#DCD3CA}
+  .steps{list-style:none;margin-top:36px;display:grid;gap:0;counter-reset:s}
+  .steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;padding:16px 0;border-top:1px solid rgba(255,255,255,.18);font-size:16px;color:#EDE6DE}
+  .steps li::before{content:counter(s);font-weight:700;color:#fff}
+  form{background:var(--white);color:var(--ink);padding:40px;border-radius:8px;display:grid;gap:24px}
+  .field{display:grid;gap:8px}
+  .field > span,legend{font-size:15px;font-weight:700}
+  input[type=text],select{font:inherit;font-size:17px;height:52px;padding:0 14px;border:1px solid #D4CCC2;border-radius:6px;background:#fff;color:var(--ink);width:100%}
+  input[type=text]:focus-visible,select:focus-visible{outline:2px solid var(--sage);outline-offset:1px;border-color:var(--sage)}
+  input[aria-invalid="true"]{border-color:#B3261E}
+  .err{color:#B3261E;font-size:15px;min-height:1.5em;margin:-12px 0 -8px}
+  form .btn{width:100%}
+
+  footer{background:#1F1915;color:#A99E93;font-size:15px;padding:56px 0 110px}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer .logo{color:#fff}
+
+  .callbar{display:none}
+  @media (max-width:980px){
+    header ul{display:none}
+    .hero-grid,.coach,.book .grid{grid-template-columns:1fr;gap:40px}
+    .hero img{aspect-ratio:4/3;border-radius:160px 160px 8px 8px}
+    .class-grid{grid-template-columns:1fr 1fr}
+    .days{grid-template-columns:repeat(3,1fr);row-gap:32px}
+    .plans{grid-template-columns:1fr;gap:28px}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    section{padding:88px 0}
+    header .btn{display:none}
+    .hero{padding-top:16px}
+    .hero .btns{display:none}
+    .hero img{aspect-ratio:1/1;border-radius:120px 120px 8px 8px}
+    .facts dd{font-size:20px}
+    .class-grid{gap:28px 16px}
+    .class-grid h3{font-size:18px;margin-top:14px}
+    .class-grid p:last-child{font-size:15px}
+    .days{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;gap:12px;margin:40px -20px 0;padding:0 20px 8px;scrollbar-width:none}
+    .days::-webkit-scrollbar{display:none}
+    .day{flex:0 0 150px;scroll-snap-align:start}
+    .plan{padding:28px 24px}
+    .plan .tag{left:24px}
+    .coach blockquote{font-size:22px}
+    form{padding:24px}
+    .callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--bg);border-top:1px solid var(--line);padding:10px 20px calc(10px + env(safe-area-inset-bottom))}
+    .callbar a{display:flex;height:52px;align-items:center;justify-content:center;border-radius:999px;background:var(--brown);color:#fff;font-weight:700;text-decoration:none}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#"><b>숨</b>필라테스</a>
+    <nav aria-label="주요 메뉴"><ul><li><a href="#classes">수업</a></li><li><a href="#timetable">시간표</a></li><li><a href="#plans">회원권</a></li><li><a href="#book">체험 예약</a></li></ul></nav>
+    <a class="btn dark" href="#book">첫 체험 예약</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>몸이 기억하는<br><b>바른 자세</b>까지</h1>
+        <p>정원 6명 리포머 그룹 레슨. 강사가 한 명 한 명의 골반과 어깨 위치를 직접 잡아 드려요.</p>
+        <div class="btns"><a class="btn dark" href="#book">첫 체험 예약</a><a class="btn line" href="#timetable">시간표 보기</a></div>
+        <dl class="facts">
+          <div><dt>한 반 정원</dt><dd>6명</dd></div>
+          <div><dt>리포머</dt><dd>6대</dd></div>
+          <div><dt>첫 체험</dt><dd>25,000원</dd></div>
+        </dl>
+      </div>
+      <img src="https://images.unsplash.com/photo-1747238415033-b74eec07eb59?w=1400&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1747238415033-b74eec07eb59?w=700&q=70&auto=format&fit=crop 700w, https://images.unsplash.com/photo-1747238415033-b74eec07eb59?w=1400&q=75&auto=format&fit=crop 1400w" sizes="(max-width:980px) 100vw, 680px" alt="아치형 벽 앞에서 리포머 위에 다리를 뻗고 있는 회원" fetchpriority="high">
+    </div>
+  </div>
+
+  <section id="classes" aria-labelledby="c-h">
+    <div class="wrap">
+      <p class="label">수업</p>
+      <h2 id="c-h">지금 몸에 맞는<br><b>수업부터</b> 시작해요</h2>
+      <div class="class-grid">
+        <article><img src="https://images.unsplash.com/photo-1747239685045-fcbcf98985db?w=800&q=72&auto=format&fit=crop" alt="리포머 위에서 팔로 몸을 지탱하는 동작" loading="lazy"><h3>리포머 그룹</h3><p class="cap">정원 6명 · 50분</p><p>기구의 스프링으로 근육을 늘리고 버티는 기본 수업이에요.</p></article>
+        <article><img src="https://images.unsplash.com/photo-1747237602396-20cb5331ee7b?w=800&q=72&auto=format&fit=crop" alt="리포머 스트랩을 잡고 동작하는 회원" loading="lazy"><h3>1:1 개인 레슨</h3><p class="cap">강사 1명 · 50분</p><p>통증이 있거나 처음이라 걱정될 때 추천해요.</p></article>
+        <article><img src="https://images.unsplash.com/photo-1747240549807-fc3962949818?w=800&q=72&auto=format&fit=crop" alt="리포머 위에서 플랭크 자세를 하는 회원" loading="lazy"><h3>듀엣 레슨</h3><p class="cap">2명 · 50분</p><p>친구, 가족과 함께 같은 시간에 받는 소수 레슨이에요.</p></article>
+        <article><img src="https://images.unsplash.com/photo-1783841193384-4269c68aa050?w=800&q=72&auto=format&fit=crop" alt="리포머 여러 대가 놓인 넓은 스튜디오" loading="lazy"><h3>산전·산후</h3><p class="cap">정원 4명 · 50분</p><p>임신 16주부터, 출산 6주 뒤부터 들을 수 있어요.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tt" id="timetable" aria-labelledby="t-h">
+    <div class="wrap">
+      <div class="tt-head">
+        <div><p class="label">시간표</p><h2 id="t-h">이번 주 <b>그룹 레슨</b></h2></div>
+        <div class="filters" role="group" aria-label="난이도로 거르기">
+          <button type="button" aria-pressed="true" data-lv="all">전체</button>
+          <button type="button" aria-pressed="false" data-lv="b">입문</button>
+          <button type="button" aria-pressed="false" data-lv="i">중급</button>
+          <button type="button" aria-pressed="false" data-lv="p">산전·산후</button>
+        </div>
+      </div>
+      <div class="days" id="days"></div>
+      <p class="tt-note">흐리게 보이는 수업은 이미 마감됐어요. 일요일은 쉬어요.</p>
+    </div>
+  </section>
+
+  <section id="plans" aria-labelledby="p-h">
+    <div class="wrap">
+      <p class="label">회원권</p>
+      <h2 id="p-h">횟수가 많을수록<br><b>1회 가격이 내려가요</b></h2>
+      <div class="plans">
+        <article class="plan"><p class="name">그룹 8회</p><h3>주 2회, 한 달</h3><p class="price">240,000<small>원</small></p><p class="per">1회 30,000원</p><ul><li>사용 기간 5주</li><li>예약 앱으로 시간 선택</li></ul></article>
+        <article class="plan pick"><span class="tag">가장 많이 골라요</span><p class="name">그룹 24회</p><h3>주 2회, 세 달</h3><p class="price">624,000<small>원</small></p><p class="per">1회 26,000원</p><ul><li>사용 기간 14주</li><li>일시 정지 2주 가능</li><li>체형 사진 비교 2회</li></ul></article>
+        <article class="plan"><p class="name">1:1 개인 10회</p><h3>원하는 시간에</h3><p class="price">700,000<small>원</small></p><p class="per">1회 70,000원</p><ul><li>사용 기간 3개월</li><li>첫 수업에 자세 분석</li></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0" aria-labelledby="co-h">
+    <div class="wrap coach">
+      <img src="https://images.unsplash.com/photo-1747239202356-764770773c9a?w=1000&q=72&auto=format&fit=crop" alt="한 팔을 위로 뻗어 동작을 시범 보이는 강사" loading="lazy">
+      <div>
+        <p class="label">대표 강사</p>
+        <h2 id="co-h"><b>박OO</b> 원장</h2>
+        <blockquote>“예쁜 동작보다 아프지 않은 동작이 먼저예요. 첫 달은 숨 쉬는 법부터 같이 연습해요.”</blockquote>
+        <dl><dt>자격</dt><dd>국제 필라테스 지도자 자격 (리포머·매트)</dd><dt>경력</dt><dd>재활 센터 운동 지도 6년, 스튜디오 운영 4년</dd></dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="book" id="book" aria-labelledby="bk-h">
+    <div class="wrap grid">
+      <div>
+        <p class="label">첫 체험</p>
+        <h2 id="bk-h">50분 체험,<br><b>25,000원</b></h2>
+        <p class="lead">체험 당일 회원권을 등록하면 체험비는 빼 드려요.</p>
+        <ol class="steps"><li>자세와 통증 부위를 10분 상담해요</li><li>리포머 기본 동작을 30분 배워요</li><li>나에게 맞는 수업과 횟수를 안내받아요</li></ol>
+      </div>
+      <form id="form" novalidate>
+        <label class="field"><span>이름</span><input type="text" name="who" autocomplete="name" placeholder="예: 김지원" aria-describedby="err"></label>
+        <label class="field"><span>원하는 수업</span><select name="cls"><option>리포머 그룹</option><option>1:1 개인 레슨</option><option>듀엣 레슨</option><option>산전·산후</option></select></label>
+        <label class="field"><span>원하는 시간</span><select name="time"><option>평일 오전</option><option>평일 점심</option><option>평일 저녁</option><option>토요일</option></select></label>
+        <p class="err" id="err" aria-live="polite"></p>
+        <button class="btn dark" type="submit">문자로 체험 예약</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span class="logo"><b>숨</b>필라테스</span><span>홈페이지 제작 샘플입니다. 상호, 인물, 가격은 가상이며 사진은 Unsplash 무료 이미지입니다.</span></div></footer>
+<div class="callbar"><a href="#book">첫 체험 예약</a></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const LV={b:'입문',i:'중급',p:'산전·산후'};
+// [요일, [[시간, 수업, 난이도, 남은자리]]]
+const T=[
+ ["월",[["07:00","리포머 기초","b",2],["10:00","리포머 기초","b",0],["12:20","점심 30분 코어","i",3],["19:30","리포머 중급","i",1],["20:40","리포머 기초","b",4]]],
+ ["화",[["10:00","산전·산후","p",2],["12:20","점심 30분 코어","i",0],["19:30","리포머 기초","b",3],["20:40","리포머 중급","i",2]]],
+ ["수",[["07:00","리포머 기초","b",1],["10:00","리포머 중급","i",4],["12:20","점심 30분 코어","i",2],["19:30","리포머 기초","b",0],["20:40","리포머 중급","i",3]]],
+ ["목",[["10:00","산전·산후","p",1],["12:20","점심 30분 코어","i",4],["19:30","리포머 중급","i",0],["20:40","리포머 기초","b",2]]],
+ ["금",[["07:00","리포머 기초","b",3],["10:00","리포머 기초","b",2],["19:30","리포머 중급","i",1]]],
+ ["토",[["10:00","리포머 기초","b",0],["11:10","리포머 중급","i",2],["12:20","산전·산후","p",3]]]
+];
+const today=(new Date().getDay()+6)%7;
+$('days').innerHTML=T.map(([d,s],i)=>`<div class="day"><h3${i===today?' class="today"':''}>${d}요일${i===today?' · 오늘':''}</h3><ul class="slot">${s.map(([t,n,l,left])=>`<li data-lv="${l}"${left?'':' class="full"'}><time>${t}</time><span>${n} · ${left?`${left}자리 남음`:'마감'}</span><em class="lv ${l}" style="font-style:normal">${LV[l]}</em></li>`).join('')}</ul></div>`).join('');
+const fb=[...document.querySelectorAll('.filters button')];
+fb.forEach(b=>b.addEventListener('click',()=>{
+  fb.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const lv=b.dataset.lv;
+  document.querySelectorAll('.slot li').forEach(li=>li.hidden=lv!=='all'&&li.dataset.lv!==lv);
+}));
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();const f=e.target,who=f.who.value.trim();
+  if(!who){$('err').textContent='이름을 적어 주세요.';f.who.setAttribute('aria-invalid','true');f.who.focus();return}
+  f.who.removeAttribute('aria-invalid');$('err').textContent='';
+  location.href='sms:010-0000-0000?body='+encodeURIComponent(`[체험 예약] ${who} / ${f.cls.value} / ${f.time.value}`);
+});
+</script>
+</body>
+</html>

@@ -4,595 +4,375 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>북스텝 영어 | 초3~중2 원서 리딩 영어학원</title>
-<meta name="description" content="한 달에 원서 8권. 질문 두 개로 우리 아이에게 맞는 반을 찾아보세요. 초등·중등 원서 리딩 영어학원입니다.">
-<meta name="theme-color" content="#20453A">
+<meta name="description" content="한 달에 원서 8권. 레벨에 맞는 책을 읽고, 읽은 만큼 말하고 쓰는 초3~중2 원서 리딩 영어. 무료 레벨테스트를 신청하세요.">
+<meta name="theme-color" content="#6E1E2B">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:site_name" content="북스텝 영어">
-<meta property="og:title" content="북스텝 영어 | 우리 아이 책장 찾기">
-<meta property="og:description" content="질문 두 개로 우리 아이에게 맞는 반과 시간표를 바로 확인하세요.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2320453A'/%3E%3Crect x='14' y='14' width='10' height='36' fill='%23E3A72F'/%3E%3Crect x='27' y='20' width='10' height='30' fill='%23FFFFFF'/%3E%3Crect x='40' y='10' width='10' height='40' fill='%234F8FBF'/%3E%3C/svg%3E">
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"EducationalOrganization",
-  "name":"북스텝 영어",
-  "description":"초3~중2 원서 리딩 영어학원",
-  "telephone":"010-0000-0000",
-  "address":{"@type":"PostalAddress","streetAddress":"OO로 00, 2층","addressLocality":"OO구","addressRegion":"OO시","addressCountry":"KR"}
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<meta property="og:title" content="북스텝 영어 | 한 달에 원서 8권">
+<meta property="og:description" content="초3~중2 원서 리딩 영어. 무료 레벨테스트를 신청하세요.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1599689868384-59cb2b01bb21?w=1200&q=75&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%236E1E2B'/%3E%3Cpath d='M16 20h14v26H16zM34 20h14v26H34z' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://images.unsplash.com">
 <style>
-  :root{
-    --green:#20453A; --green-2:#2E5C4E; --sage:#EEF3EE; --page:#FFFFFF; --paper:#FBF7EC;
-    --text:#1E2A26; --muted:#55635D; --rule:#CFDAD2;
-    --mustard:#E3A72F; --plum:#6B3A5B; --sky:#4F8FBF; --brick:#C4704F;
-    --toc-w:260px;
-  }
+  :root{--ink:#1B1917;--gray:#625C57;--line:#E7E2DC;--paper:#F7F4EF;--wine:#6E1E2B;--wine-2:#8C2A3A;--white:#FFFFFF}
   *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;scroll-padding-top:24px}
-  body{font-family:"Noto Sans KR",system-ui,sans-serif;color:var(--text);background:var(--page);line-height:1.75;font-size:17px;word-break:keep-all}
-  a{color:inherit}
-  button,input,select{font:inherit;color:inherit}
-  :focus-visible{outline:3px solid var(--mustard);outline-offset:3px;border-radius:2px}
-  .serif{font-family:"Gowun Batang",serif}
-  h1,h2,h3{font-family:"Gowun Batang",serif;font-weight:700;letter-spacing:-0.02em;line-height:1.3;text-wrap:balance}
-  .skip{position:absolute;left:12px;top:-60px;background:var(--green);color:#fff;padding:10px 14px;z-index:50;border-radius:4px}
+  html{scroll-behavior:smooth}
+  body{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;background:var(--white);color:var(--ink);font-size:17px;line-height:1.7;letter-spacing:-0.01em;word-break:keep-all;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+  img{display:block;max-width:100%}
+  a{color:inherit} button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;z-index:60}
   .skip:focus{top:12px}
 
-  /* ===== 책 구조: 왼쪽 목차 + 오른쪽 본문 ===== */
-  .book{display:grid;grid-template-columns:var(--toc-w) 1fr;min-height:100vh}
-  .toc{
-    position:sticky;top:0;height:100vh;overflow-y:auto;
-    background:var(--green);color:#fff;padding:32px 26px;display:flex;flex-direction:column;
-  }
-  .toc .brand{font-family:"Gowun Batang",serif;font-size:22px;font-weight:700;text-decoration:none}
-  .toc .brand:hover{color:var(--mustard)}
-  .toc .tag{font-size:14px;color:#BFD3C9;margin-top:4px}
-  .toc .label{margin-top:40px;font-size:13px;color:#BFD3C9;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:8px}
-  .toc ol{list-style:none;margin-top:8px}
-  .toc li a{display:grid;grid-template-columns:28px 1fr auto;gap:6px;align-items:baseline;padding:9px 0;text-decoration:none;color:#E6EFEA;border-bottom:1px dotted rgba(255,255,255,.18)}
-  .toc li a .n{font-family:"Gowun Batang",serif;color:var(--mustard)}
-  .toc li a .p{font-size:13px;color:#9DB8AC}
-  .toc li a:hover,.toc li a[aria-current="true"]{color:#fff}
-  .toc li a[aria-current="true"] .t{text-decoration:underline;text-decoration-color:var(--mustard);text-underline-offset:5px;text-decoration-thickness:2px}
-  .toc .bottom{margin-top:auto;padding-top:28px;font-size:14px;color:#D5E3DC}
-  .toc .bottom a.call{display:block;font-size:20px;font-weight:700;color:#fff;text-decoration:none;margin-top:2px}
-  .toc .bottom .winter{margin-top:16px;background:var(--mustard);color:var(--text);padding:12px 14px;border-radius:6px;font-size:14px;line-height:1.55}
-  .toc .bottom .winter a{font-weight:700;display:inline-flex;align-items:center;min-height:36px}
-  .toc .bottom .winter a:hover{text-decoration-thickness:3px}
-  .toc .bottom a.call:hover{color:var(--mustard)}
+  header{position:absolute;inset:0 0 auto;z-index:10;color:#fff}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+  .logo{display:inline-flex;align-items:center;min-height:44px;font-weight:800;font-size:20px;letter-spacing:-0.04em;text-decoration:none}
+  header ul{list-style:none;display:flex;gap:32px;font-size:15px;font-weight:600}
+  header ul a{text-decoration:none;opacity:.88}
+  header ul a:hover{opacity:1}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;transition:background .15s}
+  .btn.white{background:#fff;color:var(--wine)}
+  .btn.white:hover{background:var(--paper)}
+  .btn.wine{background:var(--wine);color:#fff}
+  .btn.wine:hover{background:var(--wine-2)}
+  .btn.ghost{border-color:rgba(255,255,255,.6);color:#fff}
+  .btn.ghost:hover{background:rgba(255,255,255,.1)}
+  header .btn{min-height:44px;padding:0 20px;font-size:15px}
 
-  main{min-width:0}
-  .chapter{padding:88px clamp(20px,6vw,88px);border-bottom:1px solid var(--rule)}
-  .chapter.alt{background:var(--sage)}
-  .chapter-head{max-width:640px}
-  .chapter-head .no{font-family:"Gowun Batang",serif;color:#9A4A2A;font-size:16px}
-  .chapter-head h2{font-size:clamp(28px,3.2vw,40px);margin-top:4px}
-  .chapter-head p{margin-top:12px;color:var(--muted)}
+  .hero{position:relative;min-height:100svh;display:grid;align-items:end;color:#fff;background:#3B2A22;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,18,14,.86) 0%,rgba(28,18,14,.5) 50%,rgba(28,18,14,.1) 100%)}
+  .hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:96px}
+  .hero .kicker{font-size:15px;font-weight:600;color:#F1D9DC}
+  .hero h1{font-size:clamp(44px,6.2vw,88px);font-weight:800;line-height:1.1;letter-spacing:-0.06em;margin-top:16px}
+  .hero-lead{font-size:19px;color:#EADFDB;margin-top:24px;max-width:26em}
+  .hero .btns{display:flex;gap:10px;margin-top:36px;flex-wrap:wrap}
 
-  /* ===== 1장: 레벨 찾기 ===== */
-  .finder-chapter{background:var(--paper);padding-top:64px}
-  .finder-chapter h1{font-size:clamp(32px,4.4vw,54px);max-width:14em}
-  .finder-chapter .intro{margin-top:16px;color:var(--muted);max-width:34em;font-size:18px}
-  .finder{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;max-width:1040px}
-  .q{background:#fff;border:1px solid #E2D7BC;border-radius:10px;padding:24px}
-  .q + .q{margin-top:16px}
-  .q legend{font-weight:700;font-size:17px;padding:0}
-  .q fieldset{border:none}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-  .chip input{position:absolute;opacity:0;pointer-events:none}
-  .chip span{display:inline-block;padding:9px 15px;border:1.5px solid var(--rule);border-radius:999px;cursor:pointer;font-size:15px;background:#fff;transition:background .15s,border-color .15s}
-  .chip input:checked + span{background:var(--green);border-color:var(--green);color:#fff}
-  .chip input:focus-visible + span{outline:3px solid var(--mustard);outline-offset:2px}
-  .chip span:hover{border-color:var(--green)}
-  .chip:hover span{border-color:var(--green)}
-  .chip input:checked + span:hover{background:var(--green-2)}
-  .stack .chip{display:block}
-  .stack .chip span{display:block;border-radius:8px;padding:11px 15px}
+  section{padding:128px 0}
+  .label{font-size:15px;font-weight:700;color:var(--wine)}
+  h2{font-size:clamp(32px,4.2vw,52px);font-weight:800;line-height:1.22;letter-spacing:-0.055em;margin-top:12px}
+  .lead{color:var(--gray);font-size:19px;margin-top:18px;max-width:32em}
 
-  .result{background:var(--green);color:#fff;border-radius:10px;padding:26px;position:sticky;top:24px}
-  .result .lbl{font-size:14px;color:#BFD3C9}
-  .result h3{font-size:30px;margin-top:2px}
-  .result .why{margin-top:8px;color:#D5E3DC;font-size:15px}
-  .mini-shelf{display:flex;align-items:flex-end;gap:5px;height:120px;margin-top:22px;border-bottom:8px solid #8A6A43;padding:0 4px}
-  .mini-shelf i{flex:1;border-radius:2px 2px 0 0;background:rgba(255,255,255,.18);transition:background .3s ease}
-  .mini-shelf i:nth-child(1){height:34%}.mini-shelf i:nth-child(2){height:44%}.mini-shelf i:nth-child(3){height:54%}
-  .mini-shelf i:nth-child(4){height:64%}.mini-shelf i:nth-child(5){height:74%}.mini-shelf i:nth-child(6){height:86%}.mini-shelf i:nth-child(7){height:100%}
-  .mini-shelf i.on{background:var(--mustard)}
-  .shelf-nums{display:flex;gap:5px;padding:4px 4px 0;font-size:13px;color:#BFD3C9}
-  .shelf-nums span{flex:1;text-align:center}
-  .result dl{margin-top:20px;display:grid;grid-template-columns:72px 1fr;gap:6px 12px;font-size:15px}
-  .result dt{color:#BFD3C9}
-  .result .go{display:block;margin-top:22px;text-align:center;background:var(--mustard);color:var(--text);font-weight:700;text-decoration:none;padding:14px;border-radius:999px}
-  .result .go:hover{background:#EDB84A}
-  .result.empty h3{font-size:22px}
-  .result .note{margin-top:12px;font-size:13px;color:#9DB8AC}
-  @media (prefers-reduced-motion:reduce){.mini-shelf i,.chip span{transition:none}}
+  /* ===== 숫자 ===== */
+  .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+  .nums div{border-top:2px solid var(--ink);padding-top:20px}
+  .nums b{display:block;font-size:56px;font-weight:800;letter-spacing:-0.05em;line-height:1.1}
+  .nums b small{font-size:22px;font-weight:700;margin-left:4px}
+  .nums p{color:var(--gray);margin-top:8px}
 
-  /* ===== 2장: 하루 일과 (시간 순서) ===== */
-  .day{margin-top:44px;max-width:760px;list-style:none;position:relative}
-  .day::before{content:"";position:absolute;left:91px;top:8px;bottom:8px;width:2px;background:var(--rule)}
-  .day li{display:grid;grid-template-columns:72px 1fr;gap:44px;padding:0 0 34px;position:relative}
-  .day li:last-child{padding-bottom:0}
-  .day time{font-family:"Gowun Batang",serif;font-size:20px;color:var(--green);text-align:right;line-height:1.4}
-  .day li::after{content:"";position:absolute;left:83px;top:8px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--green)}
-  .day h3{font-family:"Noto Sans KR",sans-serif;font-size:18px}
-  .day p{color:var(--muted);margin-top:4px;max-width:34em}
-  .day .tagline{display:inline-block;margin-top:8px;font-size:13px;background:var(--sage);padding:2px 10px;border-radius:999px;color:var(--green)}
+  /* ===== 하루 ===== */
+  .day{background:var(--paper)}
+  .day .grid{display:grid;grid-template-columns:5fr 7fr;gap:80px;align-items:start}
+  .day img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;position:sticky;top:32px}
+  .timeline{list-style:none;margin-top:48px}
+  .timeline li{display:grid;grid-template-columns:96px 1fr;gap:16px;padding:24px 0;border-top:1px solid #DCD5CC}
+  .timeline li:last-child{border-bottom:1px solid #DCD5CC}
+  .timeline time{font-size:20px;font-weight:800;letter-spacing:-0.03em;color:var(--wine)}
+  .timeline b{display:block;font-size:20px;font-weight:700;letter-spacing:-0.03em;line-height:1.4}
+  .timeline p{color:var(--gray);margin-top:4px}
 
-  /* ===== 3장: 대출 카드 + 후기 ===== */
-  .cards{margin-top:44px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
-  .libcard{background:var(--paper);border:1px solid #E2D7BC;padding:22px;box-shadow:0 14px 26px -18px rgba(30,42,38,.5);font-size:15px}
-  .libcard header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--text);padding-bottom:8px;gap:8px;flex-wrap:wrap}
-  .libcard header b{font-family:"Gowun Batang",serif;font-size:18px}
-  .libcard header span{font-size:13px;color:var(--muted)}
-  .libcard table{width:100%;border-collapse:collapse;margin-top:6px}
-  .libcard th{font-size:13px;color:var(--muted);text-align:left;font-weight:500;padding:6px 4px;border-bottom:1px solid #D9CCAA}
-  .libcard td{padding:9px 4px;border-bottom:1px solid #E8DFC6}
-  .libcard td.title{font-family:"Gowun Batang",serif}
-  .stamp{display:inline-block;border:2px solid var(--plum);color:var(--plum);font-size:13px;font-weight:700;padding:0 6px;border-radius:3px;transform:rotate(-6deg)}
-  .libcard .sum{margin-top:12px;font-size:14px;color:var(--muted)}
-  .returns{display:grid;gap:14px}
-  .return{background:#fff;border:1px solid var(--rule);border-left:6px solid var(--c,var(--sky));padding:18px 20px;border-radius:4px}
-  .return p{font-family:"Gowun Batang",serif;font-size:16px;line-height:1.7}
-  .return small{display:block;margin-top:8px;color:var(--muted);font-size:13px}
+  /* ===== 레벨별 원서 ===== */
+  .levels-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+  .lv-tabs{display:flex;gap:4px;padding:4px;background:var(--paper);border-radius:999px;margin-top:40px;width:fit-content;max-width:100%}
+  .lv-tabs button{min-height:44px;padding:0 20px;border:0;border-radius:999px;background:transparent;font-size:15px;font-weight:700;color:var(--gray)}
+  .lv-tabs button:hover{color:var(--ink)}
+  .lv-tabs button[aria-selected="true"]{background:var(--wine);color:#fff}
+  .lv-panel{display:grid;grid-template-columns:4fr 8fr;gap:48px;margin-top:32px;align-items:start}
+  .lv-info h3{font-size:28px;font-weight:800;letter-spacing:-0.045em;line-height:1.3}
+  .lv-info p{color:var(--gray);margin-top:8px}
+  .lv-info dl{display:grid;grid-template-columns:72px 1fr;gap:8px 16px;margin-top:24px;padding-top:20px;border-top:1px solid var(--line);font-size:16px}
+  .lv-info dt{color:var(--gray)}
+  .shelf{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .shelf li{display:flex;flex-direction:column}
+  .cover{aspect-ratio:2/3;border-radius:4px 8px 8px 4px;padding:18px 16px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;box-shadow:inset 6px 0 0 rgba(0,0,0,.18)}
+  .cover b{font-size:17px;font-weight:800;line-height:1.25;letter-spacing:-0.02em}
+  .cover span{font-size:12px;opacity:.8}
+  .shelf .wk{font-size:14px;color:var(--gray);margin-top:10px}
 
-  /* ===== 4장: 주간 시간표 ===== */
-  .week{margin-top:44px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;max-width:960px}
-  .week .d{font-family:"Noto Sans KR",sans-serif;font-size:16px;font-weight:700;text-align:center;padding:8px 0;border-bottom:2px solid var(--green)}
-  .week .col{display:grid;gap:10px;align-content:start}
-  .week .slots{display:grid;gap:10px}
-  .slot{border-radius:6px;padding:12px;font-size:14px;line-height:1.5;color:#fff;background:var(--c)}
-  .slot b{display:block;font-size:15px}
-  .slot.dark{color:var(--text)}
-  .slot.none{background:transparent;border:1.5px dashed var(--rule);color:var(--muted);text-align:center}
-  .fees{margin-top:28px;max-width:960px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--rule);border-radius:8px;background:#fff;overflow:hidden}
-  .fees div{padding:16px 18px;border-left:1px solid var(--rule)}
-  .fees div:first-child{border-left:none}
-  .fees span{display:block;font-size:14px;color:var(--muted)}
-  .fees strong{font-size:18px}
-  .fine{margin-top:12px;font-size:14px;color:var(--muted);max-width:40em}
+  /* ===== 독서 카드 ===== */
+  .card-sec{background:var(--wine);color:#fff}
+  .card-sec .grid{display:grid;grid-template-columns:5fr 6fr;gap:80px;align-items:center}
+  .card-sec .label{color:#F1C9CF}
+  .card-sec .lead{color:#EBD3D6}
+  .log{background:#fff;color:var(--ink);border-radius:12px;padding:32px;box-shadow:0 24px 48px rgba(0,0,0,.25)}
+  .log-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+  .log-head b{font-size:19px;font-weight:800;letter-spacing:-0.03em}
+  .log-head span{font-size:14px;color:var(--gray)}
+  .log-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+  .log-stats div{background:var(--paper);border-radius:8px;padding:14px 16px}
+  .log-stats span{font-size:13px;color:var(--gray)}
+  .log-stats b{display:block;font-size:22px;font-weight:800;letter-spacing:-0.03em;line-height:1.3}
+  .log ol{list-style:none;margin-top:20px}
+  .log li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .log li:last-child{border-bottom:0}
+  .log li b{font-weight:700}
+  .log li small{grid-column:1/-1;color:var(--gray);font-size:14px}
+  .log .stars{color:var(--wine);font-weight:700;letter-spacing:.05em}
 
-  /* ===== 5장: 저자 소개 (책날개) ===== */
-  .flap{margin-top:44px;display:grid;grid-template-columns:220px 1fr;gap:0;max-width:820px;background:#fff;border:1px solid var(--rule);box-shadow:-10px 0 0 var(--green)}
-  .flap .photo{background:repeating-linear-gradient(45deg,#E2EBE5 0 10px,#F1F5F2 10px 20px);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--muted);min-height:280px}
-  .flap .bio{padding:28px 30px}
-  .flap .bio .role{font-size:14px;color:var(--muted)}
-  .flap .bio h3{font-size:26px}
-  .flap .bio p{margin-top:14px;font-family:"Gowun Batang",serif;font-size:17px;line-height:1.8}
-  .flap .bio ul{list-style:none;margin-top:16px;font-size:15px;color:var(--muted)}
-  .flap .bio li{padding:3px 0}
+  /* ===== 시간표 ===== */
+  .tt{width:100%;border-collapse:collapse;margin-top:56px}
+  .tt th,.tt td{text-align:left;padding:20px 0;border-bottom:1px solid var(--line)}
+  .tt thead th{font-size:14px;font-weight:600;color:var(--gray);border-bottom:2px solid var(--ink);padding-top:0;padding-bottom:14px}
+  .tt tbody th{font-size:19px;font-weight:800;letter-spacing:-0.03em}
+  .tt .r{text-align:right}
+  .tt td.r{font-weight:700}
+  .note{color:var(--gray);font-size:15px;margin-top:18px}
 
-  /* ===== 6장: Q&A ===== */
-  .qa{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:28px 48px;max-width:960px}
-  .qa h3{font-family:"Noto Sans KR",sans-serif;font-size:17px}
-  .qa h3::before{content:"Q. ";color:var(--brick);font-family:"Gowun Batang",serif}
-  .qa p{margin-top:6px;color:var(--muted);font-size:15px}
+  /* ===== 원장 / FAQ ===== */
+  .about{background:var(--paper)}
+  .about .grid{display:grid;grid-template-columns:5fr 7fr;gap:80px;align-items:start}
+  .about blockquote{font-size:22px;font-weight:700;letter-spacing:-0.035em;line-height:1.6;margin-top:20px}
+  .about dl{display:grid;grid-template-columns:64px 1fr;gap:10px 16px;margin-top:28px;padding-top:20px;border-top:1px solid #DCD5CC;font-size:16px}
+  .about dt{color:var(--gray)}
+  details{border-top:1px solid #DCD5CC}
+  details:last-child{border-bottom:1px solid #DCD5CC}
+  summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:76px;font-weight:700;font-size:19px;letter-spacing:-0.03em;line-height:1.4;cursor:pointer}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"";flex:none;width:10px;height:10px;margin-right:4px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+  details[open] summary::after{transform:translateY(2px) rotate(225deg)}
+  details p{color:var(--gray);padding:0 0 24px;max-width:36em}
+  .faq-title{font-size:15px;font-weight:700;color:var(--wine);margin-bottom:12px}
 
-  /* ===== 7장: 상담 신청서 ===== */
-  .apply{margin-top:40px;display:grid;grid-template-columns:1.1fr 1fr;gap:40px;max-width:1000px;align-items:start}
-  form.sheet{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:26px}
-  .field{display:grid;gap:6px;margin-bottom:16px}
-  .field label{font-weight:500;font-size:15px}
-  .field input,.field select{padding:12px 14px;border:1.5px solid var(--rule);border-radius:8px;background:#fff;width:100%;min-height:48px}
-  .field input:hover,.field select:hover{border-color:#9FB3A8}
-  .field input::placeholder{color:#7C8A84}
-  .field select{appearance:none;-webkit-appearance:none;padding-right:40px;cursor:pointer;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2320453A' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") right 16px center/12px 8px no-repeat}
-  .field input[aria-invalid="true"],.field select[aria-invalid="true"],
-  .field input[aria-invalid="true"]:focus,.field select[aria-invalid="true"]:focus{border-color:#B3261E;box-shadow:0 0 0 3px rgba(179,38,30,.15)}
-  .field input:focus,.field select:focus{border-color:var(--green);outline:none;box-shadow:0 0 0 3px rgba(32,69,58,.15)}
-  .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .send{width:100%;padding:15px;border:none;border-radius:999px;background:var(--green);color:#fff;font-weight:700;cursor:pointer;font-size:16px}
-  .send:hover{background:var(--green-2)}
-  .send:active,.result .go:active,.preview button:active{transform:translateY(1px)}
-  .preview button:hover{background:var(--sage)}
-  .visit dd a:hover{color:#9A4A2A}
-  .err{color:#B3261E;font-size:14px;margin-top:10px;min-height:1em}
-  .preview{display:none;margin-top:16px;background:var(--sage);border-radius:8px;padding:16px;font-size:14px;white-space:pre-line}
-  .preview.show{display:block}
-  .preview button{margin-top:10px;padding:8px 14px;border:1.5px solid var(--green);background:#fff;border-radius:999px;cursor:pointer;font-weight:700;color:var(--green)}
-  .visit dl{display:grid;grid-template-columns:80px 1fr;gap:10px 14px}
-  .visit dt{color:var(--muted)}
-  .map{margin-top:20px;min-height:200px;border:1px solid var(--rule);border-radius:8px;background:var(--sage);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:15px;text-align:center;padding:20px}
+  /* ===== 레벨테스트 ===== */
+  .test .grid{display:grid;grid-template-columns:5fr 6fr;gap:80px;align-items:start}
+  .test address{font-style:normal;margin-top:32px;padding-top:24px;border-top:1px solid var(--line);display:grid;grid-template-columns:72px 1fr;gap:8px 16px;font-size:16px}
+  .test address span:nth-child(odd){color:var(--gray)}
+  .test address a{display:inline-block;padding:10px 0;margin:-10px 0}
+  form{background:var(--paper);padding:40px;border-radius:12px;display:grid;gap:24px}
+  .field{display:grid;gap:8px}
+  .field > span,legend{font-size:15px;font-weight:700}
+  input[type=text],select{font:inherit;font-size:17px;height:52px;padding:0 14px;border:1px solid #D3CBC2;border-radius:8px;background:#fff;color:var(--ink);width:100%}
+  input[type=text]:focus-visible,select:focus-visible{outline:2px solid var(--wine);outline-offset:1px;border-color:var(--wine)}
+  input[aria-invalid="true"]{border-color:#B3261E}
+  fieldset{border:0;display:grid;gap:8px}
+  .chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .chips label{position:relative}
+  .chips input{position:absolute;inset:0;opacity:0;cursor:pointer}
+  .chips span{display:flex;align-items:center;justify-content:center;height:48px;border:1px solid #D3CBC2;border-radius:8px;font-size:16px;font-weight:600;background:#fff}
+  .chips input:checked + span{background:var(--wine);border-color:var(--wine);color:#fff}
+  .chips input:focus-visible + span{outline:2px solid var(--wine);outline-offset:2px}
+  .err{color:#B3261E;font-size:15px;min-height:1.5em;margin:-12px 0 -8px}
+  form .btn{width:100%}
 
-  footer{padding:32px clamp(20px,6vw,88px) 120px;font-size:13px;color:var(--muted);line-height:1.8}
-  .sample{display:inline-block;margin-top:10px;padding:4px 10px;background:var(--mustard);color:var(--text);border-radius:4px}
+  footer{background:var(--ink);color:#A59D96;font-size:15px;padding:48px 0 110px}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer .logo{color:#fff}
 
-  /* ===== 반응형 ===== */
-  .mtop{display:none}
+  .callbar{display:none}
   @media (max-width:980px){
-    .book{grid-template-columns:1fr}
-    .toc{display:none}
-    .mtop{display:block;position:sticky;top:0;z-index:30;background:var(--green);color:#fff}
-    .mtop .bar{display:flex;justify-content:space-between;align-items:center;padding:12px 20px}
-    .mtop .bar{padding-top:4px;padding-bottom:4px}
-    .mtop .brand{font-family:"Gowun Batang",serif;font-weight:700;font-size:20px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-    .mtop .call{font-weight:700;text-decoration:none;font-size:15px;display:inline-flex;align-items:center;min-height:44px}
-    .mtop nav{display:flex;gap:6px;overflow-x:auto;padding:0 20px 12px;scrollbar-width:none}
-    .mtop nav::-webkit-scrollbar{display:none}
-    .mtop nav a{flex:none;font-size:14px;text-decoration:none;padding:0 14px;min-height:44px;display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.3);border-radius:999px;color:#E6EFEA}
-    .mtop nav a[aria-current="true"]{background:var(--mustard);border-color:var(--mustard);color:var(--text);font-weight:700}
-    html{scroll-padding-top:110px}
-    .winter-m{background:var(--mustard);color:var(--text);font-size:14px;padding:10px 20px;text-align:center}
-    .winter-m a{font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
-    .winter-m{padding-top:0;padding-bottom:0}
-    .finder,.cards,.apply{grid-template-columns:1fr}
-    .result{position:static}
-    .week{grid-template-columns:1fr;gap:0}
-    .week .col{grid-template-columns:56px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:start}
-    .week .d{border-bottom:none;text-align:left;padding:10px 0 0;font-size:17px}
-    .week .slots{grid-template-columns:1fr 1fr;gap:8px}
-    .slot.none{grid-column:1/-1}
-    .fees{grid-template-columns:1fr 1fr}
-    .fees div:nth-child(3){border-left:none}
-    .fees div:nth-child(n+3){border-top:1px solid var(--rule)}
-    .qa{grid-template-columns:1fr}
-    .chapter{padding-top:64px;padding-bottom:64px}
+    header ul{display:none}
+    .day .grid,.card-sec .grid,.about .grid,.test .grid,.lv-panel{grid-template-columns:1fr;gap:48px}
+    .day img{position:static;aspect-ratio:16/9}
+    .nums{grid-template-columns:1fr;gap:16px}
   }
-  .winter-m{display:none}
-  @media (max-width:980px){.winter-m{display:block}}
-  @media (max-width:560px){
-    body{font-size:16px}
-    .flap{grid-template-columns:1fr;box-shadow:0 -8px 0 var(--green)}
-    .flap .photo{min-height:180px}
-    .day::before{left:68px}
-    .day li{grid-template-columns:52px 1fr;gap:34px}
-    .day li::after{left:60px}
-    .day time{font-size:17px}
-    .row2{grid-template-columns:1fr}
-    .libcard{padding:18px 14px;font-size:14px}
-    .libcard td,.libcard th{padding-left:2px;padding-right:2px}
-    .libcard td:last-child{white-space:nowrap}
-    .flap .photo{min-height:140px}
-    footer{padding-bottom:40px}
-    .week .slots{grid-template-columns:1fr}
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    section{padding:88px 0}
+    header .btn{display:none}
+    .hero::after{background:linear-gradient(0deg,rgba(28,18,14,.9) 0%,rgba(28,18,14,.55) 60%,rgba(28,18,14,.3) 100%)}
+    .hero .wrap{padding-bottom:104px}
+    .hero .btns{display:none}
+    .nums b{font-size:44px}
+    .timeline li{grid-template-columns:72px 1fr}
+    .timeline time{font-size:17px}
+    .lv-tabs{display:grid;grid-template-columns:repeat(3,1fr);width:100%;border-radius:14px}
+    .lv-tabs button{padding:0 6px;border-radius:10px}
+    .shelf{grid-template-columns:repeat(2,1fr)}
+    .log{padding:22px}
+    .log-stats{gap:8px}
+    .log-stats div{padding:12px}
+    .log-stats b{font-size:19px}
+    .tt thead{display:none}
+    .tt tbody tr{display:grid;grid-template-columns:1fr auto;column-gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+    .tt th,.tt td{padding:0;border:0}
+    .tt tbody th{grid-column:1;grid-row:1}
+    .tt td.r{grid-column:2;grid-row:1}
+    .tt td.who,.tt td.when{grid-column:1/-1;color:var(--gray);font-size:15px}
+    form{padding:24px}
+    .callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--white);border-top:1px solid var(--line);padding:10px 20px calc(10px + env(safe-area-inset-bottom))}
+    .callbar a{display:flex;height:52px;align-items:center;justify-content:center;border-radius:999px;background:var(--wine);color:#fff;font-weight:700;text-decoration:none}
   }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">본문으로 바로가기</a>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">북스텝 영어</a>
+    <nav aria-label="주요 메뉴"><ul><li><a href="#day">수업 하루</a></li><li><a href="#books">레벨별 원서</a></li><li><a href="#timetable">시간표</a></li><li><a href="#test">레벨테스트</a></li></ul></nav>
+    <a class="btn white" href="#test">무료 레벨테스트</a>
+  </div>
+</header>
 
-<!-- 모바일 상단 (목차가 가로 탭으로 바뀜) -->
-<div class="mtop">
-  <div class="bar"><a class="brand" href="#ch1">북스텝 영어</a><a class="call" href="tel:01000000000">010-0000-0000</a></div>
-  <nav aria-label="목차">
-    <a href="#ch1">레벨 찾기</a><a href="#ch2">하루 수업</a><a href="#ch3">대출 카드</a><a href="#ch4">시간표</a><a href="#ch5">원장</a><a href="#ch6">Q&amp;A</a><a href="#ch7">상담 신청</a>
-  </nav>
-</div>
-<div class="winter-m">겨울방학 원서 집중반 12월 29일 개강 · <a href="#ch7">신청하기</a></div>
-
-<div class="book">
-  <aside class="toc" aria-label="목차">
-    <a class="brand" href="#ch1">북스텝 영어</a>
-    <p class="tag">초3~중2 원서 리딩 영어학원</p>
-    <p class="label">목차</p>
-    <ol>
-      <li><a href="#ch1"><span class="n">1</span><span class="t">우리 아이 레벨 찾기</span><span class="p">p.1</span></a></li>
-      <li><a href="#ch2"><span class="n">2</span><span class="t">하루 90분 수업</span><span class="p">p.2</span></a></li>
-      <li><a href="#ch3"><span class="n">3</span><span class="t">대출 카드와 후기</span><span class="p">p.3</span></a></li>
-      <li><a href="#ch4"><span class="n">4</span><span class="t">시간표와 교습비</span><span class="p">p.4</span></a></li>
-      <li><a href="#ch5"><span class="n">5</span><span class="t">원장 소개</span><span class="p">p.5</span></a></li>
-      <li><a href="#ch6"><span class="n">6</span><span class="t">자주 묻는 질문</span><span class="p">p.6</span></a></li>
-      <li><a href="#ch7"><span class="n">7</span><span class="t">상담 신청</span><span class="p">p.7</span></a></li>
-    </ol>
-    <div class="bottom">
-      상담 전화
-      <a class="call" href="tel:01000000000">010-0000-0000</a>
-      <div class="winter"><b>겨울방학 원서 집중반</b><br>12월 29일 개강<br>초등 4~6학년 모집 중<br><a href="#ch7">상담 신청하기</a></div>
+<main id="main">
+  <div class="hero">
+    <img src="https://images.unsplash.com/photo-1599689868384-59cb2b01bb21?w=2000&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1599689868384-59cb2b01bb21?w=800&q=70&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1599689868384-59cb2b01bb21?w=1400&q=72&auto=format&fit=crop 1400w, https://images.unsplash.com/photo-1599689868384-59cb2b01bb21?w=2000&q=75&auto=format&fit=crop 2000w" sizes="100vw" alt="책상에 엎드려 영어책을 손가락으로 짚으며 읽는 아이" fetchpriority="high">
+    <div class="wrap">
+      <p class="kicker">초3 ~ 중2 원서 리딩</p>
+      <h1>한 달에 원서 8권,<br>읽은 만큼 말해요</h1>
+      <p class="hero-lead">문법책보다 이야기책을 먼저 펼쳐요. 아이 레벨에 맞는 원서를 읽고, 읽은 내용으로 말하고 쓰는 연습을 해요.</p>
+      <div class="btns"><a class="btn white" href="#test">무료 레벨테스트 신청</a><a class="btn ghost" href="#books">레벨별 원서 보기</a></div>
     </div>
-  </aside>
+  </div>
 
-  <main id="main">
-    <!-- 1장 -->
-    <section class="chapter finder-chapter" id="ch1" aria-labelledby="h1">
-      <h1 id="h1">한 달에 원서 8권, 읽은 만큼 말하게 됩니다</h1>
-      <p class="intro">학년이 아니라 읽기 수준으로 반을 나눕니다. 아래 질문 두 개에 답하면 우리 아이에게 맞는 반과 시간표를 바로 보여드려요.</p>
+  <section aria-labelledby="n-h">
+    <div class="wrap">
+      <p class="label">북스텝 수업</p>
+      <h2 id="n-h">숫자로 보는 한 달</h2>
+      <div class="nums">
+        <div><b>8<small>권</small></b><p>레벨에 맞는 원서를 일주일에 두 권씩 읽어요.</p></div>
+        <div><b>32<small>회</small></b><p>읽은 책마다 선생님과 1:1로 내용을 말해요.</p></div>
+        <div><b>4<small>편</small></b><p>매주 한 편, 책을 읽고 영어로 짧은 글을 써요.</p></div>
+      </div>
+    </div>
+  </section>
 
-      <div class="finder">
-        <div>
-          <div class="q">
-            <fieldset>
-              <legend>아이가 몇 학년인가요?</legend>
-              <div class="chips" id="grade">
-                <label class="chip"><input type="radio" name="grade" value="초3"><span>초3</span></label>
-                <label class="chip"><input type="radio" name="grade" value="초4"><span>초4</span></label>
-                <label class="chip"><input type="radio" name="grade" value="초5"><span>초5</span></label>
-                <label class="chip"><input type="radio" name="grade" value="초6"><span>초6</span></label>
-                <label class="chip"><input type="radio" name="grade" value="중1"><span>중1</span></label>
-                <label class="chip"><input type="radio" name="grade" value="중2"><span>중2</span></label>
-              </div>
-            </fieldset>
-          </div>
-          <div class="q">
-            <fieldset>
-              <legend>요즘 어떤 영어책을 읽을 수 있나요?</legend>
-              <div class="chips stack" id="reading">
-                <label class="chip"><input type="radio" name="reading" value="0"><span>아직 영어책은 거의 못 읽어요</span></label>
-                <label class="chip"><input type="radio" name="reading" value="1"><span>그림이 많은 쉬운 책은 읽어요</span></label>
-                <label class="chip"><input type="radio" name="reading" value="2"><span>글이 많은 얇은 책(챕터북)을 읽어요</span></label>
-                <label class="chip"><input type="radio" name="reading" value="3"><span>두꺼운 소설도 혼자 읽어요</span></label>
-              </div>
-            </fieldset>
-          </div>
+  <section class="day" id="day" aria-labelledby="d-h">
+    <div class="wrap grid">
+      <img src="https://images.unsplash.com/photo-1610500796385-3ffc1ae2f046?w=1000&q=72&auto=format&fit=crop" alt="바닥에 모여 앉아 책을 함께 보는 아이들" loading="lazy">
+      <div>
+        <p class="label">수업 하루</p>
+        <h2 id="d-h">오후 4시 40분,<br>성장반의 하루</h2>
+        <ol class="timeline">
+          <li><time>16:40</time><div><b>오늘 읽을 책 고르기</b><p>레벨 안에서 아이가 직접 책을 골라요. 고른 이유를 한 문장으로 말해요.</p></div></li>
+          <li><time>16:50</time><div><b>집중 읽기 40분</b><p>소리 내어 읽기와 조용히 읽기를 번갈아 해요. 모르는 단어는 표시만 해 둬요.</p></div></li>
+          <li><time>17:30</time><div><b>1:1 북토크</b><p>선생님과 5분 동안 책 내용을 영어로 이야기해요. 발음과 문장을 바로 고쳐 줘요.</p></div></li>
+          <li><time>17:40</time><div><b>단어와 짧은 글쓰기</b><p>표시한 단어를 정리하고, 오늘 읽은 장면을 세 문장으로 써요.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="books" aria-labelledby="b-h">
+    <div class="wrap">
+      <p class="label">레벨별 원서</p>
+      <h2 id="b-h">이번 달 읽는 책</h2>
+      <div class="lv-tabs" role="tablist" aria-label="레벨">
+        <button type="button" role="tab" id="lt0" aria-selected="true" aria-controls="lv">새싹반</button>
+        <button type="button" role="tab" id="lt1" aria-selected="false" aria-controls="lv" tabindex="-1">성장반</button>
+        <button type="button" role="tab" id="lt2" aria-selected="false" aria-controls="lv" tabindex="-1">숲반</button>
+      </div>
+      <div class="lv-panel" role="tabpanel" id="lv" aria-labelledby="lt0">
+        <div class="lv-info"><h3 id="lv-name"></h3><p id="lv-desc"></p><dl><dt>대상</dt><dd id="lv-who"></dd><dt>책 수준</dt><dd id="lv-ar"></dd></dl></div>
+        <ul class="shelf" id="shelf"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="card-sec" aria-labelledby="l-h">
+    <div class="wrap grid">
+      <div>
+        <p class="label">독서 기록</p>
+        <h2 id="l-h">읽은 책은<br>전부 기록에 남아요</h2>
+        <p class="lead">아이가 읽은 책, 걸린 시간, 북토크 점수를 매달 정리해 보내드려요. 몇 권을 읽었는지, 어느 책에서 막혔는지 한눈에 볼 수 있어요.</p>
+      </div>
+      <article class="log" aria-label="독서 기록 예시">
+        <div class="log-head"><b>박OO · 11월 독서 기록</b><span>성장반</span></div>
+        <div class="log-stats">
+          <div><span>읽은 책</span><b>9권</b></div>
+          <div><span>읽은 단어</span><b>48,200</b></div>
+          <div><span>북토크 평균</span><b>4.3점</b></div>
         </div>
+        <ol>
+          <li><b>Frog and Toad Are Friends</b><span class="stars" aria-label="5점 만점에 5점">5.0</span><small>11월 4일 · 2일 만에 다 읽음</small></li>
+          <li><b>Magic Tree House #1</b><span class="stars" aria-label="5점 만점에 4점">4.0</span><small>11월 11일 · 모르는 단어 12개 정리</small></li>
+          <li><b>Nate the Great</b><span class="stars" aria-label="5점 만점에 4.5점">4.5</span><small>11월 18일 · 줄거리 영어로 3문장 발표</small></li>
+        </ol>
+      </article>
+    </div>
+  </section>
 
-        <div class="result empty" id="result" aria-live="polite">
-          <p class="lbl">추천 결과</p>
-          <h3 id="r-name">질문에 답하면 여기에 나타나요</h3>
-          <p class="why" id="r-why">학년과 읽기 수준을 골라주세요.</p>
-          <div class="mini-shelf" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="shelf-nums" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div>
-          <dl id="r-info" hidden>
-            <dt>책장</dt><dd id="r-shelf"></dd>
-            <dt>수업</dt><dd id="r-time"></dd>
-            <dt>교습비</dt><dd id="r-fee"></dd>
-          </dl>
-          <a class="go" id="r-go" href="#ch7" hidden>이 반으로 레벨테스트 신청</a>
-          <p class="note">정확한 반은 30분 무료 레벨테스트로 확인합니다.</p>
-        </div>
-      </div>
-    </section>
+  <section id="timetable" aria-labelledby="t-h">
+    <div class="wrap">
+      <p class="label">시간표</p>
+      <h2 id="t-h">일주일 시간표</h2>
+      <table class="tt">
+        <thead><tr><th scope="col">반</th><th scope="col">대상</th><th scope="col">요일 · 시간</th><th scope="col" class="r">한 달</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">새싹반</th><td class="who">초3 ~ 초4</td><td class="when">월 · 수 · 금 15:00 – 16:30</td><td class="r">250,000원</td></tr>
+          <tr><th scope="row">성장반</th><td class="who">초5 ~ 초6</td><td class="when">월 · 수 · 금 16:40 – 18:10</td><td class="r">280,000원</td></tr>
+          <tr><th scope="row">숲반</th><td class="who">중1 ~ 중2</td><td class="when">화 · 목 18:30 – 21:00</td><td class="r">320,000원</td></tr>
+        </tbody>
+      </table>
+      <p class="note">교습비는 교육지원청에 신고한 금액이에요. 원서는 학원 도서관에서 빌려 읽어요.</p>
+    </div>
+  </section>
 
-    <!-- 2장 -->
-    <section class="chapter" id="ch2">
-      <div class="chapter-head">
-        <p class="no">2장</p>
-        <h2>오후 4시 40분, 성장반의 하루</h2>
-        <p>모든 반이 같은 순서로 90분을 보냅니다. 매번 같은 흐름이라 아이들이 금방 익숙해져요.</p>
+  <section class="about" aria-labelledby="a-h">
+    <div class="wrap grid">
+      <div>
+        <p class="label">원장 소개</p>
+        <h2 id="a-h">김OO 원장</h2>
+        <blockquote>“영어를 잘하는 아이들은 대부분 책을 좋아하는 아이들이었어요. 그래서 책을 좋아하게 만드는 학원을 열었어요.”</blockquote>
+        <dl><dt>전공</dt><dd>OO대학교 영어교육과</dd><dt>경력</dt><dd>초·중등 영어 지도 10년, 원서 2,000권 보유</dd></dl>
       </div>
-      <ol class="day">
-        <li><time>16:40</time><div><h3>책 고르고 혼자 읽기</h3><p>학원 도서관에서 자기 책장 단계의 책을 골라 25분 동안 조용히 읽습니다. 모르는 단어는 연필로 표시만 해둬요.</p><span class="tagline">25분</span></div></li>
-        <li><time>17:05</time><div><h3>단어와 문장 정리</h3><p>표시한 단어를 함께 정리하고, 책 속 문장 하나를 골라 문법을 짚어 봅니다.</p><span class="tagline">20분</span></div></li>
-        <li><time>17:25</time><div><h3>4명씩 말하기</h3><p>읽은 내용을 영어로 설명하고 서로 질문합니다. 선생님은 테이블을 돌며 표현을 고쳐 줘요.</p><span class="tagline">25분</span></div></li>
-        <li><time>17:50</time><div><h3>쓰고 대출 카드에 기록</h3><p>세 문장 요약이나 내 생각을 써서 냅니다. 다 읽은 책은 대출 카드에 도장을 받아요.</p><span class="tagline">20분</span></div></li>
-        <li><time>18:10</time><div><h3>책 빌려서 귀가</h3><p>집에서 읽을 책을 2권까지 빌려 갑니다. 쓴 글은 다음 수업까지 첨삭해서 돌려줘요.</p></div></li>
-      </ol>
-    </section>
+      <div>
+        <p class="faq-title">상담 때 가장 많이 받는 질문</p>
+        <details><summary>문법은 따로 안 하나요?</summary><p>숲반(중등)부터 주 1회 문법 시간을 따로 둬요. 초등은 읽은 문장 안에서 자연스럽게 익혀요.</p></details>
+        <details><summary>영어를 처음 시작해도 되나요?</summary><p>파닉스를 마쳤다면 새싹반부터 시작할 수 있어요. 레벨테스트에서 같이 확인해요.</p></details>
+        <details><summary>책은 사야 하나요?</summary><p>학원 도서관에 2,000권이 있어서 따로 사지 않아도 돼요. 집에 빌려 가서 읽을 수도 있어요.</p></details>
+        <details><summary>숙제는 얼마나 있나요?</summary><p>하루 20분 읽기 숙제가 있어요. 읽은 시간만 기록해 오면 돼요.</p></details>
+      </div>
+    </div>
+  </section>
 
-    <!-- 3장 -->
-    <section class="chapter alt" id="ch3">
-      <div class="chapter-head">
-        <p class="no">3장</p>
-        <h2>읽은 책은 전부 카드에 남습니다</h2>
-        <p>한 달이 끝나면 대출 카드 사진과 다음 달에 읽을 책 목록을 학부모님께 보내드려요.</p>
+  <section class="test" id="test" aria-labelledby="ts-h">
+    <div class="wrap grid">
+      <div>
+        <p class="label">무료 레벨테스트</p>
+        <h2 id="ts-h">30분이면<br>맞는 책이 보여요</h2>
+        <p class="lead">읽기와 말하기를 함께 봐요. 결과를 보고 아이에게 맞는 반과 첫 달 원서 목록을 알려드려요.</p>
+        <address>
+          <span>주소</span><span>OO시 OO동 OO프라자 4층</span>
+          <span>시간</span><span>평일 14:00 – 21:00</span>
+          <span>전화</span><span><a href="tel:010-0000-0000">010-0000-0000</a></span>
+        </address>
       </div>
-      <div class="cards">
-        <div class="libcard" role="figure" aria-label="학생 대출 카드 예시">
-          <header><b>박OO의 대출 카드</b><span>12월, 책장 4단계</span></header>
-          <table>
-            <thead><tr><th scope="col">날짜</th><th scope="col">책 제목</th><th scope="col">단계</th><th scope="col">완독</th></tr></thead>
-            <tbody>
-              <tr><td>12/1</td><td class="title">The Lost Kite</td><td>4</td><td><span class="stamp">완독</span></td></tr>
-              <tr><td>12/4</td><td class="title">Max and the Snow Fort</td><td>4</td><td><span class="stamp">완독</span></td></tr>
-              <tr><td>12/8</td><td class="title">A Map for Mina</td><td>4</td><td><span class="stamp">완독</span></td></tr>
-              <tr><td>12/11</td><td class="title">The Quiet Lighthouse</td><td>5</td><td>읽는 중</td></tr>
-            </tbody>
-          </table>
-          <p class="sum">이번 달 3권 완독. 다음 주부터 5단계 책을 시작합니다.</p>
-        </div>
-        <div class="returns" aria-label="학부모 후기">
-          <figure class="return" style="--c:var(--sky)"><p>집에서는 영어책을 펴지도 않던 아이가, 이제는 빌린 책을 주말에도 들고 다녀요.</p><small>초4 학부모, 8개월째</small></figure>
-          <figure class="return" style="--c:var(--plum)"><p>대출 카드가 오니까 한 달 동안 뭘 읽었는지 한눈에 보여요. 아이랑 책 얘기를 하게 됐습니다.</p><small>초6 학부모, 1년 2개월째</small></figure>
-          <figure class="return" style="--c:var(--mustard)"><p>중학교 서술형에서 막히지 않더라고요. 매주 쓰고 첨삭받은 게 쌓인 것 같아요.</p><small>중1 학부모, 2년째</small></figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4장 -->
-    <section class="chapter" id="ch4">
-      <div class="chapter-head">
-        <p class="no">4장</p>
-        <h2>일주일 시간표</h2>
-        <p>모든 반은 8명 정원이고, 일주일에 두 번 90분씩 수업합니다.</p>
-      </div>
-      <div class="week" role="list" aria-label="주간 시간표">
-        <div class="col" role="listitem"><h3 class="d">월요일</h3><div class="slots">
-          <div class="slot" style="--c:#2F6A99"><b>시작반</b>15:00 ~ 16:30</div>
-          <div class="slot" style="--c:#6B3A5B"><b>성장반</b>16:40 ~ 18:10</div>
-          </div></div>
-        <div class="col" role="listitem"><h3 class="d">화요일</h3><div class="slots">
-          <div class="slot dark" style="--c:#E3A72F"><b>도약반</b>16:40 ~ 18:10</div>
-          <div class="slot" style="--c:#2B2F3A"><b>심화반</b>18:30 ~ 20:00</div>
-          </div></div>
-        <div class="col" role="listitem"><h3 class="d">수요일</h3><div class="slots">
-          <div class="slot" style="--c:#2F6A99"><b>시작반</b>15:00 ~ 16:30</div>
-          <div class="slot" style="--c:#6B3A5B"><b>성장반</b>16:40 ~ 18:10</div>
-          </div></div>
-        <div class="col" role="listitem"><h3 class="d">목요일</h3><div class="slots">
-          <div class="slot dark" style="--c:#E3A72F"><b>도약반</b>16:40 ~ 18:10</div>
-          <div class="slot" style="--c:#2B2F3A"><b>심화반</b>18:30 ~ 20:00</div>
-          </div></div>
-        <div class="col" role="listitem"><h3 class="d">금요일</h3><div class="slots">
-          <div class="slot none">자유 독서<br>15:00 ~ 19:00<br>누구나 와서 읽기</div>
-          </div></div>
-      </div>
-      <div class="fees" aria-label="반별 교습비">
-        <div><span>시작반 (초3~4)</span><strong>220,000원</strong></div>
-        <div><span>성장반 (초4~6)</span><strong>250,000원</strong></div>
-        <div><span>도약반 (초5~중1)</span><strong>270,000원</strong></div>
-        <div><span>심화반 (중1~2)</span><strong>300,000원</strong></div>
-      </div>
-      <p class="fine">월 교습비이며 교육지원청에 신고된 금액입니다. 원서는 학원 도서관에서 빌려 읽어서 교재비가 따로 없어요.</p>
-    </section>
-
-    <!-- 5장 -->
-    <section class="chapter alt" id="ch5">
-      <div class="chapter-head">
-        <p class="no">5장</p>
-        <h2>이 학원을 만든 사람</h2>
-      </div>
-      <div class="flap">
-        <div class="photo">원장 사진</div>
-        <div class="bio">
-          <p class="role">원장, 모든 반 직접 수업</p>
-          <h3>최OO</h3>
-          <p>"영어를 잘하는 아이들의 공통점은 단 하나, 영어책을 많이 읽었다는 것이었습니다. 그 습관을 학원에서 만들어 주고 싶었습니다."</p>
-          <ul>
-            <li>OO대학교 영어영문학과 졸업</li>
-            <li>초·중등 영어 지도 10년</li>
-            <li>학원 도서관 원서 1,200권 직접 선정</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6장 -->
-    <section class="chapter" id="ch6">
-      <div class="chapter-head">
-        <p class="no">6장</p>
-        <h2>상담 때 가장 많이 받는 질문</h2>
-      </div>
-      <div class="qa">
-        <div><h3>레벨테스트는 어떻게 보나요?</h3><p>무료이고 30분 걸립니다. 짧은 책 읽기, 간단한 대화, 단어 확인으로 진행하고 바로 결과를 설명해 드려요.</p></div>
-        <div><h3>파닉스를 아직 못 뗐는데 괜찮나요?</h3><p>시작반에서 파닉스부터 함께 합니다. 그림책을 소리 내어 읽으면서 자연스럽게 익혀요.</p></div>
-        <div><h3>문법은 따로 안 가르치나요?</h3><p>책 속 문장으로 문법을 짚어 줍니다. 심화반은 중학교 내신에 맞춘 문법 정리 시간이 따로 있어요.</p></div>
-        <div><h3>결석하면 보강이 되나요?</h3><p>미리 알려주시면 같은 주 다른 요일의 같은 단계 반에 들어갈 수 있게 안내해 드립니다.</p></div>
-      </div>
-    </section>
-
-    <!-- 7장 -->
-    <section class="chapter alt" id="ch7">
-      <div class="chapter-head">
-        <p class="no">7장</p>
-        <h2>레벨테스트 신청</h2>
-        <p>신청서를 쓰고 보내기를 누르면 휴대폰 문자 앱이 열리고 내용이 자동으로 채워집니다. 확인 후 전송만 하시면 돼요.</p>
-      </div>
-      <div class="apply">
-        <form class="sheet" id="apply" novalidate>
-          <div class="row2">
-            <div class="field"><label for="f-name">학생 이름</label><input id="f-name" name="name" autocomplete="off" placeholder="예: 김하늘"></div>
-            <div class="field"><label for="f-grade">학년</label>
-              <select id="f-grade" name="grade"><option value="">선택해 주세요</option><option>초3</option><option>초4</option><option>초5</option><option>초6</option><option>중1</option><option>중2</option></select>
-            </div>
+      <form id="form" novalidate>
+        <label class="field"><span>아이 이름</span><input type="text" name="who" autocomplete="off" placeholder="예: 박하은" aria-describedby="err"></label>
+        <fieldset>
+          <legend>학년</legend>
+          <div class="chips">
+            <label><input type="radio" name="g" value="초3~4" checked><span>초3~4</span></label>
+            <label><input type="radio" name="g" value="초5~6"><span>초5~6</span></label>
+            <label><input type="radio" name="g" value="중1~2"><span>중1~2</span></label>
           </div>
-          <div class="field"><label for="f-class">희망 반</label>
-            <select id="f-class" name="klass"><option value="">아직 모르겠어요</option><option>시작반</option><option>성장반</option><option>도약반</option><option>심화반</option></select>
-          </div>
-          <div class="row2">
-            <div class="field"><label for="f-phone">연락받을 번호</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-1234-5678"></div>
-            <div class="field"><label for="f-when">편한 테스트 시간</label>
-              <select id="f-when" name="when"><option>평일 오후</option><option>평일 저녁</option><option>토요일</option></select>
-            </div>
-          </div>
-          <button class="send" type="submit">문자로 신청 보내기</button>
-          <p class="err" id="f-err" role="alert"></p>
-          <div class="preview" id="f-preview">
-            <span id="f-text"></span>
-            <br><button type="button" id="f-copy">내용 복사하기</button>
-          </div>
-        </form>
-        <div class="visit">
-          <dl>
-            <dt>주소</dt><dd>OO시 OO구 OO로 00, 2층</dd>
-            <dt>상담</dt><dd>평일 13:00 ~ 21:00</dd>
-            <dt>전화</dt><dd><a href="tel:01000000000">010-0000-0000</a></dd>
-            <dt>주차</dt><dd>건물 지하 30분 무료</dd>
-          </dl>
-          <div class="map">네이버 지도 영역<br>(실제 제작 시 학원 위치 지도가 들어갑니다)</div>
-        </div>
-      </div>
-    </section>
-
-    <footer>
-      북스텝 영어 · 학원 등록번호 제0000-00호 · 대표 최OO<br>
-      교습비 등은 관할 교육지원청에 신고한 금액입니다.<br>
-      <span class="sample">이 페이지는 홈페이지 제작 포트폴리오용 샘플이며, 학원과 후기는 가상입니다.</span>
-    </footer>
-  </main>
-</div>
+        </fieldset>
+        <label class="field"><span>영어 공부 경험</span><select name="exp"><option>파닉스만 했어요</option><option>다른 학원에 다녔어요</option><option>원서를 읽어 본 적 있어요</option><option>처음이에요</option></select></label>
+        <p class="err" id="err" aria-live="polite"></p>
+        <button class="btn wine" type="submit">문자로 레벨테스트 신청</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span class="logo">북스텝 영어</span><span>홈페이지 제작 샘플입니다. 학원 이름, 인물, 금액은 가상이며 사진은 Unsplash 무료 이미지입니다.</span></div></footer>
+<div class="callbar"><a href="#test">무료 레벨테스트 신청</a></div>
 
 <script>
-(function(){
-  var PHONE = '01000000000';
-  var CLASSES = [
-    {name:'시작반', shelf:[1,2], shelfTxt:'1~2단계 (그림책, 리더스)', time:'월 · 수 15:00 ~ 16:30', fee:'월 220,000원', why:'파닉스와 그림책 소리 내어 읽기부터 시작해요.'},
-    {name:'성장반', shelf:[3,4], shelfTxt:'3~4단계 (챕터북)', time:'월 · 수 16:40 ~ 18:10', fee:'월 250,000원', why:'챕터북을 일주일에 한 권씩 읽고 세 문장으로 요약해요.'},
-    {name:'도약반', shelf:[5], shelfTxt:'5단계 (얇은 소설)', time:'화 · 목 16:40 ~ 18:10', fee:'월 270,000원', why:'얇은 영어 소설을 읽고 등장인물 입장에서 말하고 써요.'},
-    {name:'심화반', shelf:[6,7], shelfTxt:'6~7단계 (청소년 소설)', time:'화 · 목 18:30 ~ 20:00', fee:'월 300,000원', why:'소설과 기사를 읽고 토론하며 중등 서술형까지 대비해요.'}
-  ];
-  var $ = function(id){return document.getElementById(id);};
-  var result = $('result'), books = result.querySelectorAll('.mini-shelf i');
-
-  function update(){
-    var g = document.querySelector('input[name=grade]:checked');
-    var r = document.querySelector('input[name=reading]:checked');
-    if(!g || !r){ return; }
-    var idx = parseInt(r.value,10);
-    var c = CLASSES[idx];
-    var middle = g.value.charAt(0) === '중';
-    var why = c.why;
-    if(middle && idx < 2){ why = '중학생은 같은 단계라도 진도를 빠르게 나가는 별도 시간을 상담해 드려요. ' + why; }
-    if(!middle && idx === 3 && (g.value === '초3' || g.value === '초4')){ why = '읽기 수준이 높네요. 레벨테스트로 도약반과 심화반 중 맞는 곳을 정해요.'; }
-    result.classList.remove('empty');
-    $('r-name').textContent = g.value + ', ' + c.name + '을 추천해요';
-    $('r-why').textContent = why;
-    $('r-shelf').textContent = c.shelfTxt;
-    $('r-time').textContent = c.time;
-    $('r-fee').textContent = c.fee;
-    $('r-info').hidden = false;
-    $('r-go').hidden = false;
-    $('r-go').dataset.grade = g.value;
-    $('r-go').dataset.klass = c.name;
-    books.forEach(function(b,i){ b.classList.toggle('on', c.shelf.indexOf(i+1) !== -1); });
-    var rb = result.getBoundingClientRect();
-    if(window.innerWidth <= 980 && rb.bottom > window.innerHeight){
-      result.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'});
-    }
-  }
-  document.querySelectorAll('#grade input, #reading input').forEach(function(i){ i.addEventListener('change', update); });
-
-  // 추천 결과 → 신청서 자동 채우기
-  $('r-go').addEventListener('click', function(){
-    $('f-grade').value = this.dataset.grade || '';
-    $('f-class').value = this.dataset.klass || '';
-    setTimeout(function(){ $('f-name').focus({preventScroll:true}); }, 400);
-  });
-
-  // 신청서 → 문자 앱
-  $('apply').addEventListener('submit', function(e){
-    e.preventDefault();
-    var name = $('f-name').value.trim(), grade = $('f-grade').value, phone = $('f-phone').value.trim();
-    var err = $('f-err');
-    if(!name){ err.textContent = '학생 이름을 적어주세요.'; $('f-name').setAttribute('aria-invalid','true'); $('f-name').focus(); return; }
-    if(!grade){ err.textContent = '학년을 선택해 주세요.'; $('f-grade').setAttribute('aria-invalid','true'); $('f-grade').focus(); return; }
-    if(!/^0\d{1,2}-?\d{3,4}-?\d{4}$/.test(phone)){ err.textContent = '연락받을 번호를 010-1234-5678 형식으로 적어주세요.'; $('f-phone').setAttribute('aria-invalid','true'); $('f-phone').focus(); return; }
-    err.textContent = '';
-    ['f-name','f-grade','f-phone'].forEach(function(id){ $(id).removeAttribute('aria-invalid'); });
-    var text = '[북스텝 영어 레벨테스트 신청]\n학생: ' + name + ' (' + grade + ')\n희망 반: ' + ($('f-class').value || '상담 후 결정') + '\n연락처: ' + phone + '\n편한 시간: ' + $('f-when').value;
-    $('f-text').textContent = text;
-    $('f-preview').classList.add('show');
-    var mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-    if(mobile){
-      var sep = /iPhone|iPad|iPod/i.test(navigator.userAgent) ? '&' : '?';
-      window.location.href = 'sms:' + PHONE + sep + 'body=' + encodeURIComponent(text);
-    }
-  });
-  ['f-name','f-grade','f-phone'].forEach(function(id){
-    $(id).addEventListener('input', function(){ this.removeAttribute('aria-invalid'); if(!document.querySelector('#apply [aria-invalid]')) $('f-err').textContent=''; });
-  });
-  $('f-copy').addEventListener('click', function(){
-    var btn = this, t = $('f-text').textContent;
-    var done = function(){ btn.textContent = '복사했어요. 문자나 카톡에 붙여넣어 주세요'; };
-    if(navigator.clipboard){ navigator.clipboard.writeText(t).then(done, function(){ btn.textContent = '복사가 안 되면 위 내용을 직접 선택해 주세요'; }); }
-  });
-
-  // 현재 읽는 장 표시
-  var links = document.querySelectorAll('.toc a[href^="#ch"], .mtop nav a');
-  var obs = new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if(en.isIntersecting){
-        links.forEach(function(a){ a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false'); });
-        var active = document.querySelector('.mtop nav a[aria-current="true"]');
-        if(active && active.scrollIntoView && window.innerWidth <= 980){ active.parentNode.scrollTo({left: active.offsetLeft - 20, behavior: 'smooth'}); }
-      }
-    });
-  }, {rootMargin:'-40% 0px -55% 0px'});
-  document.querySelectorAll('.chapter').forEach(function(s){ obs.observe(s); });
-})();
+const $=id=>document.getElementById(id);
+const L=[
+ ["새싹반","그림이 많은 얇은 책으로 끝까지 읽는 경험을 쌓아요.","초3 ~ 초4","AR 1.0 ~ 2.0",[["Frog and Toad Are Friends","Arnold Lobel","#3F6B4E"],["Nate the Great","M. W. Sharmat","#9A5B2E"],["Elephant & Piggie","Mo Willems","#4D6A8C"],["Henry and Mudge","Cynthia Rylant","#7A3E58"]]],
+ ["성장반","챕터북으로 넘어가요. 이야기를 요약하고 생각을 말해요.","초5 ~ 초6","AR 2.0 ~ 3.5",[["Magic Tree House","Mary Pope Osborne","#2F5D62"],["Junie B. Jones","Barbara Park","#B0533C"],["The Zack Files","Dan Greenburg","#5A4E8C"],["Flat Stanley","Jeff Brown","#8A6A2F"]]],
+ ["숲반","두꺼운 소설을 읽고 주제에 대해 영어로 글을 써요.","중1 ~ 중2","AR 3.5 ~ 5.5",[["Charlotte's Web","E. B. White","#5C6B3A"],["Wonder","R. J. Palacio","#3C5A85"],["Holes","Louis Sachar","#8C4A2F"],["Number the Stars","Lois Lowry","#4A4A6A"]]]
+];
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function sel(i,focus){
+  tabs.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});if(focus)tabs[i].focus();
+  const [n,d,w,ar,books]=L[i];$('lv').setAttribute('aria-labelledby','lt'+i);
+  $('lv-name').textContent=n;$('lv-desc').textContent=d;$('lv-who').textContent=w;$('lv-ar').textContent=ar;
+  $('shelf').innerHTML=books.map(([t,a,c],k)=>`<li><div class="cover" style="background:${c}"><b>${t}</b><span>${a}</span></div><p class="wk">${k+1}주차</p></li>`).join('');
+}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>sel(i));t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();sel((i+k+3)%3,true)}})});
+sel(0);
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();const f=e.target,who=f.who.value.trim();
+  if(!who){$('err').textContent='아이 이름을 적어 주세요.';f.who.setAttribute('aria-invalid','true');f.who.focus();return}
+  f.who.removeAttribute('aria-invalid');$('err').textContent='';
+  location.href='sms:010-0000-0000?body='+encodeURIComponent(`[레벨테스트 신청] ${who} / ${f.g.value} / ${f.exp.value}`);
+});
 </script>
 </body>
 </html>

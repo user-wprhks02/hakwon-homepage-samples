@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한빛태권도 | 유치부·초등·중등 태권도</title>
+<meta name="description" content="끝까지 해 보는 아이로. 유치부·초등·중등 태권도, 단지 차량 운행, 3개월마다 승급 심사. 하루 무료 체험 수업을 신청하세요.">
+<meta name="theme-color" content="#0E0E0E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="한빛태권도 | 끝까지 해 보는 아이로">
+<meta property="og:description" content="유치부·초등·중등 태권도. 하루 무료 체험 수업을 신청하세요.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1530560643359-6d2fead989b3?w=1200&q=75&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FFE11A'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='900' text-anchor='middle' font-family='sans-serif'%3E한%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{--black:#0E0E0E;--ink:#161616;--gray:#5C5C5C;--line:#E2E2E2;--bg:#FFFFFF;--soft:#F4F4F2;--yellow:#FFE11A}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.7;letter-spacing:-0.01em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit} button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:3px solid var(--yellow);outline-offset:3px;box-shadow:0 0 0 6px var(--black)}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:12px;top:-60px;background:var(--yellow);color:var(--black);padding:10px 14px;z-index:60;font-weight:700}
+  .skip:focus{top:12px}
+  .bw{filter:grayscale(1) contrast(1.15)}
+
+  /* ===== 상단 ===== */
+  .nav{position:absolute;inset:0 0 auto;z-index:10;color:#fff}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .mark{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:-0.02em}
+  .mark b{background:var(--yellow);color:var(--black);font-weight:900;padding:4px 8px;font-size:15px;letter-spacing:0}
+  .nav ul{list-style:none;display:flex;gap:28px;font-size:15px;font-weight:600}
+  .nav ul a{text-decoration:none;opacity:.9}
+  .nav ul a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+  .nav .cta{background:var(--yellow);color:var(--black);font-weight:800;font-size:15px;text-decoration:none;padding:12px 18px}
+
+  /* ===== 첫 화면 ===== */
+  .hero{position:relative;min-height:100svh;background:var(--black);color:#fff;display:flex;align-items:flex-end;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:.72}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,14,14,.55) 0%,rgba(14,14,14,0) 30%,rgba(14,14,14,.2) 55%,rgba(14,14,14,.92) 100%)}
+  .hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:64px}
+  .hero .kicker{display:inline-block;background:var(--yellow);color:var(--black);font-weight:800;font-size:15px;padding:6px 12px}
+  .hero h1{font-weight:900;font-size:clamp(48px,9.4vw,128px);line-height:1.02;letter-spacing:-0.055em;margin-top:18px}
+  .hero .row{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:28px;flex-wrap:wrap}
+  .hero p{max-width:30em;color:#D8D8D8;font-size:19px}
+  .hero .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;font-weight:800;font-size:17px;text-decoration:none;border:2px solid transparent}
+  .btn.y{background:var(--yellow);color:var(--black)}
+  .btn.y:hover{background:#fff}
+  .btn.o{border-color:#fff;color:#fff}
+  .btn.o:hover{background:#fff;color:var(--black)}
+
+  .stats{background:var(--black);color:#fff;border-top:1px solid #2A2A2A}
+  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+  .stats .wrap>div{padding:26px 0 26px 22px;border-left:1px solid #2A2A2A}
+  .stats .wrap>div:first-child{border-left:0;padding-left:0}
+  .stats b{display:block;font-size:34px;font-weight:900;letter-spacing:-0.04em;line-height:1.2}
+  .stats span{color:#A8A8A8;font-size:15px}
+
+  section{padding:120px 0}
+  .eyebrow{font-size:15px;font-weight:700;color:var(--gray)}
+  h2{font-weight:900;font-size:clamp(34px,5.2vw,64px);line-height:1.1;letter-spacing:-0.05em;margin-top:10px}
+  .lead{color:var(--gray);font-size:19px;margin-top:18px;max-width:32em}
+
+  /* ===== 반 구성 ===== */
+  .classes{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px}
+  .cls figure{aspect-ratio:3/4;overflow:hidden;background:var(--soft)}
+  .cls img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .cls:hover img{transform:scale(1.04)}
+  .cls h3{font-size:22px;font-weight:800;letter-spacing:-0.03em;line-height:1.35;margin-top:18px}
+  .cls .meta{display:flex;justify-content:space-between;font-size:15px;color:var(--gray);margin-top:2px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+  .cls p{font-size:17px;margin-top:12px;color:#333}
+  .cls .left{display:inline-block;margin-top:10px;font-size:14px;font-weight:800;background:var(--yellow);padding:2px 8px}
+
+  /* ===== 승급 ===== */
+  .belts{background:var(--soft)}
+  .belt-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;margin-top:56px;align-items:stretch}
+  .belt-list{list-style:none;border-top:2px solid var(--ink)}
+  .belt-list button{width:100%;display:grid;grid-template-columns:72px 1fr auto;align-items:center;gap:18px;padding:18px 4px;border:0;border-bottom:1px solid #D6D6D3;background:none;text-align:left;min-height:64px}
+  .belt-list .sw{height:12px;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
+  .belt-list .nm{font-weight:800;font-size:19px;letter-spacing:-0.03em;line-height:1.4}
+  .belt-list .pd{font-size:14px;color:var(--gray)}
+  .belt-list button[aria-pressed="true"]{background:#fff;box-shadow:inset 4px 0 0 var(--black)}
+  .belt-list button{padding-left:16px}
+  .belt-list button:hover{background:#fff}
+  .belt-panel{background:var(--black);color:#fff;padding:40px;display:flex;flex-direction:column}
+  .belt-panel .test{margin-top:auto!important}
+  .belt-panel ul{margin-bottom:28px}
+  .belt-panel .sw{height:16px;width:120px;background:var(--c,#fff)}
+  .belt-panel h3{font-size:34px;font-weight:900;letter-spacing:-0.04em;margin-top:22px;line-height:1.2}
+  .belt-panel .pd{color:#A8A8A8;margin-top:4px}
+  .belt-panel ul{list-style:none;margin-top:26px;display:grid;gap:12px}
+  .belt-panel li{padding-left:28px;position:relative;color:#E6E6E6}
+  .belt-panel li::before{content:"";position:absolute;left:0;top:.7em;width:14px;height:2px;background:var(--yellow)}
+  .belt-panel .test{margin-top:28px;padding-top:20px;border-top:1px solid #333;font-size:15px;color:#BDBDBD}
+  .belt-panel .test b{color:var(--yellow);font-weight:700}
+
+  /* ===== 차량·시간 ===== */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:56px}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  caption{text-align:left;font-weight:800;font-size:22px;letter-spacing:-0.03em;line-height:1.35;padding-bottom:14px}
+  th,td{text-align:left;padding:16px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:14px;color:var(--gray);font-weight:600;border-bottom:2px solid var(--ink)}
+  td.r,th.r{text-align:right}
+  td small{display:block;color:var(--gray);font-size:14px}
+  .note{font-size:15px;color:var(--gray);margin-top:14px}
+
+  /* ===== 체험 띠 ===== */
+  .band{position:relative;background:var(--yellow);overflow:hidden}
+  .band .wrap{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;min-height:520px;gap:40px}
+  .band h2{font-size:clamp(40px,6.4vw,84px);margin:0}
+  .band p{font-size:19px;margin-top:18px;max-width:24em}
+  .band .btns{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
+  .band .btn.k{background:var(--black);color:#fff}
+  .band .btn.k:hover{background:#333}
+  .band .btn.ko{border-color:var(--black)}
+  .band .btn.ko:hover{background:var(--black);color:#fff}
+  .band figure{align-self:stretch;margin-right:calc(-1 * max(24px,(100vw - 1200px)/2 + 24px))}
+  .band figure img{width:100%;height:100%;object-fit:cover}
+
+  /* ===== 관장 ===== */
+  .master{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center}
+  .master figure{aspect-ratio:4/5;overflow:hidden}
+  .master figure img{width:100%;height:100%;object-fit:cover}
+  .master blockquote{font-size:clamp(24px,2.6vw,32px);font-weight:700;line-height:1.5;letter-spacing:-0.04em;margin-top:24px}
+  .master dl{display:grid;grid-template-columns:72px 1fr;gap:10px 16px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line);font-size:17px}
+  .master dt{color:var(--gray)}
+
+  /* ===== 질문 ===== */
+  .faq{border-top:1px solid var(--line)}
+  .faq .grid{display:grid;grid-template-columns:4fr 8fr;gap:64px}
+  details{border-bottom:1px solid var(--line)}
+  details:first-child{border-top:2px solid var(--ink)}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:72px;font-weight:700;font-size:19px;letter-spacing:-0.03em;line-height:1.4}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"";width:14px;height:14px;flex:none;background:linear-gradient(var(--ink),var(--ink)) center/14px 2px no-repeat,linear-gradient(var(--ink),var(--ink)) center/2px 14px no-repeat}
+  details[open] summary::after{background:linear-gradient(var(--ink),var(--ink)) center/14px 2px no-repeat}
+  details p{padding:0 40px 24px 0;color:var(--gray)}
+
+  footer{background:var(--black);color:#A8A8A8;padding:72px 0 110px;font-size:15px}
+  footer .wrap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px}
+  footer strong{color:#fff;display:block;margin-bottom:8px;font-size:17px}
+  footer a{color:#fff}
+  footer .fine{grid-column:1/-1;border-top:1px solid #2A2A2A;padding-top:20px;font-size:14px;color:#8A8A8A}
+
+  .callbar{display:none}
+  @media (max-width:980px){
+    .nav ul{display:none}
+    .classes{grid-template-columns:1fr 1fr}
+    .belt-grid,.split,.master,.faq .grid{grid-template-columns:1fr;gap:40px}
+    .belt-panel{position:static}
+    .band .wrap{grid-template-columns:1fr;padding-top:72px;min-height:0}
+    .band figure{margin:0 -24px;aspect-ratio:4/3}
+    .stats .wrap{grid-template-columns:1fr 1fr}
+    .stats .wrap>div:nth-child(3){border-left:0;padding-left:0}
+    .stats .wrap>div:nth-child(-n+2){border-bottom:1px solid #2A2A2A}
+    footer .wrap{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    section{padding:84px 0}
+    .nav .cta{display:none}
+    .hero .wrap{padding-bottom:104px}
+    .band .btns{display:grid;grid-template-columns:1fr}
+    .band .btn{width:100%}
+    .hero p{font-size:17px}
+    .hero .btns{display:none}
+    .classes{grid-template-columns:1fr;gap:40px}
+    .cls figure{aspect-ratio:4/3}
+    .belt-panel{padding:28px 24px}
+    .band figure{margin:0 -20px}
+    .callbar{display:grid;grid-template-columns:1.4fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--black);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px}
+    .callbar a{min-height:52px;display:flex;align-items:center;justify-content:center;font-weight:800;text-decoration:none;color:#fff;border:1px solid #444}
+    .callbar a:first-child{background:var(--yellow);color:var(--black);border-color:var(--yellow)}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="mark" href="#"><b>한빛</b>태권도</a>
+    <nav aria-label="주요 메뉴"><ul><li><a href="#classes">반 구성</a></li><li><a href="#belts">승급 과정</a></li><li><a href="#time">시간표·차량</a></li><li><a href="#faq">자주 묻는 질문</a></li></ul></nav>
+    <a class="cta" href="#trial">체험 수업 신청</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <img class="bw" src="https://images.unsplash.com/photo-1530560643359-6d2fead989b3?w=2000&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1530560643359-6d2fead989b3?w=800&q=70&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1530560643359-6d2fead989b3?w=1400&q=72&auto=format&fit=crop 1400w, https://images.unsplash.com/photo-1530560643359-6d2fead989b3?w=2000&q=75&auto=format&fit=crop 2000w" sizes="100vw" alt="도복을 입고 매트에 앉아 있는 아이의 뒷모습" fetchpriority="high">
+    <div class="wrap">
+      <span class="kicker">6세부터 중3까지</span>
+      <h1>끝까지<br>해 보는 아이로</h1>
+      <div class="row">
+        <p>잘하는 아이보다 포기하지 않는 아이로 키워요. 흰 띠부터 품띠까지, 띠 하나를 올라갈 때마다 아이가 그걸 직접 느끼게 해 줄게요.</p>
+        <div class="btns"><a class="btn y" href="#trial">하루 무료 체험</a><a class="btn o" href="#time">시간표 보기</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="stats" aria-label="도장 소개 숫자">
+    <div class="wrap">
+      <div><b>11년</b><span>한자리에서 운영</span></div>
+      <div><b>6단</b><span>국기원 공인 관장</span></div>
+      <div><b>3개 단지</b><span>차량 운행</span></div>
+      <div><b>3개월</b><span>마다 승급 심사</span></div>
+    </div>
+  </div>
+
+  <section id="classes" aria-labelledby="c-h">
+    <div class="wrap">
+      <p class="eyebrow">반 구성</p>
+      <h2 id="c-h">나이에 맞춰<br>따로 수련해요</h2>
+      <p class="lead">같은 발차기도 여섯 살과 열네 살은 배우는 방법이 달라요. 반마다 정원을 정해 두고, 한 시간 동안 관장과 사범이 같이 봐요.</p>
+      <div class="classes">
+        <article class="cls">
+          <figure><img class="bw" src="https://images.unsplash.com/photo-1516684991026-4c3032a2b4fd?w=700&q=70&auto=format&fit=crop" alt="보호구를 끼고 발차기를 연습하는 어린 아이들" loading="lazy"></figure>
+          <h3>유치·초1부</h3><div class="meta"><span>6~8세</span><span>14:10</span></div>
+          <p>놀이 태권도와 줄넘기로 몸 쓰는 법과 도장 예절을 익혀요.</p><span class="left">남은 자리 2</span>
+        </article>
+        <article class="cls">
+          <figure><img class="bw" src="https://images.unsplash.com/photo-1598300606161-4019d0dfec28?w=700&q=70&auto=format&fit=crop" alt="도장에서 줄지어 품새를 연습하는 수련생들" loading="lazy"></figure>
+          <h3>초등 저학년부</h3><div class="meta"><span>초1~초3</span><span>15:00</span></div>
+          <p>품새 기초와 발차기, 기초 체력을 단계별로 쌓아요.</p><span class="left">남은 자리 4</span>
+        </article>
+        <article class="cls">
+          <figure><img class="bw" src="https://images.unsplash.com/photo-1767987656450-13e423052ed3?w=700&q=70&auto=format&fit=crop" alt="보호구를 쓰고 겨루기를 하는 두 학생" loading="lazy"></figure>
+          <h3>초등 고학년부</h3><div class="meta"><span>초4~초6</span><span>16:00</span></div>
+          <p>품새와 겨루기를 같이 하며 승급 심사를 준비해요.</p><span class="left">남은 자리 5</span>
+        </article>
+        <article class="cls">
+          <figure><img class="bw" src="https://images.unsplash.com/photo-1656653121475-e33829581294?w=700&q=70&auto=format&fit=crop" alt="검은 띠를 매고 있는 수련생" loading="lazy"></figure>
+          <h3>중등부</h3><div class="meta"><span>중1~중3</span><span>19:00</span></div>
+          <p>겨루기와 품·단 심사 준비. 학원 끝나고 와도 되는 시간이에요.</p><span class="left">남은 자리 6</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="belts" id="belts" aria-labelledby="b-h">
+    <div class="wrap">
+      <p class="eyebrow">승급 과정</p>
+      <h2 id="b-h">띠마다 배우는 게<br>정해져 있어요</h2>
+      <p class="lead">띠를 누르면 그 단계에서 무엇을 배우고, 심사에서 무엇을 보는지 알려드려요.</p>
+      <div class="belt-grid">
+        <ul class="belt-list" role="list">
+          <li><button type="button" aria-pressed="true" style="--c:#FFFFFF"><span class="sw"></span><span class="nm">흰 띠</span><span class="pd">첫 3개월</span></button></li>
+          <li><button type="button" aria-pressed="false" style="--c:#F5C400"><span class="sw"></span><span class="nm">노란 띠</span><span class="pd">4~6개월</span></button></li>
+          <li><button type="button" aria-pressed="false" style="--c:#2E8B57"><span class="sw"></span><span class="nm">초록 띠</span><span class="pd">7~9개월</span></button></li>
+          <li><button type="button" aria-pressed="false" style="--c:#1F5FBF"><span class="sw"></span><span class="nm">파란 띠</span><span class="pd">10~12개월</span></button></li>
+          <li><button type="button" aria-pressed="false" style="--c:#7A4A26"><span class="sw"></span><span class="nm">밤 띠</span><span class="pd">1년 이후</span></button></li>
+          <li><button type="button" aria-pressed="false" style="--c:#C8102E"><span class="sw"></span><span class="nm">빨간 띠</span><span class="pd">1년 3개월 이후</span></button></li>
+          <li><button type="button" aria-pressed="false" style="--c:linear-gradient(90deg,#C8102E 50%,#111 50%)"><span class="sw"></span><span class="nm">품띠</span><span class="pd">국기원 심사</span></button></li>
+        </ul>
+        <div class="belt-panel" aria-live="polite" id="panel" style="--c:#FFFFFF">
+          <div class="sw"></div>
+          <h3 id="p-name">흰 띠, 처음 시작해요</h3>
+          <p class="pd" id="p-pd">보통 첫 3개월</p>
+          <ul id="p-list"><li>차렷·경례부터 줄 서기까지, 도장 예절을 몸에 익혀요</li><li>앞굽이·주춤서기 같은 기본 자세와 주먹 지르기</li><li>줄넘기와 균형 놀이로 기초 체력을 길러요</li></ul>
+          <p class="test" id="p-test"><b>심사에서 보는 것</b> · 바른 인사, 기본 서기, 주먹 지르기</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="time" aria-labelledby="t-h">
+    <div class="wrap">
+      <p class="eyebrow">시간표 · 차량 · 수련비</p>
+      <h2 id="t-h">차량은 문 앞까지,<br>도착 5분 전에 문자로</h2>
+      <div class="split">
+        <table>
+          <caption>차량 운행 (등원)</caption>
+          <thead><tr><th scope="col">정류장</th><th scope="col" class="r">시간</th></tr></thead>
+          <tbody>
+            <tr><td>OO초 후문<small>유치·초1부</small></td><td class="r">13:50</td></tr>
+            <tr><td>OO마을 1단지 103동 앞<small>초등 저학년부</small></td><td class="r">14:40</td></tr>
+            <tr><td>OO마을 1단지 110동 앞</td><td class="r">14:45</td></tr>
+            <tr><td>OO마을 5단지 502동 앞<small>초등 고학년부</small></td><td class="r">15:40</td></tr>
+            <tr><td>OO중 정문</td><td class="r">15:50</td></tr>
+          </tbody>
+        </table>
+        <div>
+          <table>
+            <caption>수련비 (교육청 신고 금액)</caption>
+            <thead><tr><th scope="col">과정</th><th scope="col" class="r">한 달</th></tr></thead>
+            <tbody>
+              <tr><td>주 5회</td><td class="r"><b>170,000원</b></td></tr>
+              <tr><td>주 3회<small>월·수·금</small></td><td class="r"><b>140,000원</b></td></tr>
+              <tr><td>형제·자매 둘째부터</td><td class="r">10,000원 할인</td></tr>
+            </tbody>
+          </table>
+          <p class="note">차량비는 수련비에 포함돼요. 도복과 승급 심사비는 따로 안내드려요. 하원 차량은 수업이 끝나고 10분 뒤 같은 순서로 출발해요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band" id="trial">
+    <div class="wrap">
+      <div>
+        <h2>하루 체험,<br>해 보세요!</h2>
+        <p>편한 옷만 입고 오면 돼요. 아이 이름과 나이, 사는 단지를 보내주시면 차량 시간까지 맞춰서 연락드려요.</p>
+        <div class="btns"><a class="btn k" href="sms:010-0000-0000?body=체험%20수업%20신청합니다.%20아이%20이름/나이/단지:%20">문자로 체험 신청</a><a class="btn ko" href="tel:010-0000-0000">010-0000-0000</a></div>
+      </div>
+      <figure><img class="bw" src="https://images.unsplash.com/photo-1688632106590-39547edc1112?w=1200&q=72&auto=format&fit=crop" alt="체육관에서 함께 수련하는 아이들" loading="lazy"></figure>
+    </div>
+  </div>
+
+  <section aria-labelledby="m-h">
+    <div class="wrap master">
+      <figure><img class="bw" src="https://images.unsplash.com/photo-1656653399674-446838d45998?w=900&q=72&auto=format&fit=crop" alt="관장 사진 자리" loading="lazy"></figure>
+      <div>
+        <p class="eyebrow">관장 인사</p>
+        <h2 id="m-h">김OO 관장</h2>
+        <blockquote>“발차기 하나를 백 번 차게 하는 게 아니라, 백 번째에도 처음처럼 차게 만드는 게 제 일이에요.”</blockquote>
+        <dl><dt>단증</dt><dd>국기원 공인 6단</dd><dt>자격</dt><dd>1급 생활스포츠지도사(태권도)</dd><dt>경력</dt><dd>OO시 태권도 시범단 8년, 도장 운영 11년</dd></dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="f-h">
+    <div class="wrap grid">
+      <div><p class="eyebrow">자주 묻는 질문</p><h2 id="f-h">처음이라<br>궁금한 것들</h2></div>
+      <div>
+        <details><summary>겁이 많은 아이도 괜찮을까요?</summary><p>처음 2주는 겨루기 없이 놀이와 기본 동작만 해요. 아이가 익숙해지면 그때 천천히 시작해요.</p></details>
+        <details><summary>승급 심사는 언제 하나요?</summary><p>3월, 6월, 9월, 12월 마지막 주 토요일에 도장에서 해요. 부모님도 함께 보실 수 있어요.</p></details>
+        <details><summary>결석하면 보강이 되나요?</summary><p>같은 주 안에서 다른 부 시간에 나와서 수련할 수 있어요. 미리 문자로 알려주세요.</p></details>
+        <details><summary>도복은 언제 사야 하나요?</summary><p>체험 수업 날은 편한 옷이면 돼요. 등록하시면 도장에서 사이즈를 재고 주문해 드려요.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>한빛태권도</strong>OO시 OO구 OO로 00, 2층</div>
+    <div><strong>운영 시간</strong>평일 13:30 ~ 21:00</div>
+    <div><strong>상담</strong><a href="tel:010-0000-0000">010-0000-0000</a></div>
+    <p class="fine">홈페이지 제작 샘플입니다. 도장 이름, 인물, 시간표와 금액은 모두 가상이며, 사진은 Unsplash 무료 이미지입니다.</p>
+  </div>
+</footer>
+<div class="callbar"><a href="sms:010-0000-0000?body=체험%20수업%20신청합니다.">하루 무료 체험</a><a href="tel:010-0000-0000">전화하기</a></div>
+
+<script>
+const B=[
+ ["흰 띠, 처음 시작해요","보통 첫 3개월",["차렷·경례부터 줄 서기까지, 도장 예절을 몸에 익혀요","앞굽이·주춤서기 같은 기본 자세와 주먹 지르기","줄넘기와 균형 놀이로 기초 체력을 길러요"],"바른 인사, 기본 서기, 주먹 지르기"],
+ ["노란 띠, 몸이 기억해요","4~6개월째",["태극 1장 품새를 처음부터 끝까지","앞차기·돌려차기를 미트에 정확히 맞히기","줄넘기 2단 뛰기 도전"],"태극 1장, 앞차기 정확도"],
+ ["초록 띠, 힘이 붙어요","7~9개월째",["태극 2장, 3장으로 품새를 넓혀요","옆차기와 뒤차기 기초","짝을 지어 막기·지르기 연습"],"태극 2·3장, 옆차기"],
+ ["파란 띠, 스스로 해요","10~12개월째",["태극 4장과 연결 동작","보호구를 입고 하는 기본 겨루기","후배 줄 세우기 같은 작은 역할 맡기"],"태극 4장, 기본 겨루기"],
+ ["밤 띠, 단단해져요","1년~1년 3개월",["태극 5장, 6장","연속 발차기와 거리 조절","10분 체력 순환 운동 완주"],"태극 5·6장, 연속 발차기"],
+ ["빨간 띠, 품띠 바로 전","1년 3개월~1년 6개월",["태극 7장, 8장으로 태극 품새 마무리","실전에 가까운 겨루기","송판 격파 기초와 안전 수칙"],"태극 7·8장, 겨루기, 격파 기초"],
+ ["품띠, 국기원 품 심사","만 15세 미만, 약 1년 6개월 이후",["고려 품새와 심사 대비 반복","심사 당일 순서와 마음가짐 연습","합격하면 국기원 품증이 나와요"],"국기원 품 심사: 품새, 겨루기, 격파"]
+];
+const btns=[...document.querySelectorAll('.belt-list button')],panel=document.getElementById('panel');
+btns.forEach((b,i)=>b.addEventListener('click',()=>{
+  btns.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const [n,p,l,t]=B[i];panel.style.setProperty('--c',b.style.getPropertyValue('--c'));
+  document.getElementById('p-name').textContent=n;document.getElementById('p-pd').textContent=p;
+  document.getElementById('p-list').innerHTML=l.map(x=>`<li>${x}</li>`).join('');
+  document.getElementById('p-test').innerHTML=`<b>심사에서 보는 것</b> · ${t}`;
+}));
+</script>
+</body>
+</html>

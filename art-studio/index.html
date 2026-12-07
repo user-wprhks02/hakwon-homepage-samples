@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>그림숲 미술학원 | 유아·초등 창의미술, 중등 입시 기초</title>
+<meta name="description" content="정답을 따라 그리지 않아요. 물감, 점토, 드로잉으로 아이가 직접 고르고 완성하는 미술 수업. 무료 체험 수업을 신청하세요.">
+<meta name="theme-color" content="#2F4BFF">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="그림숲 미술학원 | 그리는 게 즐거운 아이로">
+<meta property="og:description" content="유아·초등 창의미술, 중등 입시 기초. 무료 체험 수업을 신청하세요.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1780751987564-79489283d67b?w=1200&q=75&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232F4BFF'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{--ink:#161616;--gray:#5E5E5E;--line:#E4E4E0;--soft:#F3F3F0;--blue:#2F4BFF;--blue-dark:#1F36D6;--white:#FFFFFF}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;background:var(--white);color:var(--ink);font-size:17px;line-height:1.7;letter-spacing:-0.01em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit} button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;z-index:60}
+  .skip:focus{top:12px}
+
+  header{border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .logo{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:800;font-size:19px;letter-spacing:-0.03em;text-decoration:none}
+  .logo i{width:22px;height:22px;border-radius:50%;background:var(--blue)}
+  header ul{list-style:none;display:flex;gap:32px;font-size:15px;font-weight:600}
+  header ul a{text-decoration:none;color:var(--gray)}
+  header ul a:hover{color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;transition:background .15s}
+  .btn.blue{background:var(--blue);color:#fff}
+  .btn.blue:hover{background:var(--blue-dark)}
+  .btn.line{border-color:var(--ink)}
+  .btn.line:hover{background:var(--soft)}
+  header .btn{min-height:44px;padding:0 20px;font-size:15px}
+
+  /* ===== 첫 화면 ===== */
+  .hero{padding:88px 0 0}
+  .hero-top{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:end}
+  .hero h1{font-size:clamp(44px,6.4vw,88px);font-weight:800;line-height:1.12;letter-spacing:-0.055em}
+  .hero p{color:var(--gray);font-size:19px}
+  .hero .btns{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
+  .hero figure{margin-top:64px}
+  .hero figure img{width:100%;aspect-ratio:21/9;object-fit:cover;border-radius:8px}
+  .hero figcaption{font-size:14px;color:var(--gray);margin-top:12px}
+
+  section{padding:128px 0}
+  .label{font-size:15px;font-weight:700;color:var(--blue)}
+  h2{font-size:clamp(32px,4.4vw,56px);font-weight:800;line-height:1.2;letter-spacing:-0.05em;margin-top:12px}
+  .lead{color:var(--gray);font-size:19px;margin-top:18px;max-width:32em}
+
+  /* ===== 나이별 수업 ===== */
+  .tabs{display:flex;width:fit-content;gap:4px;margin-top:48px;padding:4px;background:var(--soft);border-radius:999px;max-width:100%;overflow-x:auto;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs button{flex:none;min-height:44px;padding:0 22px;border:0;border-radius:999px;background:transparent;font-size:16px;font-weight:700;color:var(--gray)}
+  .tabs button:hover{color:var(--ink)}
+  .tabs button[aria-selected="true"]{background:var(--white);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px rgba(0,0,0,.04)}
+  .age{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:40px;align-items:center}
+  .age img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:8px;background:var(--soft)}
+  .age h3{font-size:36px;font-weight:800;letter-spacing:-0.045em;line-height:1.25}
+  .age .meta{color:var(--gray);margin-top:6px}
+  .age ol{list-style:none;margin-top:32px;counter-reset:n}
+  .age li{counter-increment:n;display:grid;grid-template-columns:40px 1fr;padding:16px 0;border-top:1px solid var(--line)}
+  .age li:last-child{border-bottom:1px solid var(--line)}
+  .age li::before{content:counter(n,decimal-leading-zero);color:var(--blue);font-weight:800;font-size:15px;padding-top:1px}
+  .age .tag{display:inline-block;margin-top:24px;padding:8px 14px;border-radius:999px;background:var(--soft);font-size:15px;font-weight:600}
+
+  /* ===== 학기 주제 ===== */
+  .term{background:var(--soft)}
+  .term-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px}
+  .term-grid article{background:var(--white);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+  .term-grid img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .term-grid .body{padding:24px 24px 28px}
+  .term-grid .when{font-size:14px;font-weight:700;color:var(--blue)}
+  .term-grid h3{font-size:21px;font-weight:800;letter-spacing:-0.035em;line-height:1.35;margin-top:6px}
+  .term-grid p:not(.when){color:var(--gray);font-size:16px;margin-top:8px}
+
+  /* ===== 작품 ===== */
+  .works-grid{display:grid;grid-template-columns:7fr 5fr;gap:24px;margin-top:56px}
+  .works-grid figure{display:flex;flex-direction:column}
+  .works-grid img{width:100%;object-fit:cover;border-radius:8px}
+  .works-grid .big{grid-row:span 2}
+  .works-grid .big img{flex:1;min-height:560px}
+  .works-grid .small img{aspect-ratio:3/2}
+  .works-grid figcaption{font-size:14px;color:var(--gray);margin-top:10px}
+
+  /* ===== 수강료 ===== */
+  .fees-sec{padding-top:0}
+  .fees{width:100%;border-collapse:collapse;margin-top:56px;font-variant-numeric:tabular-nums}
+  .fees th,.fees td{text-align:left;padding:22px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+  .fees thead th{font-size:15px;color:var(--gray);font-weight:600;border-bottom:2px solid var(--ink);padding:0 0 14px}
+  .fees tbody th{font-size:20px;font-weight:800;letter-spacing:-0.03em}
+  .fees .r{text-align:right}
+  .fees td.r b{font-size:19px;font-weight:800}
+  .note{color:var(--gray);font-size:15px;margin-top:18px}
+
+  /* ===== 체험 ===== */
+  .trial{background:var(--blue);color:#fff}
+  .trial .grid{display:grid;grid-template-columns:5fr 6fr;gap:80px;align-items:start}
+  .trial .label{color:#fff}
+  .trial .lead{color:#E3E7FF}
+  .trial address{font-style:normal;margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.3);display:grid;grid-template-columns:72px 1fr;gap:8px 16px;font-size:16px}
+  .trial address span:nth-child(odd){color:#fff;font-weight:700}
+  .trial address a{display:inline-block;padding:10px 0;margin:-10px 0}
+  form{background:var(--white);color:var(--ink);padding:40px;border-radius:8px;display:grid;gap:24px}
+  .field{display:grid;gap:8px}
+  .field > span,legend{font-size:15px;font-weight:700}
+  input[type=text],select{font:inherit;font-size:17px;height:52px;padding:0 14px;border:1px solid #CFCFCA;border-radius:6px;background:#fff;color:var(--ink);width:100%}
+  input[type=text]:focus-visible,select:focus-visible{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+  input[aria-invalid="true"]{border-color:#C62828}
+  fieldset{border:0;display:grid;gap:8px}
+  .chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .chips label{position:relative}
+  .chips input{position:absolute;inset:0;opacity:0;cursor:pointer}
+  .chips span{display:flex;align-items:center;justify-content:center;height:48px;border:1px solid #CFCFCA;border-radius:6px;font-size:16px;font-weight:600}
+  .chips input:checked + span{background:var(--ink);border-color:var(--ink);color:#fff}
+  .chips input:focus-visible + span{outline:2px solid var(--blue);outline-offset:2px}
+  .err{color:#C62828;font-size:15px;min-height:1.5em;margin:-12px 0 -8px}
+  form .btn{width:100%}
+
+  /* ===== FAQ ===== */
+  .faq-grid{display:grid;grid-template-columns:5fr 7fr;gap:80px}
+  .faq-grid h2{margin-bottom:0}
+  details{border-top:1px solid var(--line)}
+  details:last-child{border-bottom:1px solid var(--line)}
+  summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:76px;font-weight:700;font-size:19px;letter-spacing:-0.03em;line-height:1.4;cursor:pointer}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"";flex:none;width:10px;height:10px;margin-right:4px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+  details[open] summary::after{transform:translateY(2px) rotate(225deg)}
+  details p{color:var(--gray);padding:0 0 24px;max-width:36em}
+
+  footer{background:var(--ink);color:#A8A8A8;font-size:15px;padding:56px 0 110px}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer .logo{color:#fff}
+
+  .callbar{display:none}
+  @media (max-width:980px){
+    header ul{display:none}
+    .hero-top,.age,.trial .grid,.faq-grid{grid-template-columns:1fr;gap:40px}
+    .term-grid{grid-template-columns:repeat(2,1fr)}
+    .works-grid{grid-template-columns:1fr}
+    .works-grid .big{grid-row:auto}
+    .works-grid .big img{min-height:0;aspect-ratio:4/3}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    section{padding:88px 0}
+    header .btn{display:none}
+    .hero{padding-top:56px}
+    .hero-top{gap:20px}
+    .hero .btns{display:none}
+    .hero figure{margin-top:40px}
+    .hero figure img{aspect-ratio:4/3}
+    .age h3{font-size:30px}
+    .term-grid{grid-template-columns:1fr;grid-auto-rows:1fr;gap:12px}
+    .tabs{display:grid;grid-template-columns:1fr 1fr;width:100%;border-radius:14px}
+    .tabs button{border-radius:10px;padding:0 12px}
+    .term-grid article{flex-direction:row}
+    .term-grid img{width:112px;aspect-ratio:auto;flex:none}
+    .term-grid .body{padding:18px 18px 20px}
+    .term-grid h3{font-size:19px}
+    .term-grid p:not(.when){font-size:15px}
+    .fees thead{display:none}
+    .fees tbody tr{display:grid;grid-template-columns:1fr auto;column-gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+    .fees th,.fees td{padding:0;border:0}
+    .fees tbody th{font-size:19px;grid-column:1;grid-row:1}
+    .fees td.r{grid-column:2;grid-row:1/3}
+    .fees td:not(.r){grid-column:1;grid-row:2;color:var(--gray);font-size:15px;margin-top:4px}
+    form{padding:24px}
+    .chips{grid-template-columns:repeat(2,1fr)}
+    .callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--white);border-top:1px solid var(--line);padding:10px 20px calc(10px + env(safe-area-inset-bottom))}
+    .callbar a{display:flex;height:52px;align-items:center;justify-content:center;border-radius:999px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#"><i aria-hidden="true"></i>그림숲 미술학원</a>
+    <nav aria-label="주요 메뉴"><ul><li><a href="#ages">나이별 수업</a></li><li><a href="#term">이번 학기</a></li><li><a href="#works">아이들 작품</a></li><li><a href="#fees">수강료</a></li></ul></nav>
+    <a class="btn blue" href="#trial">무료 체험 수업</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <h1>잘 그리는 아이보다<br>즐겁게 그리는 아이로</h1>
+        <div>
+          <p>따라 그리는 정답 그림은 없어요. 물감, 점토, 연필 중에서 아이가 직접 고르고, 끝까지 완성하는 법을 배워요.</p>
+          <div class="btns"><a class="btn blue" href="#trial">무료 체험 수업 신청</a><a class="btn line" href="#ages">나이별 수업 보기</a></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1780751987564-79489283d67b?w=2000&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1780751987564-79489283d67b?w=800&q=70&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1780751987564-79489283d67b?w=1400&q=72&auto=format&fit=crop 1400w, https://images.unsplash.com/photo-1780751987564-79489283d67b?w=2000&q=75&auto=format&fit=crop 2000w" sizes="(max-width:1248px) 100vw, 1200px" alt="테이블에 둘러앉아 도자기 인형에 색을 칠하는 아이들" fetchpriority="high">
+        <figcaption>토요일 오전, 초등 저학년반 도자기 채색 수업</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="ages" aria-labelledby="a-h">
+    <div class="wrap">
+      <p class="label">나이별 수업</p>
+      <h2 id="a-h">같은 물감도<br>나이마다 다르게 써요</h2>
+      <div class="tabs" role="tablist" aria-label="나이">
+        <button type="button" role="tab" id="t0" aria-selected="true">유아 5~7세</button>
+        <button type="button" role="tab" id="t1" aria-selected="false" tabindex="-1">초등 저학년</button>
+        <button type="button" role="tab" id="t2" aria-selected="false" tabindex="-1">초등 고학년</button>
+        <button type="button" role="tab" id="t3" aria-selected="false" tabindex="-1">중등 입시 기초</button>
+      </div>
+      <div class="age" role="tabpanel" id="panel" aria-labelledby="t0">
+        <img id="a-img" src="https://images.unsplash.com/photo-1512253080918-79cf0c2e0650?w=1000&q=72&auto=format&fit=crop" alt="붓으로 큰 종이에 색을 칠하는 아이" loading="lazy">
+        <div>
+          <h3 id="a-name">손으로 먼저 느껴 봐요</h3>
+          <p class="meta" id="a-meta">주 2회 · 1회 60분 · 반 정원 6명</p>
+          <ol id="a-list"><li>손바닥, 스펀지, 붓까지 여러 도구로 색을 칠해 봐요</li><li>점토를 주무르고 붙이며 입체를 처음 만나요</li><li>완성한 그림을 친구들 앞에서 소개해요</li></ol>
+          <p class="tag" id="a-tag">준비물 없이 앞치마만 챙겨 주세요</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="term" id="term" aria-labelledby="tm-h">
+    <div class="wrap">
+      <p class="label">이번 학기</p>
+      <h2 id="tm-h">두 달에 한 가지 재료를<br>깊게 다뤄요</h2>
+      <p class="lead">재료를 자주 바꾸면 겉만 맛보고 끝나요. 두 달 동안 같은 재료로 작은 작품부터 큰 작품까지 만들어 봐요.</p>
+      <div class="term-grid">
+        <article><img src="https://images.unsplash.com/photo-1774820270851-58ec379ba0a0?w=800&q=72&auto=format&fit=crop" alt="물감 팔레트에 붓을 찍는 모습" loading="lazy"><div class="body"><p class="when">3월 – 4월</p><h3>물감과 색 섞기</h3><p>세 가지 색으로 열두 가지 색을 만들어 봐요.</p></div></article>
+        <article><img src="https://images.unsplash.com/photo-1696527018053-3343b9853505?w=800&q=72&auto=format&fit=crop" alt="색연필로 그린 꽃 그림" loading="lazy"><div class="body"><p class="when">5월 – 6월</p><h3>관찰 드로잉</h3><p>교실 화분을 매주 그리며 달라지는 모습을 기록해요.</p></div></article>
+        <article><img src="https://images.unsplash.com/photo-1780751379328-9271686e4e06?w=800&q=72&auto=format&fit=crop" alt="도자기 인형에 색을 칠하는 아이들" loading="lazy"><div class="body"><p class="when">9월 – 10월</p><h3>점토와 도자기</h3><p>직접 빚은 컵을 가마에서 구워 집에 가져가요.</p></div></article>
+        <article><img src="https://images.unsplash.com/photo-1560421683-6856ea585c78?w=800&q=72&auto=format&fit=crop" alt="여러 물감과 크레파스로 채운 종이" loading="lazy"><div class="body"><p class="when">11월 – 12월</p><h3>혼합 재료 큰 그림</h3><p>네 명이 함께 벽 크기 그림을 완성하고 전시해요.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="w-h">
+    <div class="wrap">
+      <p class="label">아이들 작품</p>
+      <h2 id="w-h">복도가 갤러리예요</h2>
+      <p class="lead">완성한 작품은 한 달 동안 학원 복도에 걸어 두고, 학기 끝에 작품집으로 묶어 집에 보내드려요.</p>
+      <div class="works-grid">
+        <figure class="big"><img src="https://images.unsplash.com/photo-1761403948893-c6438c52925a?w=1400&q=72&auto=format&fit=crop" alt="벽 가득 붙어 있는 아이들의 그림" loading="lazy"><figcaption>초등 저학년반, 「내가 사는 동네」</figcaption></figure>
+        <figure class="small"><img src="https://images.unsplash.com/photo-1761403942462-04b8b97f1fe9?w=1000&q=72&auto=format&fit=crop" alt="무지개와 하트를 그린 유아반 그림들" loading="lazy"><figcaption>유아반, 「좋아하는 날씨」</figcaption></figure>
+        <figure class="small"><img src="https://images.unsplash.com/photo-1588072432904-843af37f03ed?w=1000&q=72&auto=format&fit=crop" alt="책상에 모여 그림을 그리는 초등학생들" loading="lazy"><figcaption>초등 고학년반, 모둠 작품 준비</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="fees" class="fees-sec" aria-labelledby="fee-h">
+    <div class="wrap">
+      <p class="label">수강료</p>
+      <h2 id="fee-h">재료비까지 포함한 금액</h2>
+      <table class="fees">
+        <thead><tr><th scope="col">반</th><th scope="col">수업</th><th scope="col" class="r">한 달</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">유아</th><td>주 2회 · 60분</td><td class="r"><b>140,000원</b></td></tr>
+          <tr><th scope="row">초등 저학년</th><td>주 2회 · 80분</td><td class="r"><b>150,000원</b></td></tr>
+          <tr><th scope="row">초등 고학년</th><td>주 2회 · 90분</td><td class="r"><b>160,000원</b></td></tr>
+          <tr><th scope="row">중등 입시 기초</th><td>주 2회 · 120분</td><td class="r"><b>240,000원</b></td></tr>
+        </tbody>
+      </table>
+      <p class="note">교육청에 신고한 금액이에요. 도자기 굽는 비용과 작품집 제작비도 포함돼요.</p>
+    </div>
+  </section>
+
+  <section class="trial" id="trial" aria-labelledby="tr-h">
+    <div class="wrap grid">
+      <div>
+        <p class="label">무료 체험 수업</p>
+        <h2 id="tr-h">한 번 그려 보고<br>정하셔도 돼요</h2>
+        <p class="lead">체험 수업 날 그린 그림은 집에 가져가요. 신청하면 문자 창이 열려요.</p>
+        <address>
+          <span>주소</span><span>OO시 OO동 OO빌딩 2층</span>
+          <span>시간</span><span>평일 13:00~20:00, 토 10:00~15:00</span>
+          <span>전화</span><span><a href="tel:010-0000-0000">010-0000-0000</a></span>
+        </address>
+      </div>
+      <form id="form" novalidate>
+        <label class="field"><span>아이 이름</span><input type="text" name="who" autocomplete="off" placeholder="예: 이서아" aria-describedby="err"></label>
+        <fieldset>
+          <legend>나이</legend>
+          <div class="chips">
+            <label><input type="radio" name="age" value="유아" checked><span>유아</span></label>
+            <label><input type="radio" name="age" value="초등 저학년"><span>초1~3</span></label>
+            <label><input type="radio" name="age" value="초등 고학년"><span>초4~6</span></label>
+            <label><input type="radio" name="age" value="중등"><span>중등</span></label>
+          </div>
+        </fieldset>
+        <label class="field"><span>원하는 시간</span>
+          <select name="day"><option>평일 오후</option><option>평일 저녁</option><option>토요일 오전</option></select>
+        </label>
+        <p class="err" id="err" aria-live="polite"></p>
+        <button class="btn blue" type="submit">문자로 체험 수업 신청</button>
+      </form>
+    </div>
+  </section>
+
+  <section aria-labelledby="q-h">
+    <div class="wrap faq-grid">
+      <div><p class="label">자주 묻는 질문</p><h2 id="q-h">처음 보내시는<br>부모님께</h2></div>
+      <div>
+        <details><summary>그림을 못 그리는 아이도 괜찮을까요?</summary><p>처음 두 주는 잘 그리는 것보다 재료와 친해지는 시간을 가져요. 못 그린다는 생각이 줄어들면 손이 먼저 움직여요.</p></details>
+        <details><summary>옷에 물감이 묻지 않을까요?</summary><p>앞치마와 토시를 학원에서 준비해 두었어요. 그래도 버려도 되는 편한 옷을 입혀 보내 주시면 좋아요.</p></details>
+        <details><summary>결석하면 보강이 되나요?</summary><p>한 달에 두 번까지 같은 주 다른 요일 반으로 보강해 드려요.</p></details>
+        <details><summary>입시 기초반은 어떤 걸 준비하나요?</summary><p>소묘와 기초 수채화를 중심으로 예고 실기 유형을 미리 경험해요. 학교별 준비는 상담 때 따로 안내드려요.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span class="logo">그림숲 미술학원</span><span>홈페이지 제작 샘플입니다. 학원 이름, 금액, 작품 설명은 가상이며 사진은 Unsplash 무료 이미지입니다.</span></div></footer>
+<div class="callbar"><a href="#trial">무료 체험 수업 신청</a></div>
+
+<script>
+const IMG=id=>`https://images.unsplash.com/photo-${id}?w=1000&q=72&auto=format&fit=crop`;
+const A=[
+ ["손으로 먼저 느껴 봐요","주 2회 · 1회 60분 · 반 정원 6명",["손바닥, 스펀지, 붓까지 여러 도구로 색을 칠해 봐요","점토를 주무르고 붙이며 입체를 처음 만나요","완성한 그림을 친구들 앞에서 소개해요"],"준비물 없이 앞치마만 챙겨 주세요","1512253080918-79cf0c2e0650","붓으로 큰 종이에 색을 칠하는 아이"],
+ ["보고, 생각하고, 그려요","주 2회 · 1회 80분 · 반 정원 8명",["사물을 오래 보고 특징을 찾는 관찰 드로잉","물감 세 가지로 색을 섞어 만드는 연습","그림책 한 권을 읽고 장면을 상상해 그리기"],"스케치북은 학원에서 드려요","1780751379328-9271686e4e06","테이블에 모여 채색하는 초등학생들"],
+ ["내 생각을 작품으로","주 2회 · 1회 90분 · 반 정원 8명",["주제를 정하고 아이디어 스케치부터 시작해요","수채화, 아크릴, 판화 중에서 재료를 골라요","모둠으로 큰 작품을 함께 완성해요"],"학기마다 작품집을 만들어 드려요","1588072432904-843af37f03ed","책상에 모여 그림을 그리는 초등학생들"],
+ ["입시 실기의 기초","주 2회 · 1회 120분 · 반 정원 6명",["소묘로 명암과 형태를 정확히 잡는 연습","기초 수채화와 색채 구성","예고 실기 유형을 미리 경험하는 모의 실기"],"학교별 준비는 상담 때 안내드려요","1774820270851-58ec379ba0a0","물감 팔레트에 붓을 찍는 모습"]
+];
+const tabs=[...document.querySelectorAll('[role=tab]')],$=id=>document.getElementById(id);
+function select(i,focus){
+  tabs.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});
+  if(focus)tabs[i].focus();
+  const [n,m,l,tag,img,alt]=A[i];
+  $('panel').setAttribute('aria-labelledby','t'+i);
+  $('a-name').textContent=n;$('a-meta').textContent=m;$('a-tag').textContent=tag;
+  $('a-list').innerHTML=l.map(x=>`<li>${x}</li>`).join('');
+  $('a-img').src=IMG(img);$('a-img').alt=alt;
+}
+tabs.forEach((t,i)=>{
+  t.addEventListener('click',()=>select(i));
+  t.addEventListener('keydown',e=>{
+    const k={ArrowRight:1,ArrowLeft:-1}[e.key];
+    if(k){e.preventDefault();select((i+k+tabs.length)%tabs.length,true)}
+    if(e.key==='Home'){e.preventDefault();select(0,true)} if(e.key==='End'){e.preventDefault();select(tabs.length-1,true)}
+  });
+});
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();const f=e.target,who=f.who.value.trim();
+  if(!who){$('err').textContent='아이 이름을 적어 주세요.';f.who.setAttribute('aria-invalid','true');f.who.focus();return}
+  f.who.removeAttribute('aria-invalid');$('err').textContent='';
+  location.href='sms:010-0000-0000?body='+encodeURIComponent(`[체험 수업 신청] ${who} / ${f.age.value} / ${f.day.value}`);
+});
+</script>
+</body>
+</html>

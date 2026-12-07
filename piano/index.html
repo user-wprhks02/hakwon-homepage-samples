@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>라온 피아노 | 유아부터 성인까지 1:1 피아노 레슨</title>
+<meta name="description" content="유아 놀이 피아노부터 체르니, 반주법, 입시, 성인 취미까지. 모든 레슨은 1:1이에요. 무료 체험 레슨을 신청하세요.">
+<meta name="theme-color" content="#16130F">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="라온 피아노 | 한 곡을 끝까지 치는 경험">
+<meta property="og:description" content="유아·초등·성인 1:1 피아노 레슨. 무료 체험 레슨을 신청하세요.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1761243839303-618ae0906300?w=1200&q=75&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316130F'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' fill='%23F3EEE5' font-family='serif'%3E라%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{--night:#16130F;--ink:#221E19;--gray:#6B645B;--line:#E3DDD3;--paper:#F3EEE5;--white:#FFFDF9;--gold:#B08A52;--gold-ink:#7A5C30}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;background:var(--white);color:var(--ink);font-size:17px;line-height:1.75;letter-spacing:-0.01em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit} button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+  .serif{font-family:"Noto Serif KR",serif;font-weight:400;letter-spacing:-0.03em}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:12px;top:-60px;background:var(--paper);padding:10px 14px;z-index:60}
+  .skip:focus{top:12px}
+
+  .nav{position:absolute;inset:0 0 auto;z-index:10;color:var(--paper)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+  .logo{font-family:"Noto Serif KR",serif;font-size:21px;text-decoration:none;letter-spacing:0;min-height:44px;display:inline-flex;align-items:center}
+  .nav ul{list-style:none;display:flex;gap:32px;font-size:15px}
+  .nav ul a{text-decoration:none;opacity:.85}
+  .nav ul a:hover{opacity:1}
+  .nav .cta{font-size:15px;text-decoration:none;border:1px solid rgba(243,238,229,.6);padding:11px 20px;border-radius:999px}
+  .nav .cta:hover{background:var(--paper);color:var(--night)}
+
+  /* ===== 첫 화면 ===== */
+  .hero{position:relative;min-height:100svh;background:var(--night);color:var(--paper);display:grid;align-items:end;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,19,15,.88) 0%,rgba(22,19,15,.55) 45%,rgba(22,19,15,.05) 100%)}
+  .hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:96px}
+  .hero .sub{font-size:15px;color:#CFC6B8;letter-spacing:.02em}
+  .hero h1{font-size:clamp(44px,6.6vw,92px);line-height:1.18;margin-top:20px}
+  .hero p{max-width:26em;color:#DCD4C7;font-size:19px;margin-top:24px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:999px;font-weight:600;font-size:17px;text-decoration:none;border:1px solid transparent}
+  .btn.light{background:var(--paper);color:var(--night)}
+  .btn.light:hover{background:#fff}
+  .btn.ghost{border-color:rgba(243,238,229,.6);color:var(--paper)}
+  .btn.ghost:hover{background:rgba(243,238,229,.12)}
+  .btn.dark{background:var(--night);color:var(--paper)}
+  .btn.dark:hover{background:#000}
+  .hero .btns{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+
+  section{padding:128px 0}
+  .label{font-size:15px;color:var(--gold-ink);font-weight:600}
+  h2{font-family:"Noto Serif KR",serif;font-weight:400;font-size:clamp(32px,4.4vw,56px);line-height:1.3;letter-spacing:-0.04em;margin-top:14px}
+  .lead{color:var(--gray);font-size:19px;margin-top:20px;max-width:30em}
+
+  /* ===== 과정 고르기 ===== */
+  .courses-head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap}
+  .tabs{display:flex;gap:8px;margin-top:48px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs button{flex:none;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--line);background:var(--white);font-size:16px;font-weight:600;color:var(--gray)}
+  .tabs button:hover{border-color:var(--ink);color:var(--ink)}
+  .tabs button[aria-selected="true"]{background:var(--night);border-color:var(--night);color:var(--paper)}
+  .course{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:40px;align-items:center}
+  .course figure{aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:var(--paper)}
+  .course figure img{width:100%;height:100%;object-fit:cover}
+  .course h3{font-family:"Noto Serif KR",serif;font-weight:400;font-size:40px;line-height:1.3;letter-spacing:-0.04em}
+  .course .who{color:var(--gray);margin-top:8px}
+  .course ul{list-style:none;margin-top:32px;border-top:1px solid var(--line)}
+  .course li{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:28px 1fr}
+  .course li span{color:var(--gold-ink);font-family:"Noto Serif KR",serif;font-size:15px}
+  .course dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin-top:28px;font-size:16px}
+  .course dt{color:var(--gray)}
+  .course dd{font-weight:600}
+
+  /* ===== 레슨 흐름 ===== */
+  .flow{background:var(--paper)}
+  .flow-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:64px}
+  .flow-grid article{border-top:1px solid var(--ink);padding-top:24px}
+  .flow-grid .min{font-family:"Noto Serif KR",serif;font-size:48px;line-height:1.2;letter-spacing:-0.04em}
+  .flow-grid .min small{font-size:19px;margin-left:4px;letter-spacing:0}
+  .flow-grid h3{font-size:19px;font-weight:700;margin-top:16px;line-height:1.4}
+  .flow-grid p{color:var(--gray);margin-top:8px}
+
+  /* ===== 연주회 ===== */
+  .recital{position:relative;background:var(--night);color:var(--paper);overflow:hidden;padding:0}
+  .recital .grid{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+  .recital figure{position:relative}
+  .recital figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .recital .txt{padding:112px max(24px,calc((100vw - 1200px)/2 + 24px)) 112px 80px;display:flex;flex-direction:column;justify-content:center}
+  .recital .label{color:var(--gold)}
+  .recital .lead{color:#CFC6B8}
+  .program{list-style:none;margin-top:40px;border-top:1px solid #3A342C}
+  .program li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #3A342C;font-size:16px}
+  .program li span:last-child{color:#A99F90;flex:none}
+
+  /* ===== 수강료 ===== */
+  .fees{width:100%;border-collapse:collapse;margin-top:56px;font-variant-numeric:tabular-nums}
+  .fees th,.fees td{text-align:left;padding:22px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+  .fees thead th{font-size:15px;color:var(--gray);font-weight:500;border-bottom:1px solid var(--ink);padding:0 0 14px}
+  .fees tbody th{font-family:"Noto Serif KR",serif;font-weight:400;font-size:22px;letter-spacing:-0.03em}
+  .fees td.r,.fees th.r{text-align:right}
+  .fees td.r b{font-size:19px;font-weight:700}
+  .fees small{display:block;color:var(--gray);font-size:15px}
+  .note{color:var(--gray);font-size:15px;margin-top:18px}
+
+  /* ===== 체험 신청 ===== */
+  .trial{background:var(--paper)}
+  .trial .grid{display:grid;grid-template-columns:5fr 6fr;gap:80px;align-items:start}
+  form{background:var(--white);padding:40px;border-radius:4px;display:grid;gap:24px}
+  .field{display:grid;gap:8px}
+  .field > span,legend{font-size:15px;font-weight:600}
+  input[type=text],select{font:inherit;font-size:17px;height:52px;padding:0 14px;border:1px solid #CFC7BA;border-radius:4px;background:#fff;color:var(--ink);width:100%}
+  input[type=text]:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+  input[aria-invalid="true"]{border-color:#A3362A}
+  fieldset{border:0;display:grid;gap:8px}
+  .chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .chips label{position:relative}
+  .chips input{position:absolute;inset:0;opacity:0;cursor:pointer}
+  .chips span{display:flex;align-items:center;justify-content:center;height:48px;border:1px solid #CFC7BA;border-radius:4px;font-size:16px}
+  .chips input:checked + span{background:var(--night);border-color:var(--night);color:var(--paper)}
+  .chips input:focus-visible + span{outline:2px solid var(--gold);outline-offset:2px}
+  .err{color:#A3362A;font-size:15px;min-height:1.5em;margin:-12px 0 -8px}
+  form .btn{width:100%}
+  .trial address{font-style:normal;margin-top:32px;padding-top:24px;border-top:1px solid #D8D0C3;display:grid;grid-template-columns:72px 1fr;gap:8px 16px;font-size:16px}
+  .trial address span:nth-child(odd){color:var(--gray)}
+  .trial address a{display:inline-block;padding:10px 0;margin:-10px 0}
+
+  footer{background:var(--night);color:#A99F90;font-size:15px;padding:56px 0 110px}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer .logo{color:var(--paper)}
+
+  .callbar{display:none}
+  @media (max-width:980px){
+    .nav ul{display:none}
+    .course,.trial .grid{grid-template-columns:1fr;gap:40px}
+    .course figure{aspect-ratio:4/3}
+    .flow-grid{grid-template-columns:1fr;gap:40px}
+    .recital .grid{grid-template-columns:1fr}
+    .recital figure{aspect-ratio:4/3}
+    .recital .txt{padding:72px 24px}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    section{padding:88px 0}
+    .nav .cta{display:none}
+    .hero .wrap{padding-bottom:112px}
+    .hero::after{background:linear-gradient(180deg,rgba(22,19,15,.3) 0%,rgba(22,19,15,.9) 70%)}
+    .hero .btns{display:none}
+    .course h3{font-size:32px}
+    form{padding:24px}
+    .chips{grid-template-columns:repeat(2,1fr)}
+    .courses-head{gap:20px}
+    .fees thead{display:none}
+    .fees tbody tr{display:grid;grid-template-columns:1fr auto;column-gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+    .fees th,.fees td{padding:0;border:0}
+    .fees tbody th{font-size:19px;grid-column:1;grid-row:1}
+    .fees td.r{grid-column:2;grid-row:1/3}
+    .fees td:not(.r){grid-column:1;grid-row:2;color:var(--gray);font-size:15px;margin-top:4px}
+    .recital .txt{padding:72px 20px}
+    .callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--night);padding:10px 20px calc(10px + env(safe-area-inset-bottom))}
+    .callbar a{display:flex;height:52px;align-items:center;justify-content:center;border-radius:999px;background:var(--paper);color:var(--night);font-weight:700;text-decoration:none}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#">라온 피아노</a>
+    <nav aria-label="주요 메뉴"><ul><li><a href="#courses">과정</a></li><li><a href="#flow">레슨 방식</a></li><li><a href="#fees">수강료</a></li><li><a href="#trial">오시는 길</a></li></ul></nav>
+    <a class="cta" href="#trial">무료 체험 레슨</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <img src="https://images.unsplash.com/photo-1761243839303-618ae0906300?w=2000&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1761243839303-618ae0906300?w=800&q=70&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1761243839303-618ae0906300?w=1400&q=72&auto=format&fit=crop 1400w, https://images.unsplash.com/photo-1761243839303-618ae0906300?w=2000&q=75&auto=format&fit=crop 2000w" sizes="100vw" alt="피아노 건반 위에 올려진 아이의 손" fetchpriority="high">
+    <div class="wrap">
+      <p class="sub">5세부터 성인까지, 모든 레슨은 1:1</p>
+      <h1 class="serif">한 곡을<br>끝까지 쳐 보는 경험</h1>
+      <p>잘 치는 법보다 먼저, 피아노 앞에 오래 앉아 있고 싶게 만드는 레슨을 해요. 한 달에 한 곡씩, 아이가 끝까지 완성하도록 같이 가요.</p>
+      <div class="btns"><a class="btn light" href="#trial">무료 체험 레슨 신청</a><a class="btn ghost" href="#courses">과정 둘러보기</a></div>
+    </div>
+  </div>
+
+  <section id="courses" aria-labelledby="c-h">
+    <div class="wrap">
+      <div class="courses-head">
+        <div><p class="label">과정</p><h2 id="c-h">나이와 목표에 맞춰<br>여섯 가지 과정</h2></div>
+        <p class="lead" style="max-width:22em">과정을 누르면 대상, 교재, 수업 시간과 한 달 수강료가 보여요.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="과정">
+        <button type="button" role="tab" id="t0" aria-selected="true">놀이 피아노</button>
+        <button type="button" role="tab" id="t1" aria-selected="false" tabindex="-1">초등 기초</button>
+        <button type="button" role="tab" id="t2" aria-selected="false" tabindex="-1">체르니</button>
+        <button type="button" role="tab" id="t3" aria-selected="false" tabindex="-1">반주법</button>
+        <button type="button" role="tab" id="t4" aria-selected="false" tabindex="-1">입시·콩쿠르</button>
+        <button type="button" role="tab" id="t5" aria-selected="false" tabindex="-1">성인 취미</button>
+      </div>
+      <div class="course" role="tabpanel" aria-labelledby="t0" id="panel">
+        <figure><img id="c-img" src="https://images.unsplash.com/photo-1769097542113-49f995910fc5?w=1000&q=72&auto=format&fit=crop" alt="악보를 보며 피아노를 치는 손" loading="lazy"></figure>
+        <div>
+          <h3 id="c-name">놀이 피아노</h3>
+          <p class="who" id="c-who">5~7세, 피아노를 처음 만나는 아이</p>
+          <ul id="c-list"><li><span>01</span>손가락 번호와 바른 손 모양을 놀이로 익혀요</li><li><span>02</span>계이름 카드와 리듬 막대로 악보 읽기를 시작해요</li><li><span>03</span>한 달에 한 곡, 부모님 앞에서 작은 발표를 해요</li></ul>
+          <dl><dt>교재</dt><dd id="c-book">계이름 카드, 리듬 놀이 악보</dd><dt>수업</dt><dd id="c-time">주 2회, 1회 30분</dd><dt>한 달</dt><dd id="c-fee">130,000원</dd></dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="flow" id="flow" aria-labelledby="f-h">
+    <div class="wrap">
+      <p class="label">레슨 방식</p>
+      <h2 id="f-h">하루 50분,<br>이렇게 흘러가요</h2>
+      <div class="flow-grid">
+        <article><p class="min serif">20<small>분</small></p><h3>1:1 레슨</h3><p>지난번 숙제를 같이 듣고, 새로운 부분을 한 마디씩 쳐 봐요.</p></article>
+        <article><p class="min serif">25<small>분</small></p><h3>개인 연습실</h3><p>방음 연습실 여섯 칸. 연습 체크표에 아이가 스스로 표시해요.</p></article>
+        <article><p class="min serif">5<small>분</small></p><h3>마무리 확인</h3><p>연습한 부분을 다시 듣고, 집에서 할 숙제를 정해 알림장에 적어요.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="recital" aria-labelledby="r-h">
+    <div class="grid">
+      <figure><img src="https://images.unsplash.com/photo-1684784176798-aae206e325e7?w=1400&q=72&auto=format&fit=crop" alt="나무 벽 앞 무대에 놓인 그랜드 피아노" loading="lazy"></figure>
+      <div class="txt">
+        <p class="label">연주회</p>
+        <h2 id="r-h">일 년에 두 번,<br>작은 무대에 서요</h2>
+        <p class="lead">6월과 12월에 동네 작은 홀을 빌려 연주회를 열어요. 처음 무대에 서는 아이도 한 곡을 끝까지 쳐 보는 경험을 해요.</p>
+        <ol class="program" aria-label="지난 겨울 연주회 순서 예시">
+          <li><span>작은 별 변주곡</span><span>놀이반 서윤</span></li>
+          <li><span>미뉴에트 G장조</span><span>초2 하준</span></li>
+          <li><span>체르니 30번 중 1번</span><span>초5 지아</span></li>
+          <li><span>캐논, 반주 편곡</span><span>성인반 김OO 님</span></li>
+          <li><span>쇼팽 녹턴 20번</span><span>고1 예원</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="fees" aria-labelledby="fee-h">
+    <div class="wrap">
+      <p class="label">수강료</p>
+      <h2 id="fee-h">교육청에 신고한 금액 그대로</h2>
+      <table class="fees">
+        <thead><tr><th scope="col">과정</th><th scope="col">수업</th><th scope="col" class="r">한 달</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">놀이 피아노</th><td>주 2회 · 30분</td><td class="r"><b>130,000원</b></td></tr>
+          <tr><th scope="row">초등 기초 · 체르니</th><td>주 5회 · 50분</td><td class="r"><b>160,000원</b><small>주 3회 130,000원</small></td></tr>
+          <tr><th scope="row">반주법</th><td>주 2회 · 40분</td><td class="r"><b>150,000원</b></td></tr>
+          <tr><th scope="row">입시·콩쿠르</th><td>주 2회 · 60분</td><td class="r"><b>350,000원</b></td></tr>
+          <tr><th scope="row">성인 취미</th><td>주 1회 · 40분</td><td class="r"><b>140,000원</b></td></tr>
+        </tbody>
+      </table>
+      <p class="note">교재비는 실제 구입가만 받아요. 형제·자매가 함께 다니면 둘째부터 월 10,000원 할인돼요.</p>
+    </div>
+  </section>
+
+  <section class="trial" id="trial" aria-labelledby="tr-h">
+    <div class="wrap grid">
+      <div>
+        <p class="label">무료 체험 레슨</p>
+        <h2 id="tr-h">30분 같이 쳐 보고<br>정해도 늦지 않아요</h2>
+        <p class="lead">아이에게 맞는 과정과 요일을 체험 레슨 뒤에 알려드려요. 신청하면 문자 창이 열려요.</p>
+        <address>
+          <span>주소</span><span>OO시 OO동 OO상가 3층</span>
+          <span>시간</span><span>평일 13:00~21:00, 토 10:00~14:00</span>
+          <span>전화</span><span><a href="tel:010-0000-0000">010-0000-0000</a></span>
+        </address>
+      </div>
+      <form id="form" novalidate>
+        <label class="field"><span>배우는 사람 이름</span><input type="text" name="who" autocomplete="off" placeholder="예: 김하준" aria-describedby="err"></label>
+        <fieldset>
+          <legend>나이</legend>
+          <div class="chips">
+            <label><input type="radio" name="age" value="유아" checked><span>유아</span></label>
+            <label><input type="radio" name="age" value="초등"><span>초등</span></label>
+            <label><input type="radio" name="age" value="중고등"><span>중고등</span></label>
+            <label><input type="radio" name="age" value="성인"><span>성인</span></label>
+          </div>
+        </fieldset>
+        <label class="field"><span>원하는 시간</span>
+          <select name="day"><option>평일 오후</option><option>평일 저녁</option><option>토요일 오전</option></select>
+        </label>
+        <p class="err" id="err" aria-live="polite"></p>
+        <button class="btn dark" type="submit">문자로 체험 레슨 신청</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span class="logo">라온 피아노</span><span>홈페이지 제작 샘플입니다. 학원 이름, 인물, 금액은 가상이며 사진은 Unsplash 무료 이미지입니다.</span></div></footer>
+<div class="callbar"><a href="#trial">무료 체험 레슨 신청</a></div>
+
+<script>
+const IMG=id=>`https://images.unsplash.com/photo-${id}?w=1000&q=72&auto=format&fit=crop`;
+const C=[
+ ["놀이 피아노","5~7세, 피아노를 처음 만나는 아이",["손가락 번호와 바른 손 모양을 놀이로 익혀요","계이름 카드와 리듬 막대로 악보 읽기를 시작해요","한 달에 한 곡, 부모님 앞에서 작은 발표를 해요"],"계이름 카드, 리듬 놀이 악보","주 2회, 1회 30분","130,000원","1769097542113-49f995910fc5","악보를 보며 피아노를 치는 손"],
+ ["초등 기초","초1~초3, 악보를 혼자 읽고 싶은 아이",["바이엘로 양손을 따로, 또 같이 쓰는 법","박자를 세면서 치는 습관 만들기","좋아하는 동요를 직접 골라 연습해요"],"바이엘 1~4, 어린이 소곡집","주 5회, 1회 50분","160,000원","1781704285964-7e5323954858","두 어린이가 나란히 피아노를 치는 모습"],
+ ["체르니","초3 이상, 손가락 힘과 속도를 키울 때",["체르니 100부터 30까지 단계별로","소나티네로 곡의 흐름과 표현 배우기","메트로놈으로 속도를 조금씩 올려요"],"체르니 100·30, 소나티네","주 5회, 1회 50분","160,000원","1762442873592-3a4f5aa45313","악보를 보며 피아노를 치는 손"],
+ ["반주법","초5~성인, 노래에 맞춰 치고 싶을 때",["코드 이름만 보고 반주하는 법","리듬 패턴 여덟 가지로 어떤 곡이든 맞추기","교회·학교 행사 반주 준비"],"코드 반주 교재","주 2회, 1회 40분","150,000원","1552422535-c45813c61732","피아노를 연주하는 사람의 손"],
+ ["입시·콩쿠르","중·고등, 예중·예고와 콩쿠르 준비",["학교별 지정곡 분석과 레퍼토리 짜기","실전처럼 녹음하고 같이 들어보기","무대 리허설과 심사평 정리"],"지정곡과 자유곡","주 2회, 1회 60분","350,000원","1612016410921-264f6afed556","검은 업라이트 피아노를 연주하는 사람"],
+ ["성인 취미","직장인, 오래전에 쳤거나 처음인 어른",["치고 싶은 곡 한 곡을 목표로 시작해요","퇴근 후 저녁 9시까지 레슨 가능","레슨 없는 날에도 연습실을 쓸 수 있어요"],"원하는 곡으로 맞춤 편곡","주 1회, 1회 40분","140,000원","1789146690078-7de782d14e11","나무 업라이트 피아노를 치는 어른"]
+];
+const tabs=[...document.querySelectorAll('[role=tab]')],$=id=>document.getElementById(id);
+function select(i,focus){
+  tabs.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});
+  if(focus)tabs[i].focus();
+  tabs[i].scrollIntoView({block:'nearest',inline:'nearest'});
+  const [n,w,l,b,t,f,img,alt]=C[i];
+  $('panel').setAttribute('aria-labelledby','t'+i);
+  $('c-name').textContent=n;$('c-who').textContent=w;$('c-book').textContent=b;$('c-time').textContent=t;$('c-fee').textContent=f;
+  $('c-list').innerHTML=l.map((x,k)=>`<li><span>0${k+1}</span>${x}</li>`).join('');
+  $('c-img').src=IMG(img);$('c-img').alt=alt;
+}
+tabs.forEach((t,i)=>{
+  t.addEventListener('click',()=>select(i));
+  t.addEventListener('keydown',e=>{
+    const k={ArrowRight:1,ArrowLeft:-1}[e.key];
+    if(k){e.preventDefault();select((i+k+tabs.length)%tabs.length,true)}
+    if(e.key==='Home'){e.preventDefault();select(0,true)} if(e.key==='End'){e.preventDefault();select(tabs.length-1,true)}
+  });
+});
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();const f=e.target,who=f.who.value.trim();
+  if(!who){$('err').textContent='배우는 사람 이름을 적어 주세요.';f.who.setAttribute('aria-invalid','true');f.who.focus();return}
+  f.who.removeAttribute('aria-invalid');$('err').textContent='';
+  location.href='sms:010-0000-0000?body='+encodeURIComponent(`[체험 레슨 신청] ${who} / ${f.age.value} / ${f.day.value}`);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오후세시 로스터리 | 동네 로스터리 카페</title>
+<meta name="description" content="매주 화요일 직접 볶는 원두. 이번 주 원두, 메뉴, 단체 주문 견적까지 한 번에 확인하세요.">
+<meta name="theme-color" content="#1E4D3A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="오후세시 로스터리 | 매주 화요일 볶는 원두">
+<meta property="og:description" content="이번 주 원두와 메뉴, 단체 주문 견적을 확인하세요.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?w=1200&q=75&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231E4D3A'/%3E%3Ctext x='32' y='43' font-size='28' font-weight='800' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3E3%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{--ink:#191917;--gray:#62615C;--line:#E2E1DB;--soft:#F4F3EF;--green:#1E4D3A;--green-2:#2C6A51;--mint:#DCEBE2;--white:#FFFFFF}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Pretendard Variable",Pretendard,system-ui,sans-serif;background:var(--white);color:var(--ink);font-size:17px;line-height:1.7;letter-spacing:-0.01em;word-break:keep-all;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+  img{display:block;max-width:100%}
+  a{color:inherit} button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--green-2);outline-offset:3px}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  .skip{position:absolute;left:12px;top:-60px;background:#fff;padding:10px 14px;z-index:60}
+  .skip:focus{top:12px}
+
+  header{position:absolute;inset:0 0 auto;z-index:10;color:#fff}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+  .logo{display:inline-flex;align-items:center;min-height:44px;font-weight:800;font-size:19px;letter-spacing:-0.03em;text-decoration:none}
+  header ul{list-style:none;display:flex;gap:32px;font-size:15px;font-weight:600}
+  header ul a{text-decoration:none;opacity:.85}
+  header ul a:hover{opacity:1}
+  .status{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.14);backdrop-filter:blur(8px)}
+  .status i{width:8px;height:8px;border-radius:50%;background:#7BE0A6}
+  .status.closed i{background:#F0A27A}
+
+  .hero{position:relative;min-height:92svh;display:grid;align-items:end;color:#fff;background:#2A221C;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,16,12,.85) 0%,rgba(20,16,12,.25) 55%,rgba(20,16,12,.35) 100%)}
+  .hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:88px;display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:end}
+  .hero h1{font-size:clamp(44px,6.4vw,88px);font-weight:800;line-height:1.1;letter-spacing:-0.055em}
+  .hero p{font-size:19px;color:#E6E1DA}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;transition:background .15s}
+  .btn.white{background:#fff;color:var(--ink)}
+  .btn.white:hover{background:var(--soft)}
+  .btn.green{background:var(--green);color:#fff}
+  .btn.green:hover{background:var(--green-2)}
+  .hero .btns{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+  .btn.ghost{border-color:rgba(255,255,255,.6);color:#fff}
+  .btn.ghost:hover{background:rgba(255,255,255,.12)}
+
+  section{padding:128px 0}
+  .label{font-size:15px;font-weight:700;color:var(--green-2)}
+  h2{font-size:clamp(32px,4.4vw,56px);font-weight:800;line-height:1.2;letter-spacing:-0.05em;margin-top:12px}
+  .lead{color:var(--gray);font-size:19px;margin-top:18px;max-width:32em}
+
+  /* ===== 이번 주 원두 ===== */
+  .beans-grid{display:grid;grid-template-columns:5fr 7fr;gap:64px;margin-top:56px;align-items:stretch}
+  .beans-grid > img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+  .bean-list{display:grid;gap:16px}
+  .bean{border:1px solid var(--line);border-radius:8px;padding:28px}
+  .bean-head{display:grid;gap:2px}
+  .bean h3{font-size:24px;font-weight:800;letter-spacing:-0.04em;line-height:1.3}
+  .bean .origin{color:var(--gray);font-size:15px}
+  .bean .notes{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+  .bean .notes span{font-size:14px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--mint);color:var(--green)}
+  .bean dl{display:grid;grid-template-columns:56px 1fr 24px;gap:10px 14px;align-items:center;margin-top:20px;font-size:15px}
+  .bean dt{color:var(--gray)}
+  .bean dd.bar{height:6px;border-radius:3px;background:var(--soft);overflow:hidden}
+  .bean dd.bar b{display:block;height:100%;background:var(--green-2);border-radius:3px}
+  .bean dd.n{text-align:right;font-weight:700}
+  .roast-note{margin-top:8px;font-size:15px;color:var(--gray)}
+
+  /* ===== 메뉴 ===== */
+  .menu{background:var(--soft)}
+  .menu-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+  .tabs{display:flex;gap:4px;padding:4px;background:var(--white);border-radius:999px;width:fit-content;max-width:100%}
+  .tabs button{flex:none;min-height:44px;padding:0 22px;border:0;border-radius:999px;background:transparent;font-size:16px;font-weight:700;color:var(--gray)}
+  .tabs button:hover{color:var(--ink)}
+  .tabs button[aria-selected="true"]{background:var(--green);color:#fff}
+  .menu-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:64px;margin-top:48px}
+  .menu-list li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:22px 0;border-top:1px solid #D6D5CE}
+  .menu-list li:nth-last-child(-n+2){border-bottom:1px solid #D6D5CE}
+  .menu-list b{font-size:19px;font-weight:700;letter-spacing:-0.03em;line-height:1.4}
+  .menu-list .p{font-size:18px;font-weight:700;text-align:right}
+  .menu-list small{grid-column:1/-1;color:var(--gray);font-size:15px}
+
+  /* ===== 공간 ===== */
+  .space-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+  .space-grid figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+  .space-grid figcaption{margin-top:14px}
+  .space-grid figcaption b{display:block;font-size:19px;font-weight:700;letter-spacing:-0.03em;line-height:1.4}
+  .space-grid figcaption span{color:var(--gray);font-size:15px}
+
+  /* ===== 단체 주문 ===== */
+  .group{background:var(--green);color:#fff}
+  .group .grid{display:grid;grid-template-columns:5fr 6fr;gap:80px;align-items:start}
+  .group .label{color:#A8D8BD}
+  .group .lead{color:#D2E5DA}
+  .calc{background:#fff;color:var(--ink);border-radius:8px;padding:40px}
+  .calc .row{display:flex;justify-content:space-between;align-items:baseline}
+  .calc label{font-size:15px;font-weight:700}
+  .calc output{font-size:32px;font-weight:800;letter-spacing:-0.04em}
+  .calc output small{font-size:17px;margin-left:2px}
+  input[type=range]{width:100%;margin-top:16px;accent-color:var(--green);height:44px;margin-top:8px}
+  .scale{display:flex;justify-content:space-between;font-size:14px;color:var(--gray)}
+  .mixset{border:0;margin-top:28px}
+  .mixset legend{font-size:15px;font-weight:700;margin-bottom:8px}
+  .mix{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .mix label{position:relative}
+  .mix input{position:absolute;inset:0;opacity:0;cursor:pointer}
+  .mix span{display:flex;flex-direction:column;align-items:center;justify-content:center;height:72px;border:1px solid #D0CFC8;border-radius:6px;font-size:16px;font-weight:700;line-height:1.35}
+  .mix span small{font-size:14px;font-weight:500;color:var(--gray)}
+  .mix input:checked + span{border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green);background:#F1F7F3}
+  .mix input:focus-visible + span{outline:2px solid var(--green-2);outline-offset:2px}
+  .total{margin-top:28px;padding-top:24px;border-top:1px solid var(--line);display:grid;gap:8px;font-size:16px}
+  .total div{display:flex;justify-content:space-between}
+  .total .sum{font-size:20px;font-weight:800;padding-top:8px}
+  .total .dc{color:var(--green-2);font-weight:700}
+  .calc .btn{width:100%;margin-top:24px}
+
+  /* ===== 오시는 길 ===== */
+  .visit-grid{display:grid;grid-template-columns:5fr 7fr;gap:80px}
+  .hours{width:100%;border-collapse:collapse;margin-top:8px}
+  .hours th,.hours td{text-align:left;padding:16px 0;border-bottom:1px solid var(--line);font-size:17px}
+  .hours tr:first-child th,.hours tr:first-child td{border-top:1px solid var(--line)}
+  .hours th{font-weight:700;width:120px}
+  .hours tr.today th,.hours tr.today td{color:var(--green-2);font-weight:800}
+  .visit-info{display:grid;grid-template-columns:72px 1fr;gap:10px 16px;margin-top:32px;font-size:16px}
+  .visit-info span:nth-child(odd){color:var(--gray)}
+  .visit-info a{display:inline-block;padding:10px 0;margin:-10px 0}
+
+  footer{background:var(--ink);color:#A8A7A2;font-size:15px;padding:56px 0 110px}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+  footer .logo{color:#fff}
+
+  .callbar{display:none}
+  @media (max-width:980px){
+    header ul{display:none}
+    .hero .wrap,.beans-grid,.group .grid,.visit-grid{grid-template-columns:1fr;gap:40px}
+    .beans-grid > img{aspect-ratio:16/9;height:auto}
+    .menu-list{grid-template-columns:1fr}
+    .menu-list li:nth-last-child(2){border-bottom:0}
+    .space-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 20px}
+    section{padding:88px 0}
+    .hero .wrap{padding-bottom:104px;gap:20px}
+    .hero .btns{display:none}
+    .bean{padding:22px}
+    .tabs{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}
+    .tabs button{padding:0 8px}
+    .space-grid{grid-template-columns:1fr;gap:32px}
+    .space-grid figure img{aspect-ratio:4/3}
+    .calc{padding:24px}
+    .calc output{font-size:28px}
+    .callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--white);border-top:1px solid var(--line);padding:10px 20px calc(10px + env(safe-area-inset-bottom))}
+    .callbar a{display:flex;height:52px;align-items:center;justify-content:center;border-radius:999px;background:var(--green);color:#fff;font-weight:700;text-decoration:none}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">오후세시 로스터리</a>
+    <nav aria-label="주요 메뉴"><ul><li><a href="#beans">이번 주 원두</a></li><li><a href="#menu">메뉴</a></li><li><a href="#group">단체 주문</a></li><li><a href="#visit">오시는 길</a></li></ul></nav>
+    <p class="status" id="status" aria-live="polite"><i aria-hidden="true"></i><span>영업 시간 확인 중</span></p>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <img src="https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?w=2000&q=75&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?w=800&q=70&auto=format&fit=crop 800w, https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?w=1400&q=72&auto=format&fit=crop 1400w, https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?w=2000&q=75&auto=format&fit=crop 2000w" sizes="100vw" alt="로스팅 기계에서 막 볶아져 나와 식고 있는 원두" fetchpriority="high">
+    <div class="wrap">
+      <h1>매주 화요일,<br>가게 안에서 볶아요</h1>
+      <div>
+        <p>12kg 로스터 한 대로 일주일 마실 만큼만 볶아요. 볶은 지 일주일이 넘은 원두는 매장에서 쓰지 않아요.</p>
+        <div class="btns"><a class="btn white" href="#beans">이번 주 원두 보기</a><a class="btn ghost" href="#group">단체 주문 견적</a></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="beans" aria-labelledby="b-h">
+    <div class="wrap">
+      <p class="label">이번 주 원두</p>
+      <h2 id="b-h">화요일에 볶은<br>세 가지 원두</h2>
+      <div class="beans-grid">
+        <img src="https://images.unsplash.com/photo-1736592506202-7c15372c1df2?w=1000&q=72&auto=format&fit=crop" alt="포장을 마치고 줄지어 놓인 원두 봉투들" loading="lazy">
+        <div>
+          <div class="bean-list" id="beans-list"></div>
+          <p class="roast-note">200g 원두는 매장에서 14,000원부터 살 수 있어요. 원하는 굵기로 갈아 드려요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu" aria-labelledby="m-h">
+    <div class="wrap">
+      <div class="menu-head">
+        <div><p class="label">메뉴</p><h2 id="m-h">자주 찾는 메뉴</h2></div>
+        <div class="tabs" role="tablist" aria-label="메뉴 종류">
+          <button type="button" role="tab" id="mt0" aria-selected="true" aria-controls="menu-list">커피</button>
+          <button type="button" role="tab" id="mt1" aria-selected="false" aria-controls="menu-list" tabindex="-1">커피 말고</button>
+          <button type="button" role="tab" id="mt2" aria-selected="false" aria-controls="menu-list" tabindex="-1">디저트</button>
+        </div>
+      </div>
+      <ul class="menu-list" id="menu-list" role="tabpanel" aria-labelledby="mt0"></ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-h">
+    <div class="wrap">
+      <p class="label">공간</p>
+      <h2 id="s-h">오래 앉아 있어도<br>눈치 보지 않게</h2>
+      <div class="space-grid">
+        <figure><img src="https://images.unsplash.com/photo-1770739538932-433941c1267e?w=900&q=72&auto=format&fit=crop" alt="나무 테이블과 의자가 놓인 1층 좌석" loading="lazy"><figcaption><b>1층 창가 좌석</b><span>콘센트 있는 자리 12석</span></figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1567880905822-56f8e06fe630?w=900&q=72&auto=format&fit=crop" alt="큰 창과 바 테이블이 있는 밝은 매장" loading="lazy"><figcaption><b>바 테이블</b><span>혼자 와도 편한 자리</span></figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1511081692775-05d0f180a065?w=900&q=72&auto=format&fit=crop" alt="디저트 진열장과 원두가 놓인 카운터" loading="lazy"><figcaption><b>카운터</b><span>원두 시향은 언제든 말씀해 주세요</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="group" id="group" aria-labelledby="g-h">
+    <div class="wrap grid">
+      <div>
+        <p class="label">단체 주문</p>
+        <h2 id="g-h">회의, 행사 커피<br>미리 계산해 보세요</h2>
+        <p class="lead">20잔 이상은 하루 전에 주문하면 10% 할인돼요. 근처 3km 안은 직접 가져다드려요.</p>
+      </div>
+      <form class="calc" id="calc">
+        <div class="row"><label for="cups">몇 잔 필요하세요?</label><output id="cups-out" for="cups">20<small>잔</small></output></div>
+        <input type="range" id="cups" min="10" max="100" step="5" value="20">
+        <div class="scale" aria-hidden="true"><span>10잔</span><span>100잔</span></div>
+        <fieldset class="mixset">
+          <legend>구성</legend>
+          <div class="mix">
+            <label><input type="radio" name="mix" value="4500" checked><span>아메리카노<small>4,500원</small></span></label>
+            <label><input type="radio" name="mix" value="5200"><span>반반 섞어서<small>평균 5,200원</small></span></label>
+            <label><input type="radio" name="mix" value="5800"><span>라테만<small>5,800원</small></span></label>
+          </div>
+        </fieldset>
+        <div class="total" aria-live="polite">
+          <div><span>금액</span><span id="sub">90,000원</span></div>
+          <div class="dc"><span>하루 전 주문 할인 10%</span><span id="dc">-9,000원</span></div>
+          <div class="sum"><span>예상 합계</span><span id="sum">81,000원</span></div>
+        </div>
+        <button class="btn green" type="submit">이 견적으로 문자 보내기</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="visit" aria-labelledby="v-h">
+    <div class="wrap visit-grid">
+      <div>
+        <p class="label">오시는 길</p>
+        <h2 id="v-h">OO역 2번 출구,<br>걸어서 4분</h2>
+        <div class="visit-info">
+          <span>주소</span><span>OO시 OO로 00, 1층</span>
+          <span>주차</span><span>건물 뒤 2대, 1시간 무료</span>
+          <span>전화</span><span><a href="tel:010-0000-0000">010-0000-0000</a></span>
+        </div>
+      </div>
+      <table class="hours" aria-label="영업 시간">
+        <tbody id="hours"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span class="logo">오후세시 로스터리</span><span>홈페이지 제작 샘플입니다. 가게 이름, 메뉴, 가격은 가상이며 사진은 Unsplash 무료 이미지입니다.</span></div></footer>
+<div class="callbar"><a href="#group">단체 주문 견적 보기</a></div>
+
+<script>
+const $=id=>document.getElementById(id),won=n=>n.toLocaleString('ko-KR')+'원';
+// 원두
+const BEANS=[
+ ["에티오피아 예가체프","워시드 · 라이트 로스트",["자스민","레몬","홍차"],[5,2,2]],
+ ["콜롬비아 우일라","워시드 · 미디엄 로스트",["캐러멜","사과","밀크초콜릿"],[3,3,4]],
+ ["오후세시 블렌드","브라질 · 과테말라 · 미디엄 다크",["견과","다크초콜릿","흑설탕"],[1,5,5]]
+];
+$('beans-list').innerHTML=BEANS.map(([n,o,notes,[a,b,c]])=>`<article class="bean"><div class="bean-head"><h3>${n}</h3><span class="origin">${o}</span></div><p class="notes">${notes.map(x=>`<span>${x}</span>`).join('')}</p><dl><dt>산미</dt><dd class="bar"><b style="width:${a*20}%"></b></dd><dd class="n">${a}</dd><dt>단맛</dt><dd class="bar"><b style="width:${b*20}%"></b></dd><dd class="n">${b}</dd><dt>바디</dt><dd class="bar"><b style="width:${c*20}%"></b></dd><dd class="n">${c}</dd></dl></article>`).join('');
+// 메뉴
+const MENU=[
+ [["아메리카노","4,500","이번 주 원두 중에서 골라 주세요"],["카페라테","5,300","우유는 오트로 바꿀 수 있어요 (+500)"],["플랫화이트","5,500","리스트레토 두 샷"],["핸드드립","6,500","주문 받고 바로 내려요. 5분 정도 걸려요"],["아인슈페너","6,000","직접 만든 크림"],["콜드브루","5,500","12시간 우려낸 블렌드"]],
+ [["말차라테","6,000","제주 유기농 말차"],["자몽에이드","6,000","생자몽을 그날 짜요"],["밀크티","5,800","아쌈 찻잎을 우유에 끓여요"],["캐모마일","5,000","카페인 없는 차"]],
+ [["바스크 치즈케이크","6,500","매일 오전 6조각만 구워요"],["휘낭시에","3,200","버터, 소금, 얼그레이 세 가지"],["스콘","3,800","클로티드 크림과 잼을 같이 드려요"],["쿠키","3,500","초코칩, 오트밀"]]
+];
+const mtabs=[...document.querySelectorAll('.tabs [role=tab]')];
+function menu(i,focus){
+  mtabs.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});
+  if(focus)mtabs[i].focus();
+  $('menu-list').setAttribute('aria-labelledby','mt'+i);
+  $('menu-list').innerHTML=MENU[i].map(([n,p,d])=>`<li><b>${n}</b><span class="p">${p}</span><small>${d}</small></li>`).join('');
+}
+mtabs.forEach((t,i)=>{t.addEventListener('click',()=>menu(i));t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();menu((i+k+3)%3,true)}})});
+menu(0);
+// 영업 시간
+const H=[["일요일",11,20],["월요일",null],["화요일",8,21],["수요일",8,21],["목요일",8,21],["금요일",8,22],["토요일",10,22]];
+const now=new Date(),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+$('hours').innerHTML=[1,2,3,4,5,6,0].map(i=>{const [n,o,c]=H[i];return `<tr${i===d?' class="today"':''}><th scope="row">${n}${i===d?' (오늘)':''}</th><td>${o==null?'쉬어요':`${String(o).padStart(2,'0')}:00 – ${c}:00`}</td></tr>`}).join('');
+const [,o,c]=H[d],open=o!=null&&h>=o&&h<c;
+$('status').classList.toggle('closed',!open);
+$('status').querySelector('span').textContent=open?`지금 영업 중 · ${c}:00까지`:(o==null?'오늘은 쉬어요':(h<o?`오늘 ${o}:00에 열어요`:'오늘 영업 끝났어요'));
+// 단체 주문
+const f=$('calc');
+function calc(){
+  const n=+f.cups.value,p=+f.mix.value,sub=n*p,dc=n>=20?Math.round(sub*0.1):0;
+  $('cups-out').innerHTML=`${n}<small>잔</small>`;$('sub').textContent=won(sub);
+  $('dc').textContent=dc?'-'+won(dc):'20잔부터 적용';$('sum').textContent=won(sub-dc);
+  return {n,sub,dc};
+}
+f.addEventListener('input',calc);calc();
+f.addEventListener('submit',e=>{e.preventDefault();const {n,sub,dc}=calc();const m=f.querySelector('[name=mix]:checked').parentElement.querySelector('span').firstChild.textContent;
+  location.href='sms:010-0000-0000?body='+encodeURIComponent(`[단체 주문 문의] ${m} ${n}잔 / 예상 ${won(sub-dc)} / 받을 날짜: `)});
+</script>
+</body>
+</html>
